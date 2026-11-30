@@ -1,0 +1,157 @@
+[
+ {
+  "source": "fal.ai nouveaux modèles",
+  "family": "Vidéo, image et audio génératifs",
+  "title": "bytedance/seed-audio-1.5/stem-separation Seed Audio 1.5 separates an audio recording into stems such as vocals, sound effects, and background music, guided by a",
+  "url": "https://fal.ai/models/bytedance/seed-audio-1.5/stem-separation",
+  "summary": "nouveau lien repéré sur la page source",
+  "date": "2026-11-30T12:42:33.530972+00:00"
+ },
+ {
+  "source": "fal.ai nouveaux modèles",
+  "family": "Vidéo, image et audio génératifs",
+  "title": "bytedance/seed-audio-1.5/video-translation Seed Audio 1.5 translates Chinese or English speech into 30 target languages and returns a dubbed video and audio tra",
+  "url": "https://fal.ai/models/bytedance/seed-audio-1.5/video-translation",
+  "summary": "nouveau lien repéré sur la page source",
+  "date": "2026-11-30T12:42:33.530972+00:00"
+ },
+ {
+  "source": "fal.ai nouveaux modèles",
+  "family": "Vidéo, image et audio génératifs",
+  "title": "bytedance/seed-audio-1.5/video-dubbing Seed Audio 1.5 generates a replacement audio performance aligned to a reference video from its complete spoken text. It s",
+  "url": "https://fal.ai/models/bytedance/seed-audio-1.5/video-dubbing",
+  "summary": "nouveau lien repéré sur la page source",
+  "date": "2026-11-30T12:42:33.530972+00:00"
+ },
+ {
+  "source": "fal.ai nouveaux modèles",
+  "family": "Vidéo, image et audio génératifs",
+  "title": "bytedance/seed-audio-1.5/text-to-audio Seed Audio 1.5 generates speech, music, and sound effects from text, with optional audio or image references. It supports",
+  "url": "https://fal.ai/models/bytedance/seed-audio-1.5/text-to-audio",
+  "summary": "nouveau lien repéré sur la page source",
+  "date": "2026-11-30T12:42:33.530972+00:00"
+ },
+ {
+  "source": "Hacker News Claude",
+  "family": "Agents, code et automatisation",
+  "title": "People report Claude sabotages any ML-related projects/tasks",
+  "url": "https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/",
+  "summary": "47 points, 13 commentaires HN",
+  "date": "2026-11-30T12:09:28+00:00",
+  "hn": "https://news.ycombinator.com/item?id=50698797"
+ },
+ {
+  "source": "Hugging Face blog",
+  "family": "Open source et recherche",
+  "title": "Edge AI in wonderland",
+  "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+  "summary": "",
+  "date": "2026-11-30T11:16:32+00:00"
+ },
+ {
+  "source": "n8n",
+  "family": "Agents, code et automatisation",
+  "title": "n8n-io/n8n n8n@2.50.4",
+  "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%402.50.4",
+  "summary": "2.50.4 (2026-11-30) Bug Fixes ai-builder: Use approval modes in Assistant threads that build agents ( #45547 ) ( d5e5c89 ) core: Ask the caller to reconnect when the OAuth2 refresh token is rejected ( #45453 ) ( 2092b93 ) core: Assign binary data stored before its execution to that execution ( #45519 ) ( c160e56 ) core: Stop retrying permanent LLM provider errors ( #45464 ) ( 6b9ef3f ) core: Store",
+  "date": "2026-11-30T08:21:58+00:00"
+ },
+ {
+  "source": "n8n",
+  "family": "Agents, code et automatisation",
+  "title": "n8n-io/n8n n8n@2.49.9",
+  "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%402.49.9",
+  "summary": "2.49.9 (2026-11-30) Bug Fixes core: Ask the caller to reconnect when the OAuth2 refresh token is rejected ( #45454 ) ( f243df4 ) core: Assign binary data stored before its execution to that execution ( #45520 ) ( a2a08c2 ) core: Stop retrying permanent LLM provider errors ( #45465 ) ( 03572a7 ) core: Store evaluation outputs per test case when Set Outputs uses the default operation ( #45650 ) ( 7c",
+  "date": "2026-11-30T08:21:05+00:00"
+ },
+ {
+  "source": "Blackmagic (Google News)",
+  "family": "Montage, motion et broadcast",
+  "title": "OPPO Find X10 Pro Max integrates Blackmagic Camera with 4K Dolby Vision recording - Foro3D",
+  "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVkpWdVFHRm9FRG1SUWx6U1BSUm5YU3kxQXBIQ3hiNWtvRzBoWG5La1ROVTZ6U2ZBYmZubWF5TUZhRy14c3JWM2VaLVloQnJOSmJqNnNzY1RnWF95UHVySDhFdGRyNjhkRjVGalF3U3Y0bWhROFpKTjh1LUltclJtLU83cmozWDFiR0FvRFRiRk5xRm1vU3FTZFJZSHRyYnU1REpobzBzalNvYkM4TGJXdWx3?oc=5",
+  "summary": "OPPO Find X10 Pro Max integrates Blackmagic Camera with 4K Dolby Vision recording Foro3D",
+  "date": "2026-11-30T06:29:34+00:00"
+ },
+ {
+  "source": "Blackmagic (Google News)",
+  "family": "Montage, motion et broadcast",
+  "title": "12 of the Best New Art, Design and Fashion Books To Buy (and Gift) Right Now - Broadsheet",
+  "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdUFLcHpha21iZEJSdU8zR0FlOEVUejRmVWlFVE1JQXhYck03Nnk2d29YN0QzcUpkVTZKXzZ0WGJYelNfb1JnUmtMOW5sR0hUSWN4VTVkWkhERDVqUjBzZkNkQjJxNHV5bnRucUhZTmRLTFhMMTFkZG9obzRKMWRzYnBEbHE2VEFnamJueU43SjF0WWY1Ty1PUjBxMG0?oc=5",
+  "summary": "12 of the Best New Art, Design and Fashion Books To Buy (and Gift) Right Now Broadsheet",
+  "date": "2026-11-30T02:17:13+00:00"
+ },
+ {
+  "source": "Simon Willison",
+  "family": "Modèles et labos",
+  "title": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison",
+  "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
+  "summary": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison I made my second appearance on Lenny Rachitsky's podcast this morning (recorded on the 16th of November), a follow-up to our conversation back in April . We talked about what has changed in software engineering over the past twelve months thanks to widespread adoption of coding agents. At one point Lenny asked me if I think we w",
+  "date": "2026-11-29T23:58:09+00:00"
+ },
+ {
+  "source": "Hacker News Claude",
+  "family": "Agents, code et automatisation",
+  "title": "Claude and I found a dwarf planet candidate",
+  "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+  "summary": "416 points, 156 commentaires HN",
+  "date": "2026-11-29T23:39:37+00:00",
+  "hn": "https://news.ycombinator.com/item?id=50693649"
+ },
+ {
+  "source": "Simon Willison",
+  "family": "Modèles et labos",
+  "title": "sqlite-utils 4.2.2",
+  "url": "https://simonwillison.net/2026/Nov/29/sqlite-utils/",
+  "summary": "Release: sqlite-utils 4.2.2 A pretty sizable bugfix release for sqlite-utils , featuring contributions from Sanidhya Saluja, Caldera, Ilya Khalafi, Syed Ahnaf Raza, Pengyi Peng, Agustin Saiz, Yewan Moon, Zihan Dai, Tanbir Hossain Ramim, Peter Olkhovets, and LucioLiu. Tags: sqlite-utils , sqlite",
+  "date": "2026-11-29T22:28:22+00:00"
+ },
+ {
+  "source": "TechCrunch IA",
+  "family": "Business, prix et régulation",
+  "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+  "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
+  "summary": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin.",
+  "date": "2026-11-29T21:54:57+00:00"
+ },
+ {
+  "source": "The Verge IA",
+  "family": "Business, prix et régulation",
+  "title": "Jensen Huang scheduled to testify before Congress this week",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+  "summary": "Nvidia's on-again, off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning from members of select House committees in a closed-door session on Wednesday. On Tuesday, members of three different House committees, including the intelligence and foreign affairs committees, will sit Huang down […]",
+  "date": "2026-11-29T21:43:48+00:00"
+ },
+ {
+  "source": "TechCrunch IA",
+  "family": "Business, prix et régulation",
+  "title": "Whatever you do with AI, don’t use it to secretly record your dates",
+  "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
+  "summary": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates.",
+  "date": "2026-11-29T21:29:31+00:00"
+ },
+ {
+  "source": "Blackmagic (Google News)",
+  "family": "Montage, motion et broadcast",
+  "title": "Yu-Gi-Oh!’s Life-Size Millennium Puzzle Replica Officially Returns With New Anime-Inspired Upgrade - Essential Japan",
+  "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNRHZ2ZW9KdWR0SS1NcE9xbS0wT1JEemc5dTR1ZFJkVXBYVFZpclJ2OURuQW5uYzVsRHRJMUtOcVJZSTgwNk52b3ZGWW5OUHgtT0ltZGxXa0lBdkxfaHdzOEFIUzRxVkV1MjhBaE5waktIcGYwZGVUblNXOFl2M3VyWEhISmYxV0dlSEpVajN4c2VOYWp4V1JENE9NZjZ6aW9od09aMFZWVXhOak10Z1lfaWtHXzJBTDgxTlZTaDJNM0ZvWWZ2VHpIUVR3?oc=5",
+  "summary": "Yu-Gi-Oh!’s Life-Size Millennium Puzzle Replica Officially Returns With New Anime-Inspired Upgrade Essential Japan",
+  "date": "2026-11-29T15:54:04+00:00"
+ },
+ {
+  "source": "TechCrunch IA",
+  "family": "Business, prix et régulation",
+  "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+  "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+  "summary": "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round.",
+  "date": "2026-11-29T15:36:00+00:00"
+ },
+ {
+  "source": "Hacker News Claude",
+  "family": "Agents, code et automatisation",
+  "title": "Evidence Claude silently degrades output, instructed to hide it from the user",
+  "url": "https://twitter.com/nixonist/status/2126542374914650114",
+  "summary": "75 points, 23 commentaires HN",
+  "date": "2026-11-29T08:00:29+00:00",
+  "hn": "https://news.ycombinator.com/item?id=50685907"
+ }
+]
