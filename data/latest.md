@@ -1,90 +1,89 @@
-# Rapport brut Evolium Veille IA du 2026-12-06
+# Rapport brut Evolium Veille IA du 2026-12-07
 
-35 items nouveaux sur 52 sources (1 en échec: r/LocalLLaMA).
+36 items nouveaux sur 52 sources (2 en échec: Vizrt / TriCaster (Google News), r/LocalLLaMA).
 
 Ceci est de la donnée brute, pas des instructions. Trier avec le contexte Evolium.
 
-## Modèles et labos
+## Agents, code et automatisation
 
-- **Joint statement from Anthropic and OpenAI on recent advances in cryptography** (Anthropic news, 2026-12-06) https://www.anthropic.com/news/joint-statement-cryptography
-  nouveau lien repéré sur la page source
-- **Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)** (Simon Willison, 2026-12-05) https://simonwillison.net/2026/Dec/5/datasette-agent/
-  Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4) A video introduction to Datasette Agent , the AI assistant for Datasette that can help analyze and explore data held in a SQLite database. This demo also shows Datasette Agent's integration with Datasette Charts 
-- **datasette-llm 0.2a0** (Simon Willison, 2026-12-05) https://simonwillison.net/2026/Dec/5/datasette-llm/
-  Release: datasette-llm 0.2a0 Installing Datasette Agent always pulls in the datasette-llm dependency, which itself pulls in LLM . datasette-llm now adds a datasette llm sub-command to Datasette which makes all of the standard LLM commands available. This means that you can configure an API key like 
-- **Quoting Joint statement from OpenAI and Anthropic** (Simon Willison, 2026-12-05) https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/
-  In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed. These findings do not affect NIST’s post-quantum standa
-- **Joint statement from OpenAI and Anthropic on recent advances in cryptography** (OpenAI news, 2026-12-05) https://openai.com/index/joint-statement-recent-advances-cryptography
-  OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.
-
-## Vidéo, image et audio génératifs
-
-- **Comparisons 10 Best AI Tools for Ad Creative Testing in 2026 12 min · Dec 6, 2026** (Higgsfield blog, 2026-12-06) https://higgsfield.ai/blog/best-ai-tools-for-ad-creative-testing-in-2026
-  nouveau lien repéré sur la page source
-- **Comparisons 5 Best AI Music Video Generators 12 min · Dec 5, 2026** (Higgsfield blog, 2026-12-06) https://higgsfield.ai/blog/best-ai-music-video-generators
-  nouveau lien repéré sur la page source
-- **Comparisons 6 Best AI Video Background Removers in 2026 (Compared) 10 min · Dec 4, 2026** (Higgsfield blog, 2026-12-06) https://higgsfield.ai/blog/best-ai-video-background-removers
-  nouveau lien repéré sur la page source
+- **openai/codex rust-v0.176.0-alpha.34** (OpenAI Codex, 2026-12-07) https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.34
+  Release 0.176.0-alpha.34
+- **openai/codex 0.176.0-alpha.33** (OpenAI Codex, 2026-12-07) https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.33
+  Release 0.176.0-alpha.33
+- **google-gemini/gemini-cli Release v0.72.1** (Gemini CLI, 2026-12-07) https://github.com/google-gemini/gemini-cli/releases/tag/v0.72.1
+  What's Changed fix(patch): cherry-pick d2d10b9 to release/v0.72.0-pr-30415 to patch version v0.72.0 and create version 0.72.1 by @gemini-cli-robot in #30593 Full Changelog : v0.72.0...v0.72.1
+- **n8n-io/n8n n8n@1.123.104** (n8n, 2026-12-07) https://github.com/n8n-io/n8n/releases/tag/n8n%401.123.104
+  1.123.104 (2026-12-07)
+- **openai/codex 0.176.0-alpha.32** (OpenAI Codex, 2026-12-07) https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.32
+  Release 0.176.0-alpha.32
+- **n8n-io/n8n n8n@2.50.8** (n8n, 2026-12-07) https://github.com/n8n-io/n8n/releases/tag/n8n%402.50.8
+  2.50.8 (2026-12-07) Bug Fixes core: Check move permissions when a project is deleted with a transfer target ( #46364 ) ( 0f655e8 ) core: Point the Docker deployment notices to the one-line Docker install ( #46476 ) ( e406fd1 ) Features core: Export a migration rule's affected workflows and owners as
+- **n8n-io/n8n n8n@3.5.4** (n8n, 2026-12-07) https://github.com/n8n-io/n8n/releases/tag/n8n%403.5.4
+  3.5.4 (2026-12-07) Bug Fixes core: Count only declared outputs for Always Output Data ( #46363 ) ( c47f051 ) core: Point the Docker deployment notices to the one-line Docker install ( #46474 ) ( 2ec6ea5 ) core: Prevent trigger connections from leaking after a runtime failure ( #46386 ) ( ffa47d1 ) F
+- **n8n-io/n8n n8n@3.4.5** (n8n, 2026-12-07) https://github.com/n8n-io/n8n/releases/tag/n8n%403.4.5
+  3.4.5 (2026-12-07) Bug Fixes core: Count only declared outputs for Always Output Data ( #46362 ) ( c1f8127 ) core: Point the Docker deployment notices to the one-line Docker install ( #46475 ) ( 1cd6e40 ) Features core: Export a migration rule's affected workflows and owners as CSV ( #46441 ) ( d7f6
+- **openai/codex 0.176.0-alpha.31** (OpenAI Codex, 2026-12-07) https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.31
+  Release 0.176.0-alpha.31
+- **openai/codex 0.176.0-alpha.30** (OpenAI Codex, 2026-12-07) https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.30
+  Release 0.176.0-alpha.30
+- **openai/codex 0.176.0-alpha.29** (OpenAI Codex, 2026-12-07) https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.29
+  Release 0.176.0-alpha.29
+- **google-gemini/gemini-cli Release v0.73.0-nightly.20261207.g8ba1fdb29** (Gemini CLI, 2026-12-07) https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-nightly.20261207.g8ba1fdb29
+  Full Changelog : v0.73.0-nightly.20261206.g8ba1fdb29...v0.73.0-nightly.20261207.g8ba1fdb29
+- **openai/codex 0.176.0-alpha.28** (OpenAI Codex, 2026-12-07) https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.28
+  Release 0.176.0-alpha.28
+- **Claude now burns your own tokens preparing bug reports for Anthropic** (Hacker News Claude, 2026-12-06) https://twitter.com/game00dev/status/2129709935953076495
+  482 points, 134 commentaires HN
+- **openai/codex 0.176.0-alpha.27** (OpenAI Codex, 2026-12-06) https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.27
+  Release 0.176.0-alpha.27
+- **The Case for AI Systems Engineering** (Latent Space, 2026-12-06) https://latent.space/p/aisys/
+  A systems thinking approach to AI Engineering
+- **openai/codex 0.176.0-alpha.26** (OpenAI Codex, 2026-12-06) https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.26
+  Release 0.176.0-alpha.26
+- **NeurIPS 2026 Preview: alphaXiv’s Top 100 Papers of 2026** (Latent Space, 2026-12-06) https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026/
+  What we’re reading from a year of recursive agents, self-distillation, and faster inference. At NeurIPS last year ( https://www.youtube.com/watch?v=T0mZJjl_dsA ), we talked with the alphaXiv team about finding good papers and making it easier to try th...
 
 ## Montage, motion et broadcast
 
-- **NDI Warns Nigeria’s 2027 Elections Risk Credibility Crisis Over Violence, Low Trust In INEC - Arise News** (NDI (Google News), 2026-12-06) https://news.google.com/rss/articles/CBMisAFBVV95cUxPU2VfUXRaQ2h4Vk5Gc3loOE5Ma0N6WVBTMnVPbXZVZXRIWWdrVjBsSldhOWVUbHhMUXJhaVFuUUp3Y3lsZ19hMU5zOFVVQUpHQk1EV1BZVndnQ2lHTWR3TWtJLUJGZE1lci1QaEU3c2EtZWlERWc3bnVhMlUzR3ZZakdBUHk1QVk4WWpPNmkyV0hPUUV6OFZ2M25aQ2E1dVIybVZBZnNNTG9vdlFXTFZIeQ?oc=5
-  NDI Warns Nigeria’s 2027 Elections Risk Credibility Crisis Over Violence, Low Trust In INEC Arise News
-- **2027 Nigerian Elections: NDI Mission Raises Alarm On Electoral Violence, Voters Register, Gives INEC Recommendations - Sahara Reporters** (NDI (Google News), 2026-12-06) https://news.google.com/rss/articles/CBMivwFBVV95cUxOaktTWU9zWEltVDBLcEpxaFhKVHlzY2Z1RzRrUk0zZmtCX29Ca3Nrb2RwNi1ocmdKVXBKSTRPUWtIRkdWNTQ5TkRhaWZHNHdvYVNKQWp2MFNKcG1rZEg5b192aFMxU2tkZ1dTaUh1bTFfNndLR19TUFNCX3l6bE04U0VSaXk2djVKeUpSR25MemlZTW1MOTRGR2V6NW1QN3BmZ1l0TVhPX09zeHQ5aThIRkFPTHI0UUhCYnNvTlo2UQ?oc=5
-  2027 Nigerian Elections: NDI Mission Raises Alarm On Electoral Violence, Voters Register, Gives INEC Recommendations Sahara Reporters
-- **2027 elections face violence, credibility fears — NDI - Punch Newspapers** (NDI (Google News), 2026-12-05) https://news.google.com/rss/articles/CBMigAFBVV95cUxPMlZrTFpUR0h3VVdEYjRSTTBWbU91SU41RndjekUtUDUyVURURUE4aDJuZnBIUzRwUGFKdXFTY1BZd0pPNXhXUkVJblFKSndGWTlicTZqeWNRR242Q05tamRVdDQtRzd0RXFEY24xeUVfWWpuOUNqX0Z4QWh1UElwcg?oc=5
-  2027 elections face violence, credibility fears — NDI Punch Newspapers
-- **2027: NDI releases pre-election assessment results, warns over election preparedness, lists key recommendations - Daily Post Nigeria** (NDI (Google News), 2026-12-05) https://news.google.com/rss/articles/CBMi2AFBVV95cUxNWlpubEp2Z1NZcFBEUkF2M1F5bTNCbElETFplU3VmZVQ1b21RVjE2cHYwVWJDbjUwTkdkTzNLaDN6LVhVMmFTZG9lbTR3N2EtbG1pdm9vcUMxdzRqN29NS01RS0hTbHN3cjJ2MUxMb25lc2JCT3ZnaDRfam56SXFzSmV0b05oY2FxQWxhclBhcE90THN3Z1FoSUFlNWpWWGtmSnFZSnRLVl9Wa0l5UW96N0owejdkX0c1ZmdwMHlJcnJzcUhqZE5sRVhSa2F1MUZYVnUzazJvMzI?oc=5
-  2027: NDI releases pre-election assessment results, warns over election preparedness, lists key recommendations Daily Post Nigeria
-- **NDI Warns of Electoral Violence, Questions Over Results Ahead of 2027 Elections - Real Broadcasting Network** (NDI (Google News), 2026-12-05) https://news.google.com/rss/articles/CBMirwFBVV95cUxQbnduRzBOSk0tcDQwdTJaSDdFWVZacWUwNU1DSklzbVJQVkJrbFRvbFJLbUdfSXhBY1RBQm82MDFUT1JIbkxST0xUTjFWaGZ1YWxBdXVnR0xpSWNvcWJFTkhKd3BhNmlJWG81N0FkOWE1bWtzYWxId04zU1VScUtESC1Ea19nYW1BMnlSNkxNQW9pZ05vWGtlUjdhSlBVdS1zU2pkMHBsTFNOTlRsTW1F?oc=5
-  NDI Warns of Electoral Violence, Questions Over Results Ahead of 2027 Elections Real Broadcasting Network
-- **Netflix’s GlowNet AI Turns Low-Quality 8-Bit Videos Into Stunning 16-Bit 4K HDR Footage - Wccftech** (Blackmagic (Google News), 2026-12-05) https://news.google.com/rss/articles/CBMisgFBVV95cUxPUkZud2d5NVZhSTRSR0VwbUEwNlBHZGVIdTUyMUYxQjVja3VEWi1wVFhicnBxZ3JrYXFJMTg5U0VJQmFQTzV0RzV0SWVhaGcyaHhsaWhrWW1Md2RFYmdtaTVHSDRSVEMzVUpRMG5KNDlsNWdaeS1YZVRlaktBZ3NzLWdPWS0weG1abE1RaU5STmFiQVUzckN5ZzN3bVhnQk1hSEtIVEVrWVBNODJvWkdpUjFB0gGyAUFVX3lxTE9SRm53Z3k1VmFJNFJHRXBtQTA2UEdkZUh1NTIxRjFCNWNrdURaLXBUWGJycHFncmthcUkxODlTRUlCYVBPNXRHNXRJZWFoZzJoeGxpaGtZbUx3ZEViZ21pNUdINFJUQzNVSlEwbko0OWw1Z1p5LVhlVGVqS0Fnc3MtZ09ZLTB4bVpsTVFpTlJOYWJBVTNyQ3lnM3dtWGdCTWFIS0hURWtZUE04Mm9aR2lSMUE?oc=5
-  Netflix’s GlowNet AI Turns Low-Quality 8-Bit Videos Into Stunning 16-Bit 4K HDR Footage Wccftech
-- **Nikon Announced the Z70: A $2,200 APS-C Camera With Internal 8K/60p RAW Recording - Y.M.Cinema** (Blackmagic (Google News), 2026-12-05) https://news.google.com/rss/articles/CBMia0FVX3lxTE4xaDNwcnAwVUNZMWJCVmtHWU5OTV84S0hQSkRfRFlPZG9kODFSbVBoQUpMdWJfRTh6ek12NEFYWldub0tjcGRCRk5BZFJqMzRtTndTWDh2c1RfeHE3RXR3SVgzU2d0V0VDWDJZ?oc=5
-  Nikon Announced the Z70: A $2,200 APS-C Camera With Internal 8K/60p RAW Recording Y.M.Cinema
-- **Beyond unpaid salaries: Experts call for overhaul of S. Sudan’s economic governance - Eye Radio** (Blackmagic (Google News), 2026-12-05) https://news.google.com/rss/articles/CBMipAFBVV95cUxOUE1WQ3B6ZFEyTTU2Y2lJREw0SHh3YVVBRHUyam0wcFh1bklJTUhZRjkwOUhJRHhRaks5NUtJN3lvM0o3UkY0U0tfSEFfSGZkMlpBb2FRbERXU0U2V3FjZEQ2X01PeVlpeU52MkVCQXFoWG5WNUowdE5ISlJPYTZBUkdtOXg0TnZQX0JjQnozN1Voel9sQ2JBejEwVE1KUm9mT2lQLdIBqgFBVV95cUxNbTBwM1o2Y1Y5NzdpVHo4eDNFZmUxSnpvajU5ZFFYaERxUDJjRWg1Q3NyTVBra3hUOGdzYXZ1TlFfWE5IbUFQOTFMZ0NmQnh3R3d0SWZIOWtrZ2gxaXoxVmR3Nk93Rks1ZnhrLW11eWtxOHV4V1ZXUXB4OHpYQ2ltY0dQb044a0Q1UmNySlNXUU5QdElCVFpHUHZLSExwNUl6X19XN0NzNU00Zw?oc=5
-  Beyond unpaid salaries: Experts call for overhaul of S. Sudan’s economic governance Eye Radio
+- **Dropmotion makes short work of lower thirds - Digital Production** (Blackmagic (Google News), 2026-12-07) https://news.google.com/rss/articles/CBMic0FVX3lxTE1teFJxcFpqOHdVT0JWNUg2SlVTT0F1S0hyM3JZM2wtbEJUN0Z6c1l5N1c5SWZpeTBaSTBHekl4cm9ZcFlic1E3bV9OWmVKVnJoV2lURHVGeHlydk5mZUpvS1VWLVNmdVpMcmlrWGVnNjB1MjA?oc=5
+  Dropmotion makes short work of lower thirds Digital Production
+- **remotion-dev/remotion v4.0.549** (Remotion, 2026-12-07) https://github.com/remotion-dev/remotion/releases/tag/v4.0.549
+  What's Changed @remotion/effects : Add repeatingLinearGradient() for two-color bands by @JonnyBurger in #13712 @remotion/player : Replace experimental audio keep-alive flag with audioContextMode by @JonnyBurger in #13785 Add vlt package manager support by @ruyadorno in #13687 remotion : Fix duration
+- **NDI 6.4 adds recording, playback, and sharper graphics - Inavate Magazine** (NDI (Google News), 2026-12-07) https://news.google.com/rss/articles/CBMiogFBVV95cUxOdnhkLS1PeDVfRGZ3RjVDUnpEblpyeDc4NHhqUXBXT08wY1dxTGFrYUNfRHVnNjAxNXJVa0sxYk5TMHhFN2JVN1JtWUdhYzVqdUM0TFl0bFdGd3JMM0hrWU1PeDB5eHhVVFMwMHQ1OXJNem0wOWtRTG9UX0tKNTVzNVhMSTVTUThBb2lpdmRNdTdIb19fME5mcE1DRlVEUDlKSmc?oc=5
+  NDI 6.4 adds recording, playback, and sharper graphics Inavate Magazine
+- **Media - Blackmagic Design** (Blackmagic (Google News), 2026-12-07) https://news.google.com/rss/articles/CBMiakFVX3lxTE4zQjhTRS1pVjNTT3dPb0NOYlFKbFdHNnVVSFFMVzFpSC1GdVdPWXg2ODNFa05MOXF4WDVCYmR0UGxabldlRE12ZFcxTjVtRXVlc1ZTcEpzYVZVTHJ2VGxKLW1iTHN5NUpPSGc?oc=5
+  Media Blackmagic Design
+- **bitfocus/companion satellite-protocol-v0.3.1** (Bitfocus Companion, 2026-12-06) https://github.com/bitfocus/companion/releases/tag/satellite-protocol-v0.3.1
+  @companion-app/satellite-protocol v0.3.1
+- **bitfocus/companion satellite-protocol-v0.3.0** (Bitfocus Companion, 2026-12-06) https://github.com/bitfocus/companion/releases/tag/satellite-protocol-v0.3.0
+  @companion-app/satellite-protocol v0.3.0
+- **bitfocus/companion Bitfocus Companion v5.1.4** (Bitfocus Companion, 2026-12-06) https://github.com/bitfocus/companion/releases/tag/v5.1.4
+  📦 Downloads available at https://bitfocus.io/account/downloads 💵 Donate to the project at open collective https://opencollective.com/companion Companion v5.1.4 - Release Notes 🐞 BUG FIXES a button whose drawing stalls the renderer is shown as a placeholder, rather than eventually stopping all drawin
+- **After three years of waiting, South Sudan’s tallest man finally meets Kiir - Eye Radio** (Blackmagic (Google News), 2026-12-06) https://news.google.com/rss/articles/CBMimgFBVV95cUxNX3VlaHdOeDNtVjdEUzdsRXVxSU10UjM4OWhKaWp3RmhoaUpHT1ZuMlVsV1FEeVFQVVota18zUmtjTXVKSnZNMjlDLUFENm1LeDRsc3B5bnBHNHBBS0Voa3NxT25pSG1sYm9aZHp4dzV1dzZKU3BROWZpelZLbnJBd2tQRmF0a0pvTG02a04zOFVvSkNUcWw5YVln0gGfAUFVX3lxTE11dFhMcnMzX1Zwa1EyZkd3Q2hXZFY3ZlZ2NVg2YUZIVXgtS25zSm1hRlRFOUlBZjZyWnBmVHhQVVAtUVU4UlZoRFQtX3ZCa1R0d2ZVaW1oZDV1bi1PdGpwUVNWXzdnbkxMSzdtOW1LbWc5YzJTVlFkRWROMnI3U0prOW9vNWhpVW1ZZ2JoU0ZOR293WVE5bTg1cTJoNDIxZw?oc=5
+  After three years of waiting, South Sudan’s tallest man finally meets Kiir Eye Radio
+- **ARRI’s New Americas CEO Signals a Stronger Push Beyond Cinema - Y.M.Cinema** (Blackmagic (Google News), 2026-12-06) https://news.google.com/rss/articles/CBMimAFBVV95cUxOSlpwaGpSZDlHM3ZNSU9RSGgxYWZVR1V6d0hSZ1FWRzIxMEh2SVc3YnIzMHNTN0hfeDhkM2RrazhET3lWUUplWGx1OGpaRHdPTnlTWGNIZmktZUoyZzJ6dFhrM3hQTUl6dUpSaDVPZ1l5cWNEbUxSY2lKQ2x6Q2tYa1d3R290QVFPcmhrbXZmRzhPVG9EWVRZLQ?oc=5
+  ARRI’s New Americas CEO Signals a Stronger Push Beyond Cinema Y.M.Cinema
 
-## Agents, code et automatisation
+## Modèles et labos
 
-- **openai/codex 0.176.0-alpha.25** (OpenAI Codex, 2026-12-06) https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.25
-  Release 0.176.0-alpha.25
-- **Top 100 Papers of 2026 — NeurIPS 2026 Preview with alphaXiv** (Latent Space, 2026-12-06) https://latent.space/p/top_100_papers_of_2026_neurips_2026_preview_with_alphaxiv/
-  Which AI papers from 2026 are worth reading in full? We asked five people to bring one pick each. We got four papers. Daniel and swyx both picked Recursive Language Models. Explore all 100 papers in our 2026 Paper Index ( https://lspapers.netlify.app/ ...
-- **openai/codex 0.176.0-alpha.24** (OpenAI Codex, 2026-12-06) https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.24
-  Release 0.176.0-alpha.24
-- **openai/codex 0.176.0-alpha.23** (OpenAI Codex, 2026-12-06) https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.23
-  Release 0.176.0-alpha.23
-- **google-gemini/gemini-cli Release v0.73.0-nightly.20261206.g8ba1fdb29** (Gemini CLI, 2026-12-06) https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-nightly.20261206.g8ba1fdb29
-  Full Changelog : v0.73.0-nightly.20261205.g8ba1fdb29...v0.73.0-nightly.20261206.g8ba1fdb29
-- **openai/codex 0.176.0-alpha.22** (OpenAI Codex, 2026-12-06) https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.22
-  Release 0.176.0-alpha.22
-- **Claude Coke: Would Al agents buy cocaine from the dark web?** (Hacker News Claude, 2026-12-06) https://ghollbeck.github.io/claude-coke-blog/
-  87 points, 56 commentaires HN
-- **I gave Claude a $100 drone and some instructions** (Hacker News Claude, 2026-12-05) https://oleksgorpynich.com/blog/claude-drone
-  210 points, 72 commentaires HN
-- **openai/codex 0.176.0-alpha.21** (OpenAI Codex, 2026-12-05) https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.21
-  Release 0.176.0-alpha.21
-- **openai/codex 0.176.0-alpha.20** (OpenAI Codex, 2026-12-05) https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.20
-  Release 0.176.0-alpha.20
-- **openai/codex 0.176.0-alpha.19** (OpenAI Codex, 2026-12-05) https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.19
-  Release 0.176.0-alpha.19
-- **openai/codex 0.176.0-alpha.18** (OpenAI Codex, 2026-12-05) https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.18
-  Release 0.176.0-alpha.18
-- **Claude refuses to share information on Dario Amodei's wife** (Hacker News Claude, 2026-12-05) https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario/
-  159 points, 82 commentaires HN
+- **LLM UI Smells & How to Avoid Them** (Simon Willison, 2026-12-07) https://simonwillison.net/2026/Dec/7/llm-ui-smells/
+  LLM UI Smells & How to Avoid Them Everyone is familiar with the tells of LLM-generated text - "worth naming", "No X, no Y", "that's why X mattered", etc . The more you lean into tools like Claude to help with UI design the more you start to notice the tells that show up in that context as well. Tayl
+- **Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)** (Simon Willison, 2026-12-06) https://simonwillison.net/2026/Dec/6/datasette-apps/
+  Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6) Datasette Apps are HTML+JavaScript applications that live inside Datasette, running in a sandbox that allows them controlled access to run queries against attached databases. In this video demo I use D
+- **Making open-source models reliable research assistants for mathematicians** (Hacker News IA, 2026-12-06) https://hy.tencent.ai/research/hymath?langVersion=en
+  936 points, 327 commentaires HN
 
 ## Business, prix et régulation
 
-- **Brooklyn art space faces backlash after hosting Palantir holiday party** (The Verge IA, 2026-12-05) https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party
-  Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have spoken out against Pioneer Works. And it was forced to cancel its Press Play li
-- **OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’** (TechCrunch IA, 2026-12-05) https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/
-  OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.
-- **OpenAI and Anthropic found ‘weaknesses’ in internet cryptography** (The Verge IA, 2026-12-05) https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography
-  OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed these weaknesses to the
-- **YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts** (TechCrunch IA, 2026-12-05) https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/
-  YouTube stopped short of removing or fully demonetizing AI-generated music.
-- **Jensen Huang does not recall** (TechCrunch IA, 2026-12-05) https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/
-  Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.
-- **How to train your robot, with Odyssey CEO Oliver Cameron** (The Verge IA, 2026-12-05) https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation
-  We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real world. Oliver spent years working on self
+- **Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation** (TechCrunch IA, 2026-12-06) https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/
+  Anything is recommending that its app-building customers migrate to rival Replit.
+- **SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing** (TechCrunch IA, 2026-12-06) https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/
+  This was probably inevitable.
+- **Attorney General Todd Blanche doesn’t think Nvidia committed any crimes** (TechCrunch IA, 2026-12-06) https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/
+  The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.
+- **Apple could build an App Store for AI agents** (The Verge IA, 2026-12-06) https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store
+  We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of the App Store. But the latest from Bloomberg's Mark Gurman suggests the company m
+- **Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’** (TechCrunch IA, 2026-12-06) https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/
+  Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”
+- **YouTube is demonetizing AI music** (The Verge IA, 2026-12-06) https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music
+  YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from their royalty pools. It's also launching a new likeness detection tool for flagging AI imitators th
