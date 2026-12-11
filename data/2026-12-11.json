@@ -1,0 +1,680 @@
+[
+ {
+  "source": "Anthropic news",
+  "family": "Modèles et labos",
+  "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+  "url": "https://www.anthropic.com/news/risk-report-updates",
+  "summary": "nouveau lien repéré sur la page source",
+  "date": "2026-12-11T18:54:12.145462+00:00"
+ },
+ {
+  "source": "Higgsfield blog",
+  "family": "Vidéo, image et audio génératifs",
+  "title": "Editorials Higgsfield Musical Cards: Make a Personalized Song Card With AI 6 min · Dec 10, 2026 Read now",
+  "url": "https://higgsfield.ai/blog/higgsfield-musical-cards",
+  "summary": "nouveau lien repéré sur la page source",
+  "date": "2026-12-11T18:54:12.145462+00:00"
+ },
+ {
+  "source": "Higgsfield blog",
+  "family": "Vidéo, image et audio génératifs",
+  "title": "Guides How to Turn a Manga or Webtoon into Anime with AI 12 min · Dec 11, 2026",
+  "url": "https://higgsfield.ai/blog/how-to-turn-manga-into-anime-with-ai",
+  "summary": "nouveau lien repéré sur la page source",
+  "date": "2026-12-11T18:54:12.145462+00:00"
+ },
+ {
+  "source": "Higgsfield blog",
+  "family": "Vidéo, image et audio génératifs",
+  "title": "Creator Stories Soungyun Park and Woojin Park: How Two Filmmakers Made MUTE on Higgsfield After Work 16 min · Dec 11, 2026",
+  "url": "https://higgsfield.ai/blog/soungyun-park-woojin-park-mute",
+  "summary": "nouveau lien repéré sur la page source",
+  "date": "2026-12-11T18:54:12.145462+00:00"
+ },
+ {
+  "source": "NDI (Google News)",
+  "family": "Montage, motion et broadcast",
+  "title": "Tagboard Releases Free Tagboard Desktop App for Sending Graphics to NDI Switchers - Wisevoter",
+  "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPVllGSGFVblJWV1poQUVYVzEwUUZTTzA3X202Tk1uZWw4UjRMNDQ5d0RDNGFiOGhlR2pYczduR1kweDlxNlpNNGMxU0FiTzc4aWh4cm1BWGo0MXJVdG1QcEItdExBMFlYOE5kWEI1R3JyX0d4SmdiZnV3V2dqNFpLdEk5WQ?oc=5",
+  "summary": "Tagboard Releases Free Tagboard Desktop App for Sending Graphics to NDI Switchers Wisevoter",
+  "date": "2026-12-11T17:30:00+00:00"
+ },
+ {
+  "source": "NDI (Google News)",
+  "family": "Montage, motion et broadcast",
+  "title": "Tagboard Adds Scheduled Graphics Playlists to Tagboard Producer for Screens Without a Graphics Operator - Wisevoter",
+  "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdTF6SWJ5UUtxdEIyV3FpYWI3enNxeGFIX3pLWlJWZ0FzSDZOMVo3dTZEMGRoWm54SjFuaW8tUHE1Y2VLemZMcjdKcEFuMEd6RlZrU1l0ZU1ZZkU3Wi1tYlJTNXFyem92OFVIQ0pjNHlxSUNhOEx4Tno5YjF3aC1aY3lyVzdwZGNRZ2RMOUN3?oc=5",
+  "summary": "Tagboard Adds Scheduled Graphics Playlists to Tagboard Producer for Screens Without a Graphics Operator Wisevoter",
+  "date": "2026-12-11T17:30:00+00:00"
+ },
+ {
+  "source": "Hacker News Claude",
+  "family": "Agents, code et automatisation",
+  "title": "Claude suspected I was removing DRM from Kindle books (I own) & shut itself down",
+  "url": "https://twitter.com/jcenters/status/2131159012800626885",
+  "summary": "200 points, 155 commentaires HN",
+  "date": "2026-12-11T16:36:22+00:00",
+  "hn": "https://news.ycombinator.com/item?id=50855390"
+ },
+ {
+  "source": "TechCrunch IA",
+  "family": "Business, prix et régulation",
+  "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+  "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+  "summary": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power.",
+  "date": "2026-12-11T16:10:27+00:00"
+ },
+ {
+  "source": "TechCrunch IA",
+  "family": "Business, prix et régulation",
+  "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+  "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
+  "summary": "U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley’s most sought-after frontier AI researchers.",
+  "date": "2026-12-11T16:05:06+00:00"
+ },
+ {
+  "source": "TechCrunch IA",
+  "family": "Business, prix et régulation",
+  "title": "Jensen Huang had another bad day in Congress",
+  "url": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
+  "summary": "\"I don't know if it's criminal activity or just incredible neglience,\" Rep. Pat Fallon told reporters. \"It's just nothing good.\"",
+  "date": "2026-12-11T15:59:27+00:00"
+ },
+ {
+  "source": "NDI (Google News)",
+  "family": "Montage, motion et broadcast",
+  "title": "Tagboard Releases Desktop App to Send HTML5 Graphics to NDI Switchers With Transparency - Sports Video Group",
+  "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOX0FaOERBU21MU2VsVm5LVXJhUmN2d3gwbWlRcy1Ja1FPeDhUZFJlSU9CaldDM0pCVzVub1dqWS1nRzNuQS1iMzI1X2ZPUnI0REQ1Y3c2cnA0MUp5MGhJVHRkQjBmSUZoMTB2T0RWbnkxeEVZb0xXWkdrd0pBTDBhdXVnUlNuREVpNjJ2R0w3Mkwzd0pTOFV2azMtQXYtWUdGb0s0QjRQcklLcjVTUTlvY2RiUXBiaXlPLVlaUWtxeWpMYjF0ZHc?oc=5",
+  "summary": "Tagboard Releases Desktop App to Send HTML5 Graphics to NDI Switchers With Transparency Sports Video Group",
+  "date": "2026-12-11T15:46:46+00:00"
+ },
+ {
+  "source": "The Verge IA",
+  "family": "Business, prix et régulation",
+  "title": "The minimalist phones are starting to figure it out",
+  "url": "https://www.theverge.com/gadgets/1054342/minimalist-phones-best-apps-light-commodore",
+  "summary": "For more than a decade now, the team building the Light Phone has been hearing the same bit of feedback over and over. I love your phone, people always say, and once it has this one other thing, I'm in. Over time, Light has added some of those things to its phones; the Light Phone […]",
+  "date": "2026-12-11T15:00:00+00:00"
+ },
+ {
+  "source": "Google DeepMind blog",
+  "family": "Modèles et labos",
+  "title": "Easing power grid congestion",
+  "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+  "summary": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
+  "date": "2026-12-11T14:59:34+00:00"
+ },
+ {
+  "source": "Blackmagic (Google News)",
+  "family": "Montage, motion et broadcast",
+  "title": "mediaSaaS Debuts Enterprise Edit to Enhance Broadcast Production Workflows - TVTechnology",
+  "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNOFBYZzBieVZlSlM4TFVoeS1fbVFLeEVwM3A5V2NKd0lCM1prQkVDOXVXMnRtX3k1VndTT3UyazhSQmc1NGs3MndpNGhJQnJ5aWNIS2NkMnYycWwxR3F6NVV5bEVmY0g0OHhkaHpJa3VLVU12TjNvRnlDc3JCc2psVVVLdjg1SURQM3hTcDBHb2NpVmcwLXBDbkRrY1c0OVh6akhULVV0RW43SFFubXgtZjFrRVN3anRCd3Vpb1pxV3FaUQ?oc=5",
+  "summary": "mediaSaaS Debuts Enterprise Edit to Enhance Broadcast Production Workflows TVTechnology",
+  "date": "2026-12-11T14:12:11+00:00"
+ },
+ {
+  "source": "The Verge IA",
+  "family": "Business, prix et régulation",
+  "title": "Meta’s Muse Charm is a little too cute",
+  "url": "https://www.theverge.com/tech/1053803/meta-muse-charm-ai-review",
+  "summary": "The Muse Charm lives up to its name: It is charming. But after using it for a week, I can't for the life of me tell you who it's for. I mean, I do know who it's for. It's for Mark Zuckerberg, who wants to get a piece of hardware into your hands that isn't […]",
+  "date": "2026-12-11T13:00:00+00:00"
+ },
+ {
+  "source": "The Verge IA",
+  "family": "Business, prix et régulation",
+  "title": "Elizabeth Warren is sharpening her knives for the AI industry",
+  "url": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
+  "summary": "Sen. Elizabeth Warren (D-MA) is ready to use her power as incoming chair of the Senate Banking Committee to rein in AI - even if it means threatening executives with prison. \"Companies and executives shouldn't be able to escape civil and criminal accountability for harms their AI models cause,\" Warren said in a speech at […]",
+  "date": "2026-12-11T13:00:00+00:00"
+ },
+ {
+  "source": "NDI (Google News)",
+  "family": "Montage, motion et broadcast",
+  "title": "Kiloview Releases Integration Plugins for Q-SYS and Crestron Control Platforms - Wisevoter",
+  "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbElTUldLeDg5MDRlVEpNSWprVVFlV0RZRUI5ZUxGZXpHcEZSMk1GWTdSQUlhR3BNOW5BVWtLelVpY0Y5RWVXcU1NWi1ucGtpMWFvQlE0VXBHU2JhaEtuN3NMX0pBRXlRQ0ZiNXNTbmQ4UnJvWXpWYTZNOThodnRGS0gyVmkxREg2?oc=5",
+  "summary": "Kiloview Releases Integration Plugins for Q-SYS and Crestron Control Platforms Wisevoter",
+  "date": "2026-12-11T10:12:00+00:00"
+ },
+ {
+  "source": "NDI (Google News)",
+  "family": "Montage, motion et broadcast",
+  "title": "Kiloview Launches Q-SYS And Crestron Plugins - UK Broadcast News | 11/12/2026 - 4RFV",
+  "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOMkNpckMzUnZRZWxQS3g3cV9kNDNzSkN4UXNoak4tdzNrY1AyVVN3eVJGamFrdW9jeEtKX3VNRzNxbWFXN2o4Q19zTkhsXzNncmZCUE1ibVotd0dfMG4wdUJESGpwcEQyeGpmMHhWNVFfNnBlQmlSZTdzczlBUExkQ2JkVU80TkdVLXpZNzk2WXM?oc=5",
+  "summary": "Kiloview Launches Q-SYS And Crestron Plugins - UK Broadcast News | 11/12/2026 4RFV",
+  "date": "2026-12-11T09:46:07+00:00"
+ },
+ {
+  "source": "The Verge IA",
+  "family": "Business, prix et régulation",
+  "title": "After outcry, Chamberlain decides it doesn’t own your data",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
+  "summary": "On Friday, we told you how garage door opener giant Chamberlain had seemingly given itself a forever license to do anything it wants with your data, including training AI, in new MyQ Terms of Service effective January 6th for Chamberlain and Liftmaster openers and cameras. But it appears the company has thought better of that. […]",
+  "date": "2026-12-11T09:07:13+00:00"
+ },
+ {
+  "source": "Hacker News IA",
+  "family": "Modèles et labos",
+  "title": "OpenFace – A permanent archive for open-source AI models",
+  "url": "https://openface.co/",
+  "summary": "651 points, 131 commentaires HN",
+  "date": "2026-12-11T08:57:01+00:00",
+  "hn": "https://news.ycombinator.com/item?id=50850418"
+ },
+ {
+  "source": "Simon Willison",
+  "family": "Modèles et labos",
+  "title": "Unpatched critical vulnerabilities in orjson",
+  "url": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/",
+  "summary": "Unpatched critical vulnerabilities in orjson Trail of Bits found critical vulnerabilities in the orjson Python/C JSON parsing library, and were unable to get the maintainer to release a patched version. If you use it to handle JSON from untrusted sources (a very common use case for that library) you should act now. Removing it entirely or switching to the new meteorjson fork are two good options. ",
+  "date": "2026-12-11T08:30:19+00:00"
+ },
+ {
+  "source": "Blackmagic (Google News)",
+  "family": "Montage, motion et broadcast",
+  "title": "Sony’s Upcoming Camera Sensors for 2027: From 33MP to 180MP - Y.M.Cinema",
+  "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8wNHplS2VqdXo3OVVtV1VmWlVPYjF1ZDdGY2kwV1RWWDBxbUpkRm1scVQ4cklybGloS2gyNmlENV80Zy1lVjRweExEczFwaEMyXzZSWnF1M1ZDb0dkd0QtYlR1d1RncXdROGhOcDRTaVBseFk?oc=5",
+  "summary": "Sony’s Upcoming Camera Sensors for 2027: From 33MP to 180MP Y.M.Cinema",
+  "date": "2026-12-11T08:24:58+00:00"
+ },
+ {
+  "source": "MCP servers (repo)",
+  "family": "Agents, code et automatisation",
+  "title": "modelcontextprotocol/servers v2.8.0",
+  "url": "https://github.com/modelcontextprotocol/servers/releases/tag/v2.8.0",
+  "summary": "Packages Package Version Registry In this release @modelcontextprotocol/server-everything 2.4.1 npm unchanged @modelcontextprotocol/server-filesystem 2.4.3 npm published @modelcontextprotocol/server-memory 2.2.3 npm unchanged @modelcontextprotocol/server-sequential-thinking 2.2.1 npm unchanged mcp-server-fetch 2026.12.11 PyPI published mcp-server-git 2026.12.11 PyPI published mcp-server-time 2026.",
+  "date": "2026-12-11T08:00:33+00:00"
+ },
+ {
+  "source": "TechCrunch IA",
+  "family": "Business, prix et régulation",
+  "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+  "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+  "summary": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.",
+  "date": "2026-12-11T07:41:20+00:00"
+ },
+ {
+  "source": "OpenAI Codex",
+  "family": "Agents, code et automatisation",
+  "title": "openai/codex 0.177.1",
+  "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.1",
+  "summary": "Changelog Full Changelog: rust-v0.177.0...rust-v0.177.1",
+  "date": "2026-12-11T05:55:21+00:00"
+ },
+ {
+  "source": "NDI (Google News)",
+  "family": "Montage, motion et broadcast",
+  "title": "Discover INOGENI’s Innovations at ISE - Content + Technology",
+  "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1vaXNfcTlEMFA3YUc2YTdWRVpzS3BaSEhZYUppVGQ4aXJ5ZFp3RjB4OEFMR080UVFvVzNQRzl1cXp1bjIwRjZYNmFNYXVHVnpvbmlZOHdlVXNieWRKSW9TYnhyMlk0SDItT2gzRktNS1kxT2hrTTczd2htZmI?oc=5",
+  "summary": "Discover INOGENI’s Innovations at ISE Content + Technology",
+  "date": "2026-12-11T04:51:20+00:00"
+ },
+ {
+  "source": "OpenAI Codex",
+  "family": "Agents, code et automatisation",
+  "title": "openai/codex 0.176.1",
+  "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.1",
+  "summary": "Changelog Full Changelog: rust-v0.176.0...rust-v0.176.1",
+  "date": "2026-12-11T04:48:01+00:00"
+ },
+ {
+  "source": "OpenAI Codex",
+  "family": "Agents, code et automatisation",
+  "title": "openai/codex 0.178.0-alpha.3",
+  "url": "https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.3",
+  "summary": "Release 0.178.0-alpha.3",
+  "date": "2026-12-11T03:26:11+00:00"
+ },
+ {
+  "source": "Hacker News IA",
+  "family": "Modèles et labos",
+  "title": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
+  "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
+  "summary": "886 points, 461 commentaires HN",
+  "date": "2026-12-11T02:39:54+00:00",
+  "hn": "https://news.ycombinator.com/item?id=50847856"
+ },
+ {
+  "source": "Hacker News Claude",
+  "family": "Agents, code et automatisation",
+  "title": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
+  "url": "https://twitter.com/echinaceous/status/2130878499208724658",
+  "summary": "489 points, 271 commentaires HN",
+  "date": "2026-12-11T01:58:35+00:00",
+  "hn": "https://news.ycombinator.com/item?id=50847550"
+ },
+ {
+  "source": "Blackmagic (Google News)",
+  "family": "Montage, motion et broadcast",
+  "title": "Dell UltraSharp 32 4K QD-OLED review: A monitor that calibrates itself - GadgetGuy",
+  "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNS0FTRjlPbk5zZGJtWC1BdGlZZDd2VWRtMlV4TUtmMGV2bGk3MExuVXZ3U0k3Ump4Z2ZTY3hTS1dzZUxoVFN5LTV6c0lVMTJZaGNBRzN5LUU2djJlTThhYzgtNWxIVGw3eEI3eHVNODFJdldaQTJOTnhEOTRRSGZ6V1Q5VlcwYl9GSmdjeXZzV3JtZGFleks3UmdHV1p3ZV9W?oc=5",
+  "summary": "Dell UltraSharp 32 4K QD-OLED review: A monitor that calibrates itself GadgetGuy",
+  "date": "2026-12-11T01:35:55+00:00"
+ },
+ {
+  "source": "Gemini CLI",
+  "family": "Agents, code et automatisation",
+  "title": "google-gemini/gemini-cli Release v0.75.0-nightly.20261211.g3b93d2ada",
+  "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.75.0-nightly.20261211.g3b93d2ada",
+  "summary": "What's Changed fix(core): keep error reports out of the shared temp directory by @Neal006 in #30088 fix(core): preserve literal backslashes in POSIX paths during normalization by @DavidAPierce in #30712 fix(core): harden wrapped Git policy checks and Git safety classifiers by @diegogodinezr in #30737 New Contributors @Neal006 made their first contribution in #30088 Full Changelog : v0.75.0-nightly",
+  "date": "2026-12-11T01:33:36+00:00"
+ },
+ {
+  "source": "TechCrunch IA",
+  "family": "Business, prix et régulation",
+  "title": "Nvidia’s stock gives back its Huang bump entirely",
+  "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
+  "summary": "Jensen Huang received a hero's welcome on November 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it.",
+  "date": "2026-12-11T00:55:42+00:00"
+ },
+ {
+  "source": "OpenAI Codex",
+  "family": "Agents, code et automatisation",
+  "title": "openai/codex 0.177.0",
+  "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.0",
+  "summary": "New Features Search installed ChatGPT plugins with /plugins in Cloud and mention them using autocomplete. ( #66558 , #66567 , #66589 ) Switch between conversations, side chats, and Command Center tasks while preserving live output and editor state. ( #66555 , #66565 , #66586 , #66599 ) Use numeric counts such as 3w and 2dd in Vim mode, alongside new P , X , and S bindings. ( #66562 , #66588 ) View",
+  "date": "2026-12-11T00:33:58+00:00"
+ },
+ {
+  "source": "OpenAI Codex",
+  "family": "Agents, code et automatisation",
+  "title": "openai/codex 0.178.0-alpha.2",
+  "url": "https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.2",
+  "summary": "Release 0.178.0-alpha.2",
+  "date": "2026-12-11T00:03:17+00:00"
+ },
+ {
+  "source": "OpenAI news",
+  "family": "Modèles et labos",
+  "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+  "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+  "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
+  "date": "2026-12-11T00:00:00+00:00"
+ },
+ {
+  "source": "Hugging Face blog",
+  "family": "Open source et recherche",
+  "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+  "url": "https://huggingface.co/blog/training-swarms-part-2",
+  "summary": "",
+  "date": "2026-12-11T00:00:00+00:00"
+ },
+ {
+  "source": "Hugging Face blog",
+  "family": "Open source et recherche",
+  "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+  "url": "https://huggingface.co/blog/hf-s3ream",
+  "summary": "",
+  "date": "2026-12-11T00:00:00+00:00"
+ },
+ {
+  "source": "Simon Willison",
+  "family": "Modèles et labos",
+  "title": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)",
+  "url": "https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/",
+  "summary": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10) I added database migrations to sqlite-utils in version 4 in July, then today I extended them to add CLI commands for creating new migrations in version 4.3 . Today's video shows how you can use the CLI tool to create and modify tables, recording those changes in a migrations.py file that can then b",
+  "date": "2026-12-10T23:29:13+00:00"
+ },
+ {
+  "source": "Simon Willison",
+  "family": "Modèles et labos",
+  "title": "sqlite-utils 4.3",
+  "url": "https://simonwillison.net/2026/Dec/10/sqlite-utils/",
+  "summary": "Release: sqlite-utils 4.3 As is increasingly the case this month, recording an advent calendar video about migrations in sqlite-utils inspired me to add a new feature: you can now create and update migration files using the CLI . Here's an example: sqlite-utils create-table creatures.db \\ creatures id integer name text --pk id -R sqlite-utils add-column creatures.db \\ creatures weight float --reco",
+  "date": "2026-12-10T23:17:18+00:00"
+ },
+ {
+  "source": "Claude Code changelog",
+  "family": "Agents, code et automatisation",
+  "title": "anthropics/claude-code v2.1.345",
+  "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.345",
+  "summary": "What's changed Added a way to resume workflows that failed or that you stopped: press p in /workflows . Agents that had finished don't run again Added Shift-click to select text in fullscreen mode without dragging. Click the start, then Shift-click the end. Works in terminals that pass Shift-clicks to Claude Code Added a notice for subscribers that fast mode draws from usage credits: at startup wh",
+  "date": "2026-12-10T22:04:55+00:00"
+ },
+ {
+  "source": "The Verge IA",
+  "family": "Business, prix et régulation",
+  "title": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
+  "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
+  "summary": "Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude thanks to HomeView Software Version 27.3, which launched today as the first major software update for the recently-released smart display, as reported by 9to5Mac. As part of the update, \"Supported third-party voice-based conversation apps automatically appear on HomeView when connected […]",
+  "date": "2026-12-10T21:59:56+00:00"
+ },
+ {
+  "source": "Latent Space",
+  "family": "Agents, code et automatisation",
+  "title": "Inside Lovable: Engineering the $13B Vibe Coding Machine — A Latent Space × Syntax.fm Special",
+  "url": "https://latent.space/p/lovable/",
+  "summary": "Give 100 coding agents the same problem and you can throw out every answer that fails to compile. What if all 100 pass? At AI Engineer CODE, we teamed up with Scott Tolinski of Syntax to ask Lovable cofounder and CTO Fabian ...",
+  "date": "2026-12-10T21:51:50+00:00"
+ },
+ {
+  "source": "The Verge IA",
+  "family": "Business, prix et régulation",
+  "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
+  "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+  "summary": "Nvidia CEO Jensen Huang says the company will adopt a new compliance policy in response to concerns about chip smuggling. In remarks prepared for a closed-door hearing before the US House Intelligence Committee, Huang says Nvidia will \"retain ownership\" of the computer systems it supplies to regional cloud providers, as reported earlier by Bloomberg. \"Had […]",
+  "date": "2026-12-10T21:28:16+00:00"
+ },
+ {
+  "source": "ComfyUI releases",
+  "family": "Open source et recherche",
+  "title": "comfyanonymous/ComfyUI v0.48.2",
+  "url": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.48.2",
+  "summary": "ComfyUI v0.48.2",
+  "date": "2026-12-10T21:24:53+00:00"
+ },
+ {
+  "source": "TechCrunch IA",
+  "family": "Business, prix et régulation",
+  "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
+  "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+  "summary": "The embattled Nvidia CEO testified in Congress for the third time this month.",
+  "date": "2026-12-10T21:20:03+00:00"
+ },
+ {
+  "source": "TechCrunch IA",
+  "family": "Business, prix et régulation",
+  "title": "Google engineer resigns over ‘reckless pace of AI development’",
+  "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
+  "summary": "After 14 years at Google, engineer Jeff Klingner has publicly resigned over the firm's break with its stance on building AI weapons and its \"reckless pace of AI development.\"",
+  "date": "2026-12-10T21:14:59+00:00"
+ },
+ {
+  "source": "Blackmagic (Google News)",
+  "family": "Montage, motion et broadcast",
+  "title": "Wasbir Hussain | Breakthrough Needed In Naga Peace Process - The Asian Age",
+  "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNY2NVaVhndzFmMUFWRVlYYlRVdlNpOThNTFZObzlqSmVnZzl0MjBBeEV5bkZYQXlXY05XYVF0WHQzTHRWNk56QXIwS0hhUlFtQzhvZ2Y5U0R6UEEwWnFRcFJsb3U3eXZxRE8xVkFkUzl0Tmk3N1RMcWJpNWc2SmNMS1k1aUk4b3NEMVVkZUpRcFIzRWk5YXJMYkNKcTZ6b3dXdU9pNUFvX1paZGd10gGyAUFVX3lxTE16bHhlQnhPTEd6SjJ1ZDhpNzBqUkVhSml2UkdGR3Z0YVEzdzBrdm1tVFJETjZPUm82MWk0cVRJNFpURW9fT3R6amFFazlwZEhUNDM3eEZMMGxrZkJWbTBrTGRvd3hZWGpNVDd6dWFjTW5XOTBkQ0pqcHhVR0Q1SVlRendRdGd3SllnaHZWbkREc3RZTXVDZ1prX0VJRDBOZF8ybGxwWVNHOEZPcF9lRURwX3c?oc=5",
+  "summary": "Wasbir Hussain | Breakthrough Needed In Naga Peace Process The Asian Age",
+  "date": "2026-12-10T20:15:30+00:00"
+ },
+ {
+  "source": "Ars Technica IA",
+  "family": "Business, prix et régulation",
+  "title": "Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says.",
+  "url": "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/",
+  "summary": "Panos Panay hints at smart glasses and various form factors.",
+  "date": "2026-12-10T19:48:22+00:00"
+ },
+ {
+  "source": "The Verge IA",
+  "family": "Business, prix et régulation",
+  "title": "Google’s new Gemini transcription models are built right into the app",
+  "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
+  "summary": "Google is launching two new AI models for audio transcription, and they'll be available to use inside the Gemini app, the company says. The models, Gemini Transcribe Live 1 and Gemini Transcribe 1, \"deliver higher accuracy\" and let users add as many as 1,000 custom terms, according to Google. Here's how Google describes the new […]",
+  "date": "2026-12-10T19:29:32+00:00"
+ },
+ {
+  "source": "Hugging Face blog",
+  "family": "Open source et recherche",
+  "title": "The Open Data Behind Nemotron Models",
+  "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+  "summary": "",
+  "date": "2026-12-10T19:15:09+00:00"
+ },
+ {
+  "source": "arXiv vidéo",
+  "family": "Open source et recherche",
+  "title": "MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search",
+  "url": "https://arxiv.org/abs/2612.17347v1",
+  "summary": "Multimodal large language models (MLLMs) are now capable of leveraging external search tools for visual question answering. However, existing multimodal deep research systems still exhibit shallow multimodal reasoning. Current benchmarks typically rely on a single image, after which retrieval and reasoning proceed largely in the textual domain. Likewise, most data generation pipelines remain text-",
+  "date": "2026-12-10T18:59:59+00:00"
+ },
+ {
+  "source": "arXiv vidéo",
+  "family": "Open source et recherche",
+  "title": "Code as Pixels: Language Model Programs for Better Image Diffusion",
+  "url": "https://arxiv.org/abs/2612.17346v1",
+  "summary": "Traditional computer graphics separates building a scene's layout and geometry from rendering it into pixels. By contrast, diffusion and flow-matching models dominate image generation and editing, yet struggle with text, layout, and structure. Natural language prompts cannot specify exact glyphs, counts, or spatial coordinates. Prior work steers generation in latent space via inversion, velocity e",
+  "date": "2026-12-10T18:59:58+00:00"
+ },
+ {
+  "source": "arXiv vidéo",
+  "family": "Open source et recherche",
+  "title": "SoPhy: Physically Plausible Video Generation via Self-Distillation",
+  "url": "https://arxiv.org/abs/2612.17344v1",
+  "summary": "Video diffusion models can synthesize visually realistic scenes but often struggle to generate physically plausible motion and interactions. Recent approaches address this limitation by transferring knowledge from separately pretrained video understanding models. We investigate whether useful physical guidance can instead be obtained from the generative model itself. Our approach builds on a simpl",
+  "date": "2026-12-10T18:59:55+00:00"
+ },
+ {
+  "source": "arXiv vidéo",
+  "family": "Open source et recherche",
+  "title": "MAGE: Metric Agentic Geometry Estimation using Accidental Rulers",
+  "url": "https://arxiv.org/abs/2612.17342v1",
+  "summary": "Modern geometry estimation models can reliably recover relative scene geometry from an image or video, but often struggle to accurately estimate its metric scale. Learning to estimate scale accurately requires large amounts of real-world data, which are difficult to collect outside of controlled indoor environments or driving vehicles. As a result, current metric depth estimators rely heavily on s",
+  "date": "2026-12-10T18:59:54+00:00"
+ },
+ {
+  "source": "arXiv vidéo",
+  "family": "Open source et recherche",
+  "title": "SoundingBoxes: What, When, and Where Sounds Occur in Videos",
+  "url": "https://arxiv.org/abs/2612.17343v1",
+  "summary": "Understanding the sounds in a video requires knowing what each sound is, when it occurs, and where it is coming from. Existing works address these questions through separate tasks, such as sound source localization, diarization, sound event detection, and captioning, leading to specialized models and disconnected outputs. We instead unify these into one task called dense audio-visual grounding and",
+  "date": "2026-12-10T18:59:54+00:00"
+ },
+ {
+  "source": "arXiv vidéo",
+  "family": "Open source et recherche",
+  "title": "Agentic Video Motion Editing with Point Tracks",
+  "url": "https://arxiv.org/abs/2612.17336v1",
+  "summary": "Many video edits change what happens rather than how things look: a pass should reach another player, or a ball should knock down all ten pins. Such motion edits must change the actions and the events they cause while keeping the rest of the video intact. Yet existing instruction-based editors and video generation models struggle with these tasks. We present an agentic framework for text-driven vi",
+  "date": "2026-12-10T18:59:33+00:00"
+ },
+ {
+  "source": "arXiv vidéo",
+  "family": "Open source et recherche",
+  "title": "Feed-Forward Long Sequence Streaming 3D Gaussian Splatting with Token Memory Retrieval",
+  "url": "https://arxiv.org/abs/2612.17335v1",
+  "summary": "Streaming feed-forward 3D Gaussian Splatting (3DGS) processes a stream of input images, enabling scalable reconstruction of long sequences and scene updates as new observations arrive. However, existing methods predict pixel-aligned Gaussians and therefore generate redundant Gaussians in overlapping regions, which make the representation heavy and expensive, accumulate misalignment across chunks, ",
+  "date": "2026-12-10T18:59:32+00:00"
+ },
+ {
+  "source": "arXiv agents",
+  "family": "Open source et recherche",
+  "title": "Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?",
+  "url": "https://arxiv.org/abs/2612.17333v1",
+  "summary": "AI systems are becoming increasingly capable of building their successors, turning recursive self-improvement (RSI) from an idea into a measurable capability. However, most existing benchmarks on RSI cover only limited settings with a focus on small models and limited GPU access. We introduce Mini-Frontier-Lab (MFL), a benchmark that emulates the development loop of frontier models. Our benchmark ",
+  "date": "2026-12-10T18:59:30+00:00"
+ },
+ {
+  "source": "arXiv agents",
+  "family": "Open source et recherche",
+  "title": "Instantons in Two-dimensional Yang-Mills from D1-Branes in Dual String Theory",
+  "url": "https://arxiv.org/abs/2612.17330v1",
+  "summary": "Recently, a bosonic string dual to chiral two-dimensional Yang-Mills at large $N_c$ and finite 't Hooft coupling has been put forward as a non-critical generalization of non-relativistic string theory. We propose that the flux-carrying Euclidean D1-branes that wrap the target torus in this string theory describe the instanton sectors of two-dimensional Yang-Mills. Using a target space regularizati",
+  "date": "2026-12-10T18:59:02+00:00"
+ },
+ {
+  "source": "arXiv agents",
+  "family": "Open source et recherche",
+  "title": "Cognitive Zeitgeist: Interactive Framework to map how Tools impact Humans",
+  "url": "https://arxiv.org/abs/2612.17326v1",
+  "summary": "Humans are fragile species, we evolved to survive in societies, working together, relying closely on how we model other humans' performance and behaviors, ultimately making information our survival currency. Cognitively, there is a tax on all information we input, output, process, keep, remember, and even when we forget. We built tools to help ourselves with all types of cognitive tasks, from stud",
+  "date": "2026-12-10T18:58:48+00:00"
+ },
+ {
+  "source": "arXiv agents",
+  "family": "Open source et recherche",
+  "title": "PhysHow: Grounding Procedural Knowledge into Physical Experience",
+  "url": "https://arxiv.org/abs/2612.17324v1",
+  "summary": "Coding agents improve quickly because every software task can be checked by running its tests. Physical procedures, however, have no such check. Over 200,000 online guides tell a person to \"rinse the test tube,\" but not that water enters only beneath the running spout or that a filled tube spills when tilted, details a robot can learn only by trying. We present PhysHow, which grounds written proce",
+  "date": "2026-12-10T18:58:45+00:00"
+ },
+ {
+  "source": "arXiv vidéo",
+  "family": "Open source et recherche",
+  "title": "Thinking with Spatial Evidence: 3D-Grounded Evidence Learning for Video Spatial Understanding",
+  "url": "https://arxiv.org/abs/2612.17323v1",
+  "summary": "Video spatial reasoning requires models to integrate visual information across frames to understand spatial relationships. Models trained with final-answer-only supervision can exploit biases in the training distribution without learning to identify the visual evidence that supports their predictions. This motivates explicit supervision of both what spatial evidence a model should extract and how ",
+  "date": "2026-12-10T18:58:24+00:00"
+ },
+ {
+  "source": "arXiv agents",
+  "family": "Open source et recherche",
+  "title": "On-Policy Self Distillation As Automatisation: When and Why Thinking Collapses in Reasoning Models",
+  "url": "https://arxiv.org/abs/2612.17319v1",
+  "summary": "On-policy self-distillation (OPSD) is a post-training technique in which a model teaches itself by distilling from a copy which is granted privileged context, such as the ground-truth answer to the task. It has been reported to match or outperform reinforcement learning with verifiable rewards, such as GRPO, while producing much shorter reasoning. However, on some tasks OPSD cuts reasoning so aggr",
+  "date": "2026-12-10T18:57:36+00:00"
+ },
+ {
+  "source": "arXiv vidéo",
+  "family": "Open source et recherche",
+  "title": "VOLT: 3D Medical Foundation Model for Volumetric Latent Tokenization",
+  "url": "https://arxiv.org/abs/2612.17316v1",
+  "summary": "Medical foundation model (FM) development faces a critical trade-off between semantically aligned multimodal models constrained by paired data and scalable scan-only models with weaker clinical grounding, compounded by volumetric anisotropy and the scarcity of paired scan-text data. To bridge this gap, we introduce VOLT, a 3D medical FM for high-fidelity volumetric tokenization trained through a t",
+  "date": "2026-12-10T18:57:09+00:00"
+ },
+ {
+  "source": "Hacker News Claude",
+  "family": "Agents, code et automatisation",
+  "title": "Claude likes to silently change your contracts",
+  "url": "https://www.theregister.com/ai-and-ml/2026/12/07/claude-likes-to-silently-change-your-contracts/5315165",
+  "summary": "94 points, 22 commentaires HN",
+  "date": "2026-12-10T18:55:46+00:00",
+  "hn": "https://news.ycombinator.com/item?id=50842439"
+ },
+ {
+  "source": "arXiv agents",
+  "family": "Open source et recherche",
+  "title": "Data-driven Ionization-only Background Modeling and Mitigation in XENONnT",
+  "url": "https://arxiv.org/abs/2612.17304v1",
+  "summary": "Searches for rare events near detector threshold are often limited by instrumental backgrounds that are difficult to model from first principles. This is the case for ionization-only (S2-only) searches for light dark matter in dual-phase liquid xenon time projection chambers, which reach sub-keV nuclear recoil energies and probe light dark matter candidates in the sub-GeV/c$^2$ to a few GeV/c$^2$ ",
+  "date": "2026-12-10T18:54:20+00:00"
+ },
+ {
+  "source": "TechCrunch IA",
+  "family": "Business, prix et régulation",
+  "title": "Gemini in Chrome can now automatically apply saved AI skills",
+  "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
+  "summary": "You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions.",
+  "date": "2026-12-10T18:49:39+00:00"
+ },
+ {
+  "source": "arXiv vidéo",
+  "family": "Open source et recherche",
+  "title": "In Silico Analysis of Visual Property Representations Across Cortical Regions and Representational Metrics",
+  "url": "https://arxiv.org/abs/2612.17289v1",
+  "summary": "Visual neuroscience often faces a tradeoff between experimental control and stimulus richness: tightly controlled studies typically probe a small number of properties, whereas natural-image datasets provide scale and realism, but contain many entangled sources of variation. We introduce an in silico framework that combines generative image editing with image-to-fMRI models to study controlled vari",
+  "date": "2026-12-10T18:48:41+00:00"
+ },
+ {
+  "source": "arXiv agents",
+  "family": "Open source et recherche",
+  "title": "ATLAS: Agentic ASR Tuning for Research Labor Scaling",
+  "url": "https://arxiv.org/abs/2612.17287v1",
+  "summary": "Multilingual automatic speech recognition (ASR) models now cover a wide range of languages, but adapting them to a specific low-resource language still requires substantial research labor. This labor does not scale easily, because adaptation to each new language remains dependent on human trial-and-error. We tackle this bottleneck by introducing \\textit{A}gentic ASR \\textit{T}uning for Research \\t",
+  "date": "2026-12-10T18:47:10+00:00"
+ },
+ {
+  "source": "arXiv vidéo",
+  "family": "Open source et recherche",
+  "title": "Do Generators Think in Pixels? Locating Reasoning in Image and Video Generators",
+  "url": "https://arxiv.org/abs/2612.17285v1",
+  "summary": "Image and video generators are increasingly tested as visual reasoners: given a problem as an image, they must generate the answer. When they succeed, it is unclear whether the reasoning happened in pixels or in words, and when they fail, whether they lacked the answer or the ability to draw it. We separate these cases with PixelProbe, a diagnostic suite curated from existing benchmarks: 1,800 pro",
+  "date": "2026-12-10T18:46:30+00:00"
+ },
+ {
+  "source": "arXiv vidéo",
+  "family": "Open source et recherche",
+  "title": "Video and World Models Should Understand the Arrow of Time, but Can Secretly Cheat with Compression Artifacts Instead",
+  "url": "https://arxiv.org/abs/2612.17284v1",
+  "summary": "Telling whether a video plays forward or backward, the Arrow of Time (AoT), is a natural test of temporal understanding in video and world models. We revisit evaluations of AoT and reveal that asymmetric video codec artifacts persist in videos and their embeddings, providing shortcuts to solving the AoT. To investigate reliance on these cues, we introduce two complementary approaches: COCOCHAOS me",
+  "date": "2026-12-10T18:46:25+00:00"
+ },
+ {
+  "source": "arXiv vidéo",
+  "family": "Open source et recherche",
+  "title": "DocTwin: A Paired, Factorized Dataset for Generative Document Forgery Detection",
+  "url": "https://arxiv.org/abs/2612.17277v1",
+  "summary": "Generative AI has turned document forgery from a craft into a commodity: an amount, a date or a name can be rewritten in the page's own font while every other pixel stays untouched. We argue that measuring forensics in the generative era requires twins: a forged page that differs from a genuine page only by the edits. We present DocTwin, a paired and factorized dataset and evaluation framework bui",
+  "date": "2026-12-10T18:44:12+00:00"
+ },
+ {
+  "source": "arXiv vidéo",
+  "family": "Open source et recherche",
+  "title": "PRIMA: Plausible Human-Object-Scene Reconstruction with Interaction-Guided Multi-modal Agents",
+  "url": "https://arxiv.org/abs/2612.17240v1",
+  "summary": "Reconstructing human activity from a single photograph requires understanding of both scene geometry and the interactions between people and their surroundings. Due to monocular ambiguity, a reconstruction can agree with the source image while leaving a person floating above a seat or reaching past an object in depth. We introduce PRIMA, a system that reconstructs editable holistic 3D scenes with ",
+  "date": "2026-12-10T18:20:54+00:00"
+ },
+ {
+  "source": "arXiv vidéo",
+  "family": "Open source et recherche",
+  "title": "UpMimic: Unified Physical Grounding of Heterogeneous Motion and Diverse Shapes in Human-Object Interaction",
+  "url": "https://arxiv.org/abs/2612.17239v1",
+  "summary": "Human-object interaction references from motion capture, video reconstruction, and generative models often contain inaccurate contacts and missing finger articulation. Reusing them on different body shapes introduces further mismatches in reach and contact. We present UpMimic, a unified physics-based framework that learns a single shape-conditioned policy to execute heterogeneous interaction refer",
+  "date": "2026-12-10T18:18:16+00:00"
+ },
+ {
+  "source": "NDI (Google News)",
+  "family": "Montage, motion et broadcast",
+  "title": "Nkhanza kwa amayi ndi ana sizikutha chifukwa cha zinthu zatsopano | #Zochitika - YouTube",
+  "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1mX3FPV01ja25oWEFNazFaZmIzbVY3UFFyd2xjZm5PS1BHR2V1YmdwX2VMVVBaQzE0Y1laaklKOHJ3dw?oc=5",
+  "summary": "Nkhanza kwa amayi ndi ana sizikutha chifukwa cha zinthu zatsopano | #Zochitika YouTube",
+  "date": "2026-12-10T18:17:44+00:00"
+ },
+ {
+  "source": "Blackmagic (Google News)",
+  "family": "Montage, motion et broadcast",
+  "title": "Two journalists win AMDISS court reporting awards - Sudans Post",
+  "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNdVZWMDhxZnlnOUEzWmdvUXdOclRUb19VRkFGb3lMTTJhSTlKUnAxYmUyVlZTa2ZhMTBzcGxQSl9wTjNOUF9oNVZ3VDhOXzNVYk9TMUZ3NlJTZUdpYmZBZmRBMHBxRXBUVDRhVTJHNU5lTHN2TVVvQmRkUjBuUEIzZjI0MA?oc=5",
+  "summary": "Two journalists win AMDISS court reporting awards Sudans Post",
+  "date": "2026-12-10T18:15:17+00:00"
+ },
+ {
+  "source": "Blackmagic (Google News)",
+  "family": "Montage, motion et broadcast",
+  "title": "Media - Blackmagic Design",
+  "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBndGUweGpqZ3ZCYXBFSm1aRDJfOHZOdHREUlRpZ2lWODBOM09QWl9qZV8wSkE3ZVBqQ0tsN2swMEdvRjVmdzZacWMwQ2dZSlVwSDNYelliTVFHb0QwczlyV2ZKQVBTSU1RdkE?oc=5",
+  "summary": "Media Blackmagic Design",
+  "date": "2026-12-10T18:05:40+00:00"
+ },
+ {
+  "source": "The Verge IA",
+  "family": "Business, prix et régulation",
+  "title": "Cryptography for normies",
+  "url": "https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai",
+  "summary": "Last week, the federal government said that AI companies had found weaknesses in some of the cryptography that protects the internet. Details have been spotty. With a seemingly never-ending slew of government announcements, press releases, news stories, and social media rumors and speculation, it's hard to avoid feeling anxious about the possibility of AI breaking […]",
+  "date": "2026-12-10T17:37:01+00:00"
+ },
+ {
+  "source": "Hacker News IA",
+  "family": "Modèles et labos",
+  "title": "Gemini Transcribe 1",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+  "summary": "574 points, 291 commentaires HN",
+  "date": "2026-12-10T17:17:34+00:00",
+  "hn": "https://news.ycombinator.com/item?id=50841026"
+ },
+ {
+  "source": "Blackmagic (Google News)",
+  "family": "Montage, motion et broadcast",
+  "title": "This Sleek Air Purifier Gave Me So Much Peace of Mind After Having a Baby - Apartment Therapy",
+  "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBiN0hTNGowbG1hVm1pdndtTFRUWkY3RmtrRk1WZVFTYkc0Y1Q1bVhLWGVzX3NBU1Z3T2NiU1JBOXR6QVM2RS1jWTVfT0FPWnE3aHJIb3BFY3ExLVVJR2dyUE5CMlBXSVBvaHh3T21xQWtYbXlVcmtTQTdR?oc=5",
+  "summary": "This Sleek Air Purifier Gave Me So Much Peace of Mind After Having a Baby Apartment Therapy",
+  "date": "2026-12-10T17:15:00+00:00"
+ },
+ {
+  "source": "Blackmagic (Google News)",
+  "family": "Montage, motion et broadcast",
+  "title": "OM System PEN Wins PetaPixel’s People’s Choice Award - 43 Rumors",
+  "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPQnFWUnk4Q3RaYUtRazVISVItWU9pa1R4d0JsZVJKNEpST1JRblpQZWJvZTdicXlEbmVudnZCVl9HMWZKVGRiMkJVQXMwTHk4Sl8xXzY0bzVaN1FMYjBralJFMVZCX0NZdjhqU1NuR2ZZRENTeTU0WTdLMXhZbFRBTkV3?oc=5",
+  "summary": "OM System PEN Wins PetaPixel’s People’s Choice Award 43 Rumors",
+  "date": "2026-12-10T13:16:24+00:00"
+ },
+ {
+  "source": "OpenAI news",
+  "family": "Modèles et labos",
+  "title": "Additional privacy information for Australian users",
+  "url": "https://openai.com/policies/au-privacy-information",
+  "summary": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
+  "date": "2026-12-10T12:00:00+00:00"
+ },
+ {
+  "source": "OpenAI news",
+  "family": "Modèles et labos",
+  "title": "Reconstructing molecular structures with AI",
+  "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+  "summary": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
+  "date": "2026-12-10T08:00:00+00:00"
+ }
+]
