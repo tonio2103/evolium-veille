@@ -1,0 +1,140 @@
+[
+ {
+  "source": "Higgsfield blog",
+  "family": "Vidéo, image et audio génératifs",
+  "title": "Guides How to Add AI Video Generation to a Claude Agent Pipeline 12 min · Dec 12, 2026",
+  "url": "https://higgsfield.ai/blog/ai-video-generation-claude-agent-pipeline",
+  "summary": "nouveau lien repéré sur la page source",
+  "date": "2026-12-13T16:53:45.497636+00:00"
+ },
+ {
+  "source": "TechCrunch IA",
+  "family": "Business, prix et régulation",
+  "title": "There’s more to the AI viking slop that’s circulating the internet",
+  "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
+  "summary": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
+  "date": "2026-12-13T16:00:00+00:00"
+ },
+ {
+  "source": "TechCrunch IA",
+  "family": "Business, prix et régulation",
+  "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+  "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+  "summary": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.",
+  "date": "2026-12-13T15:00:00+00:00"
+ },
+ {
+  "source": "Blackmagic (Google News)",
+  "family": "Montage, motion et broadcast",
+  "title": "Sony FX5: Nearly Five Hours of 5K 16-Bit RAW on a Single 960GB Card - Y.M.Cinema",
+  "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9hdXlOOHpmck1zUXZQUUVMNDJJcVl0REYxTjNsUHJpNzJkRG52V3B4U1JEVFJEY0lSaExRbEhfaE5xTFlRU0Rud0FIelE5UDNpR3AtVWFqd1RpS3ZCN2pfVFVFN2pXOHRmNXZVdnlyLWxtUlU?oc=5",
+  "summary": "Sony FX5: Nearly Five Hours of 5K 16-Bit RAW on a Single 960GB Card Y.M.Cinema",
+  "date": "2026-12-13T09:33:31+00:00"
+ },
+ {
+  "source": "NDI (Google News)",
+  "family": "Montage, motion et broadcast",
+  "title": "Cyclones Edge Mizzou in Thrilling NDI Quarterfinal - Iowa State Athletics",
+  "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQRFJxUUNsLUhmeFRMRjdJaGR3WHlvdGZ5Q3hob3ZvZWh1OG9Fa1VwVndLMFpCU0RFVkZMMnU0Sm1KNC1YeEZqeGFhUE5zenl1RV84UDhoY2YzTGtXLWdZUnNrQnVEMENHR3pCazZDNFZ3alZmQV9KYU9zWHhoZHFua243UUZ0cEpiUjFkNFRJWk9zX0J6ZGZ1Q2ZfME51MDNPU3JxOQ?oc=5",
+  "summary": "Cyclones Edge Mizzou in Thrilling NDI Quarterfinal Iowa State Athletics",
+  "date": "2026-12-13T02:40:58+00:00"
+ },
+ {
+  "source": "Gemini CLI",
+  "family": "Agents, code et automatisation",
+  "title": "google-gemini/gemini-cli Release v0.75.0-nightly.20261213.g2ecf9dce4",
+  "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.75.0-nightly.20261213.g2ecf9dce4",
+  "summary": "Full Changelog : v0.75.0-nightly.20261212.g2ecf9dce4...v0.75.0-nightly.20261213.g2ecf9dce4",
+  "date": "2026-12-13T01:28:47+00:00"
+ },
+ {
+  "source": "Simon Willison",
+  "family": "Modèles et labos",
+  "title": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
+  "url": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/",
+  "summary": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12) This video introduces the brand new datasette-auth-atproto plugin for Datasette, which adds the ability to \"Sign in with Bluesky\", or any other AT Protocol identity, to your Datasette instance. Unlike datasette-auth-github , this plugin does not require you to first configure an OAuth provider with a ",
+  "date": "2026-12-12T23:54:53+00:00"
+ },
+ {
+  "source": "Simon Willison",
+  "family": "Modèles et labos",
+  "title": "datasette-auth-atproto 0.1",
+  "url": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/",
+  "summary": "Release: datasette-auth-atproto 0.1 A new authentication plugin for Datasette, and the subject of today's advent video . It lets you sign in to any Datasette instance using a Bluesky account or other compatible AT Protocol identifier. The experience feels a lot like OpenAI, even to the point of using a URL-like identifier (my Bluesky/AT Protocol handle is simonwillison.net ) as the identity to kic",
+  "date": "2026-12-12T23:35:39+00:00"
+ },
+ {
+  "source": "OpenAI Codex",
+  "family": "Agents, code et automatisation",
+  "title": "openai/codex 0.177.4",
+  "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.4",
+  "summary": "Changelog Full Changelog: rust-v0.177.3...rust-v0.177.4",
+  "date": "2026-12-12T22:01:05+00:00"
+ },
+ {
+  "source": "Hacker News Claude",
+  "family": "Agents, code et automatisation",
+  "title": "Claude Ultra Plan now only 10x Pro",
+  "url": "https://claude.com/pricing",
+  "summary": "68 points, 72 commentaires HN",
+  "date": "2026-12-12T21:12:15+00:00",
+  "hn": "https://news.ycombinator.com/item?id=50869666"
+ },
+ {
+  "source": "Hacker News IA",
+  "family": "Modèles et labos",
+  "title": "OpenAI reportedly sees major revenue slowdown",
+  "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
+  "summary": "196 points, 160 commentaires HN",
+  "date": "2026-12-12T21:00:02+00:00",
+  "hn": "https://news.ycombinator.com/item?id=50869544"
+ },
+ {
+  "source": "TechCrunch IA",
+  "family": "Business, prix et régulation",
+  "title": "Google may have paused its work with data labeling startup Mercor",
+  "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+  "summary": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
+  "date": "2026-12-12T20:50:56+00:00"
+ },
+ {
+  "source": "OpenAI Codex",
+  "family": "Agents, code et automatisation",
+  "title": "openai/codex 0.178.0-alpha.5",
+  "url": "https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.5",
+  "summary": "Release 0.178.0-alpha.5",
+  "date": "2026-12-12T20:09:29+00:00"
+ },
+ {
+  "source": "The Verge IA",
+  "family": "Business, prix et régulation",
+  "title": "Researchers derailed AI cyberattacks with video games",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+  "summary": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers left roadblocks in their way, in the form of games modeled on Tetris, Space Invaders, Breakout, […]",
+  "date": "2026-12-12T19:13:02+00:00"
+ },
+ {
+  "source": "NDI (Google News)",
+  "family": "Montage, motion et broadcast",
+  "title": "No. 11 Iowa State Defeats No. 7 Minnesota, 23-11, in First Round - Iowa State Athletics",
+  "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTndhUXA4ZXppVVBNQmV0dUNEbUlRYUFUWmNxYzNUcGNkVURpaDRjT3RjNlZvaUhmVlV4QjRFVF84QWlFWmNWTll6Q3pFM2tURGZFSGxRSm1PVWs4b3pBRkwwS0h4M3FKZHBKSkJyaU9JcTQ4Mm5CdExZTWVqSzIzbjBnTUxmVjVfOFp6ZkNBMXQxN0lKZmRkdkNoT21rTThQMTQ4Rkt3LVRGM0lNTlJidTJ3?oc=5",
+  "summary": "No. 11 Iowa State Defeats No. 7 Minnesota, 23-11, in First Round Iowa State Athletics",
+  "date": "2026-12-12T18:17:10+00:00"
+ },
+ {
+  "source": "TechCrunch IA",
+  "family": "Business, prix et régulation",
+  "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+  "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+  "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
+  "date": "2026-12-12T18:00:00+00:00"
+ },
+ {
+  "source": "Blackmagic (Google News)",
+  "family": "Montage, motion et broadcast",
+  "title": "Bor Commissioner bans social activities, imposes SSP 500,000 fine for violators - Eye Radio",
+  "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdlhXZ2dPbWlrcU11cll1c2o2MEotY0ZGcjNBbVYxNDFKSnZudFZGSk1DUTAyS2ZIbDM0Z0UyVFF1ZURJcjRrY052bElSeGNSOTRSWDRtYlpDN2puTmpJQUFGTmZxRXlBTFFxWjZ6bF91Qk50eFBmTjRNQ280SEpCMk1TZW40LW9Na3NqOHh5Y2VhOFpXYVFWVGU5M1JtOFFv0gGmAUFVX3lxTE1MbVBITDlfUWROeGEtMkMwS3dwOHRVbjdiZFB5dEZkWC02cUdHb2QweGdIYWRiQjhiQ0p2dDNINXhKUXltN29HUk1HeVlURHFjM051ZWc5UzBzQWVLMTgxQmUzZzh1ZnFYRy02Rk9UaUJOVVp5WkxfeFlQYTI2MjBPZWJKczkyUnJ1N29QYkJ0bXNPQVZMcVpQZTNVemRXRFl0cUhvbWc?oc=5",
+  "summary": "Bor Commissioner bans social activities, imposes SSP 500,000 fine for violators Eye Radio",
+  "date": "2026-12-12T11:15:23+00:00"
+ }
+]

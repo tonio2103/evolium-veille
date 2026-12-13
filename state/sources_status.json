@@ -2,7 +2,7 @@
  "Anthropic news": {
   "ok": true,
   "items": 0,
-  "s": 0.2
+  "s": 0.1
  },
  "Anthropic engineering": {
   "ok": true,
@@ -12,22 +12,22 @@
  "Claude API changelog": {
   "ok": true,
   "items": 0,
-  "s": 0.4
+  "s": 0.3
  },
  "Claude Code changelog": {
   "ok": true,
-  "items": 1,
-  "s": 0.3
+  "items": 0,
+  "s": 0.4
  },
  "OpenAI news": {
   "ok": true,
-  "items": 1,
-  "s": 0.6
+  "items": 0,
+  "s": 0.3
  },
  "Google DeepMind blog": {
   "ok": true,
   "items": 0,
-  "s": 0.2
+  "s": 0.1
  },
  "Google AI blog": {
   "ok": true,
@@ -37,17 +37,17 @@
  "Meta AI blog": {
   "ok": true,
   "items": 0,
-  "s": 2.0
+  "s": 1.5
  },
  "Mistral news": {
   "ok": true,
   "items": 0,
-  "s": 0.5
+  "s": 0.3
  },
  "Hugging Face blog": {
   "ok": true,
   "items": 0,
-  "s": 0.3
+  "s": 0.2
  },
  "Hugging Face papers du jour": {
   "ok": true,
@@ -61,38 +61,38 @@
  },
  "Higgsfield blog": {
   "ok": true,
-  "items": 4,
-  "s": 2.0
+  "items": 1,
+  "s": 1.5
  },
  "Runway research": {
   "ok": true,
   "items": 0,
-  "s": 0.3
+  "s": 0.1
  },
  "Luma AI": {
   "ok": true,
   "items": 0,
-  "s": 0.6
+  "s": 0.9
  },
  "Kling AI": {
   "ok": true,
   "items": 0,
-  "s": 0.9
+  "s": 1.4
  },
  "fal.ai nouveaux modèles": {
   "ok": true,
   "items": 0,
-  "s": 0.5
+  "s": 0.7
  },
  "Replicate blog": {
   "ok": true,
   "items": 0,
-  "s": 0.3
+  "s": 0.1
  },
  "ElevenLabs blog": {
   "ok": true,
   "items": 0,
-  "s": 0.2
+  "s": 0.1
  },
  "Topaz Labs": {
   "ok": true,
@@ -102,21 +102,21 @@
  "ComfyUI releases": {
   "ok": true,
   "items": 0,
-  "s": 0.7
+  "s": 0.5
  },
  "Descript": {
   "ok": true,
   "items": 0,
-  "s": 0.6
+  "s": 0.3
  },
  "Adobe blog vidéo": {
   "ok": true,
   "items": 0,
-  "s": 0.3
+  "s": 0.1
  },
  "Blackmagic (Google News)": {
   "ok": true,
-  "items": 8,
+  "items": 2,
   "s": 0.3
  },
  "DaVinci Resolve (support)": {
@@ -126,7 +126,7 @@
  },
  "NDI (Google News)": {
   "ok": true,
-  "items": 1,
+  "items": 2,
   "s": 0.3
  },
  "Vizrt / TriCaster (Google News)": {
@@ -137,7 +137,7 @@
  "Bitfocus Companion": {
   "ok": true,
   "items": 0,
-  "s": 0.5
+  "s": 0.4
  },
  "Node-RED": {
   "ok": true,
@@ -152,7 +152,7 @@
  "OBS Studio": {
   "ok": true,
   "items": 0,
-  "s": 1.3
+  "s": 0.9
  },
  "Remotion": {
   "ok": true,
@@ -162,7 +162,7 @@
  "faster-whisper": {
   "ok": true,
   "items": 0,
-  "s": 0.5
+  "s": 0.3
  },
  "whisper.cpp": {
   "ok": true,
@@ -172,57 +172,57 @@
  "auto-editor (montage auto)": {
   "ok": true,
   "items": 0,
-  "s": 0.3
+  "s": 0.2
  },
  "Frame.io": {
   "ok": true,
   "items": 0,
-  "s": 0.4
+  "s": 0.2
  },
  "MCP servers (repo)": {
   "ok": true,
   "items": 0,
-  "s": 1.7
+  "s": 1.1
  },
  "n8n": {
   "ok": true,
   "items": 0,
-  "s": 0.5
+  "s": 0.4
  },
  "OpenAI Codex": {
   "ok": true,
-  "items": 3,
-  "s": 0.5
+  "items": 2,
+  "s": 0.4
  },
  "Gemini CLI": {
   "ok": true,
   "items": 1,
-  "s": 0.5
+  "s": 0.3
  },
  "Simon Willison": {
   "ok": true,
-  "items": 3,
+  "items": 2,
   "s": 0.1
  },
  "The Verge IA": {
   "ok": true,
-  "items": 4,
-  "s": 0.1
+  "items": 1,
+  "s": 0.0
  },
  "TechCrunch IA": {
   "ok": true,
-  "items": 3,
-  "s": 0.1
+  "items": 4,
+  "s": 0.0
  },
  "Ars Technica IA": {
   "ok": true,
   "items": 0,
-  "s": 0.4
+  "s": 0.1
  },
  "Latent Space": {
   "ok": true,
-  "items": 2,
-  "s": 0.7
+  "items": 0,
+  "s": 0.5
  },
  "r/LocalLLaMA": {
   "ok": false,
@@ -236,12 +236,12 @@
  "Hacker News vidéo IA": {
   "ok": true,
   "items": 0,
-  "s": 0.3
+  "s": 0.2
  },
  "Hacker News ffmpeg/whisper": {
   "ok": true,
   "items": 0,
-  "s": 0.3
+  "s": 0.2
  },
  "Hacker News Claude": {
   "ok": true,
@@ -251,11 +251,11 @@
  "arXiv vidéo": {
   "ok": true,
   "items": 0,
-  "s": 0.7
+  "s": 1.5
  },
  "arXiv agents": {
   "ok": true,
   "items": 0,
-  "s": 0.8
+  "s": 0.9
  }
 }
