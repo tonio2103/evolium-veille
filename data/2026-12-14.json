@@ -1,0 +1,282 @@
+[
+ {
+  "source": "OpenAI news",
+  "family": "Modèles et labos",
+  "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+  "url": "https://openai.com/index/norad-tracks-santa-2026",
+  "summary": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
+  "date": "2026-12-14T20:00:00+00:00"
+ },
+ {
+  "source": "Higgsfield blog",
+  "family": "Vidéo, image et audio génératifs",
+  "title": "Editorials Kling 4.5 Exclusively on Higgsfield: Features, Pricing, and How to Get Started 10 min · Dec 14, 2026",
+  "url": "https://higgsfield.ai/blog/kling-4-5-on-higgsfield",
+  "summary": "nouveau lien repéré sur la page source",
+  "date": "2026-12-14T18:15:25.062002+00:00"
+ },
+ {
+  "source": "fal.ai nouveaux modèles",
+  "family": "Vidéo, image et audio génératifs",
+  "title": "kling/v4.5-preview/image-to-video Kling 4.5 Preview animates a start frame, an end frame or both into 1080p videos of 3 to 45 seconds, with a 480p Draft Mode. f",
+  "url": "https://fal.ai/models/kling/v4.5-preview/image-to-video",
+  "summary": "nouveau lien repéré sur la page source",
+  "date": "2026-12-14T18:15:25.062002+00:00"
+ },
+ {
+  "source": "fal.ai nouveaux modèles",
+  "family": "Vidéo, image et audio génératifs",
+  "title": "kling/v4.5-preview/draft-to-video Kling 4.5 Preview turns a 480p Draft Mode video from text-to-video or image-to-video into the final 1080p video, within 14 day",
+  "url": "https://fal.ai/models/kling/v4.5-preview/draft-to-video",
+  "summary": "nouveau lien repéré sur la page source",
+  "date": "2026-12-14T18:15:25.062002+00:00"
+ },
+ {
+  "source": "fal.ai nouveaux modèles",
+  "family": "Vidéo, image et audio génératifs",
+  "title": "kling/v4.5-preview/text-to-video Kling 4.5 Preview generates 1080p videos from text prompts, 3 to 45 seconds long, with a 480p Draft Mode that converts to 1080p",
+  "url": "https://fal.ai/models/kling/v4.5-preview/text-to-video",
+  "summary": "nouveau lien repéré sur la page source",
+  "date": "2026-12-14T18:15:25.062002+00:00"
+ },
+ {
+  "source": "OpenAI Codex",
+  "family": "Agents, code et automatisation",
+  "title": "openai/codex rust-v0.178.0-alpha.7",
+  "url": "https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.7",
+  "summary": "Release 0.178.0-alpha.7",
+  "date": "2026-12-14T18:10:07+00:00"
+ },
+ {
+  "source": "OpenAI Codex",
+  "family": "Agents, code et automatisation",
+  "title": "openai/codex 0.178.0-alpha.6",
+  "url": "https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.6",
+  "summary": "Release 0.178.0-alpha.6",
+  "date": "2026-12-14T17:41:44+00:00"
+ },
+ {
+  "source": "The Verge IA",
+  "family": "Business, prix et régulation",
+  "title": "Apple CEO John Ternus says he uses AI ‘many times a day,’ and not just Siri",
+  "url": "https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview",
+  "summary": "If you ask John Ternus, Apple isn't \"passive\" on AI - it just doesn't want to \"ship technology for technology's sake.\" Apple's sluggish roll-out of its AI features was one of the biggest problems facing Apple's new CEO when he took over for Tim Cook earlier this year, as the company continues to lag behind […]",
+  "date": "2026-12-14T17:37:01+00:00"
+ },
+ {
+  "source": "Ars Technica IA",
+  "family": "Business, prix et régulation",
+  "title": "The free Gemini Agent begins rolling out in Gemini app today",
+  "url": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/",
+  "summary": "The Gemini Agent lives in a single continuous chat across mobile, web, macOS, and Windows.",
+  "date": "2026-12-14T17:00:04+00:00"
+ },
+ {
+  "source": "The Verge IA",
+  "family": "Business, prix et régulation",
+  "title": "Gemini AI is getting a Muse-like agentic makeover",
+  "url": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent",
+  "summary": "Google is giving Gemini a big revamp that makes it look and work more similarly to buzzy AI agents like Meta's Muse. Google is playing a little catch-up here. While Google arguably beat Meta to AI agents with the impressive Gemini Spark earlier this year, that was initially gated behind Google's AI Ultra plan, and […]",
+  "date": "2026-12-14T17:00:00+00:00"
+ },
+ {
+  "source": "TechCrunch IA",
+  "family": "Business, prix et régulation",
+  "title": "Google’s new Gemini agent takes on Muse and Instinct",
+  "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+  "summary": "Google is making the new Gemini agent available to users in the U.S., Canada, Australia, and South Korea.",
+  "date": "2026-12-14T17:00:00+00:00"
+ },
+ {
+  "source": "Vizrt / TriCaster (Google News)",
+  "family": "Montage, motion et broadcast",
+  "title": "Vizrt reveals agentic AI graphics pilot - Broadcast",
+  "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNcURqMWNYbEoyYkJldVpEajVKakg0UElmYmZDUUZDdFo0dXNVZjhLU1RQQ1RKYnhKWEJOY3YwdTZwU3J6a2NNdW80d3h0MUtrQkxOMGJWNmR3Mm41UjNDN2p5Y21tRDFBZm5GZmQtUGpFRjJqa2lSNWpZUkI3UU1JOFJLTFlrMlVMMXVQcDdFemtjOUNVVmRFY18tUE8yNHNWUnBSMA?oc=5",
+  "summary": "Vizrt reveals agentic AI graphics pilot Broadcast",
+  "date": "2026-12-14T16:49:47+00:00"
+ },
+ {
+  "source": "n8n",
+  "family": "Agents, code et automatisation",
+  "title": "n8n-io/n8n n8n@3.6.4",
+  "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%403.6.4",
+  "summary": "3.6.4 (2026-12-14) Bug Fixes ai-builder: Let the Assistant continue after the user connects an MCP server ( #47521 ) ( cea6d72 ) ai-builder: Use the agents runtime by default for new Assistant chats ( #47526 ) ( 23c1ec6 ) core: Reject HTTP 200 OAuth2 token responses containing error ( #47468 ) ( b8dbf11 ) core: Show execution data to project viewers for project credentials ( #47452 ) ( bb4716c ) e",
+  "date": "2026-12-14T16:09:43+00:00"
+ },
+ {
+  "source": "The Verge IA",
+  "family": "Business, prix et régulation",
+  "title": "Publishers say Meta planned book-scanning operation to train AI on millions of titles",
+  "url": "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning",
+  "summary": "Meta aimed to avoid book piracy concerns when training its AI models by purchasing millions of physical copies and running them through industrial scanners - potentially destroying them in the process, according to a report from Politico. Internal documents revealed as part of copyright lawsuits against Meta lay out \"Project Vellum,\" an operation that at […]",
+  "date": "2026-12-14T15:27:04+00:00"
+ },
+ {
+  "source": "Blackmagic (Google News)",
+  "family": "Montage, motion et broadcast",
+  "title": "Mangaluru: Editor Nithin Shetty conducts film editing workshop for St Aloysius students - Daijiworld",
+  "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9jNmk5Z1hyMGc2QjFGeWFGNFh0U0FsekFjblphcUhHazYxTDVlUm9SMGpzVUhXdUhiWEFIUTd4aGRDR0xPd0ttT0JPbDMwRzYwRklHSFFCOURLb01TQTlHQzUzcEdnOUgxenc?oc=5",
+  "summary": "Mangaluru: Editor Nithin Shetty conducts film editing workshop for St Aloysius students Daijiworld",
+  "date": "2026-12-14T15:24:14+00:00"
+ },
+ {
+  "source": "The Verge IA",
+  "family": "Business, prix et régulation",
+  "title": "Stack Overflow’s boss insists it isn’t dying",
+  "url": "https://www.theverge.com/podcast/1049447/stack-overflow-ceo-prashanth-chandrasekar-ai-coding-agents-claude-code-codex",
+  "summary": "Today, I’m talking with Stack Overflow CEO Prashanth Chandrasekar. It’s Prasanth’s third time on the show, and it’s fair to say our conversations about what Stack Overflow is and who it’s for have been radically different every time. That’s because of AI, of course; agents are now writing an enormous amount of code, and Stack […]",
+  "date": "2026-12-14T15:00:00+00:00"
+ },
+ {
+  "source": "Remotion",
+  "family": "Montage, motion et broadcast",
+  "title": "remotion-dev/remotion v4.0.550",
+  "url": "https://github.com/remotion-dev/remotion/releases/tag/v4.0.550",
+  "summary": "What's Changed Set markers on the timeline by @JonnyBurger in #13981 @remotion/luts : Add a library of color grade LUTs by @samohovets in #13757 @remotion/captions : Add serializeVtt() for WebVTT export by @niujunr in #13858 @remotion/minimax-code-plugin : Add MiniMax Code plugin by @SaladDay in #13892 Rename Cursor to Grok Build by @JonnyBurger in #13826 @remotion/browser-bundler : Add runtime.se",
+  "date": "2026-12-14T14:19:08+00:00"
+ },
+ {
+  "source": "Blackmagic (Google News)",
+  "family": "Montage, motion et broadcast",
+  "title": "Fujifilm’s IMAX-Certified GFX ETERNA 55 Is Now Shipping in Europe for €9,000 - Y.M.Cinema",
+  "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA1SV9FRFMwaTVxNWc3M2Z3ZTNhWWJWZGFSa3V3V0dURzhZLUlRdXNLeTVwNXdpWUxicnVyTHc0NHFqR3QxRy15eWlQYU5kbXpmZV9qS0VFVmFnVkhXRDFaTFVNcXoybzF0TEtzWHhQX01MMkZVa0lGNjdrdw?oc=5",
+  "summary": "Fujifilm’s IMAX-Certified GFX ETERNA 55 Is Now Shipping in Europe for €9,000 Y.M.Cinema",
+  "date": "2026-12-14T13:03:47+00:00"
+ },
+ {
+  "source": "Ars Technica IA",
+  "family": "Business, prix et régulation",
+  "title": "AI vultures devour remains of bankrupt companies and feast on employee data",
+  "url": "https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data/",
+  "summary": "FTC urged to stop sketchy bankruptcy sales as Google prepares to buy Spirit data.",
+  "date": "2026-12-14T12:00:59+00:00"
+ },
+ {
+  "source": "Blackmagic (Google News)",
+  "family": "Montage, motion et broadcast",
+  "title": "DP/colourist Stephan Wagner releases Shitsukan colour grading plug-ins for DaVinci Resolve and Final Cut Pro - Cinematography World",
+  "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQTklxbDB1anJ3NmNJQVhjbzBaSllrSi0wOGZnQU5qNm0xRE9BcTFadjYwRWxyVWF4VFhkY3hMeEpGMlBzUnh4ZkZvWi10QzVTa3NuVGxUNkd4dnVISGhtTmFBVFJfU1lQallHaHJrcUJVZjRZMGgxbnVXSVdEcWgxSnRmSE82ZUNWZ2xsSFkzaTZtR0pkMkludERpQ2hGeW83ZmF2ejJxelBQdDdVYzAwLUtkb3dKQzZRUWh4bnBXWnVtSFZEeGp1cklheVlkN2pUOEk4V3BIMVFQb3JUSGw1WXlhN2E0b2tYNU9uWWlHRWhPd1J3QzhqOUVNZUtnRFNKMm9aN0ZKYXBEQQ?oc=5",
+  "summary": "DP/colourist Stephan Wagner releases Shitsukan colour grading plug-ins for DaVinci Resolve and Final Cut Pro Cinematography World",
+  "date": "2026-12-14T11:44:20+00:00"
+ },
+ {
+  "source": "Vizrt / TriCaster (Google News)",
+  "family": "Montage, motion et broadcast",
+  "title": "Sky Deutschland takes part in closed pilot programme testing Vizrt’s agentic AI capabilities - TVBEurope",
+  "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQWEI4SXBmV0lxaFQtam1qS21YS29qcVpQN2M4Rk96TVJmU1dQQWtwM1pVVDhDSkkzU1lodDlNQTNlSDJNZlh0dWVyUmFwN1pwelNISXFORHpWcG51aEFONzQzZ21UZ0w5VEZYdF8xbEVtaUJwVVA1U1U4SG9BU0xteG1XdUR6eFVxR01vQkJOQmtpQ0JtSVM0VkVsQjVUQURXTUdOaTlFYVhUMm0wR0xxcGNxQXlJNWs2di1WZTIwX0p0MEtNYVdYZlp0QUFyUQ?oc=5",
+  "summary": "Sky Deutschland takes part in closed pilot programme testing Vizrt’s agentic AI capabilities TVBEurope",
+  "date": "2026-12-14T11:04:33+00:00"
+ },
+ {
+  "source": "Blackmagic (Google News)",
+  "family": "Montage, motion et broadcast",
+  "title": "Ready to Race: Ford France shoots Apple Immersive Video with Blackmagic - SVG Europe",
+  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNS1BVcDFQNnRYeC1TTkZuWTNaYWdaS08wRFRWaGg3UGtOa0RJZnVnSWdCQnNvQkFiRWtJeDNGclUxeF9DWk5wX3hvdGV2NDV5WXpZWmhGZXVBaXNMWFZTMEFqT3ZpWTNpaDVWMVRWRFBsMFMyRDNDSzlMc0t2dVFBOE8tajdDUmhOakpFR1hQN2g1YWVUcEltRlBxM0lRZjZUWFJsUy1hMElZRVRrS2pvYTd5dVdodw?oc=5",
+  "summary": "Ready to Race: Ford France shoots Apple Immersive Video with Blackmagic SVG Europe",
+  "date": "2026-12-14T09:42:30+00:00"
+ },
+ {
+  "source": "n8n",
+  "family": "Agents, code et automatisation",
+  "title": "n8n-io/n8n n8n@2.50.11",
+  "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%402.50.11",
+  "summary": "2.50.11 (2026-12-14) Bug Fixes core: Always pass explicit HTTP and HTTPS agents in OAuth2 token ( #47207 ) ( 6338066 ) core: Hide headers used by built-in authentication in resume output of the Wait node ( #47250 ) ( 92f233c ) editor: Add vertical spacing above credential help banner ( #47221 ) ( 6d63647 ) editor: Prevent sign-in error notifications from stacking ( #47263 ) ( d53e162 ) Features co",
+  "date": "2026-12-14T08:25:52+00:00"
+ },
+ {
+  "source": "n8n",
+  "family": "Agents, code et automatisation",
+  "title": "n8n-io/n8n n8n@3.5.8",
+  "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%403.5.8",
+  "summary": "3.5.8 (2026-12-14) Bug Fixes core: Hide headers used by built-in authentication in resume output of the Wait node ( #47197 ) ( 52e01e4 ) core: Let the verified Brave Search package install again ( #47296 ) ( 3102bfe )",
+  "date": "2026-12-14T08:22:58+00:00"
+ },
+ {
+  "source": "n8n",
+  "family": "Agents, code et automatisation",
+  "title": "n8n-io/n8n n8n@3.6.3",
+  "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%403.6.3",
+  "summary": "3.6.3 (2026-12-14) Bug Fixes core: Hide headers used by built-in authentication in resume output of the Wait node ( #47196 ) ( d9a97c9 ) core: Let the verified Brave Search package install again ( #47297 ) ( 3b4b535 ) Custom Model Endpoint Node: Show the node in search and evaluations, and name connection errors ( #47276 ) ( cd52b84 )",
+  "date": "2026-12-14T08:21:51+00:00"
+ },
+ {
+  "source": "n8n",
+  "family": "Agents, code et automatisation",
+  "title": "n8n-io/n8n n8n@1.123.108",
+  "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%401.123.108",
+  "summary": "1.123.108 (2026-12-14) Bug Fixes Microsoft SQL Node: Update mssql to 10.0.6 on 1.x ( #46828 ) ( 78fb3a5 )",
+  "date": "2026-12-14T07:44:17+00:00"
+ },
+ {
+  "source": "n8n",
+  "family": "Agents, code et automatisation",
+  "title": "n8n-io/n8n n8n@3.6.2",
+  "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%403.6.2",
+  "summary": "3.6.2 (2026-12-11) Bug Fixes core: Upgrade cron-parser to 5.10.7 and cap cron expression ( #47104 ) ( fbb634b ) Fixes agents experiment on aia empty state force hiding suggesti… ( #47000 ) ( 8a7fc07 )",
+  "date": "2026-12-14T06:39:00+00:00"
+ },
+ {
+  "source": "NDI (Google News)",
+  "family": "Montage, motion et broadcast",
+  "title": "Oklahoma State wrestling: Cowboys win National Duals Invitational with a 32-4 victory against Virginia Tech - NCAA.com",
+  "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxORU9hYXVVc01hRlVBZWpqbERyM3hLTDRUV3pDdVlLTDQ0clZLWnplVTc1bThZRVdNUDgzNzhlV3lITzZxMEZDU1RCX0lLV1doWDhmcFBCTGIwT3FXV0xWY2tSSGpnRnY4aXNERjNvV2x6bTl4OVhFOFlDaTZFWjRlN1JnTjA4TDNNbUVLWS1rZjdRLTg5dmRlSllkMWFVWWNiWHcwQTcwbnRQUW1tdHpBV01uUVY0dktjM1pyTjhROTg1Um1hV3ZLUlFwZGJTYl9HQ1HSAdcBQVVfeXFMTktwRkR1cXUxelhwMEZOQURNQnROTUpWZGhya1c1REVWWEpISlR4TGQwelNpT3k2RkF0YlhmQXdwVE5xejlFNzdOLXdPdVZud2Q0OVktY0Y2cXR3WnpHbXpaVlpxZ0pqaERIXzhRZThJam5Ia2NKUjlHZE84VkczOTB2dy11b1BkeXZWWGs1Y0dzSUU0YVNteWV3WnprcWVIOVhYNExrYlhIVERmcDYxMGgwTXN5YkxFc0xZSkpYdUtib090YXZ4SFpjTGVsczltQ1I3dmtXUG8?oc=5",
+  "summary": "Oklahoma State wrestling: Cowboys win National Duals Invitational with a 32-4 victory against Virginia Tech NCAA.com",
+  "date": "2026-12-14T04:13:50+00:00"
+ },
+ {
+  "source": "Gemini CLI",
+  "family": "Agents, code et automatisation",
+  "title": "google-gemini/gemini-cli Release v0.75.0-nightly.20261214.g1ae374fd5",
+  "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.75.0-nightly.20261214.g1ae374fd5",
+  "summary": "What's Changed fix(core): align shell comment and line-continuation parsing with bash word boundaries by @luisfelipe-alt in #30748 Full Changelog : v0.75.0-nightly.20261213.g2ecf9dce4...v0.75.0-nightly.20261214.g1ae374fd5",
+  "date": "2026-12-14T01:16:10+00:00"
+ },
+ {
+  "source": "Simon Willison",
+  "family": "Modèles et labos",
+  "title": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
+  "url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
+  "summary": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13) Earlier this year I added the shot-scraper video command to my shot-scraper CLI tool for taking screenshots and interacting with web pages from the terminal. shot-scraper video uses a YAML format to describe a sequence of actions to be taken against a website while recording a video. The format is designed to be",
+  "date": "2026-12-13T23:45:15+00:00"
+ },
+ {
+  "source": "Simon Willison",
+  "family": "Modèles et labos",
+  "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+  "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+  "summary": "It's only been generally available for about 48 hours, but it's quickly becoming apparent that one of the most impressive capabilities of OpenAI's new GPT-6.3 Astra is its talent for 2D and 3D animation and modeling. I'll share some of my own experiments and dig into how it achieved these results. 2D animated AI mega-slop Matthew Berman shared his result for the prompt \"Make the most AI-slop video",
+  "date": "2026-12-13T22:16:51+00:00"
+ },
+ {
+  "source": "TechCrunch IA",
+  "family": "Business, prix et régulation",
+  "title": "In 2027, Apple could launch smart glasses and so many iPhones",
+  "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
+  "summary": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
+  "date": "2026-12-13T21:51:05+00:00"
+ },
+ {
+  "source": "NDI (Google News)",
+  "family": "Montage, motion et broadcast",
+  "title": "INOGENI to present its solutions for professional AV rooms at ISE 2027 - Foro3D",
+  "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONW53dW8yTUk0SlkwS2JsU3pMVkdOM3EyMXBBZGx4V3dZU3V4Y0J3MlVtdWQ5YmthUUREZ1VxZmVpbzE0Q0Iza3ItM3pybzJhNHN5dVRmZ0MxUjk5YTNtR2hWc3RnTjFsazB5SFFvaG1LR25wSkZQbEkwWVk3czVqbGRqRW9ZRkxwOUpDY3pzU3owWG9Oa0p2UFpmeGRpNDkyc0I3WWdUbTZQc2Fwc3J5Sk5R?oc=5",
+  "summary": "INOGENI to present its solutions for professional AV rooms at ISE 2027 Foro3D",
+  "date": "2026-12-13T21:11:59+00:00"
+ },
+ {
+  "source": "TechCrunch IA",
+  "family": "Business, prix et régulation",
+  "title": "Claude users’ biggest request is AI safety",
+  "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+  "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
+  "date": "2026-12-13T19:33:17+00:00"
+ },
+ {
+  "source": "Blackmagic (Google News)",
+  "family": "Montage, motion et broadcast",
+  "title": "Governor Rin gives TiapTiap residents five days to return stolen property - Eye Radio",
+  "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTWp3R1QyNzVSVTQ0a1M3MG1HNkN2b3hBMlczSWM0Q2Y0SkNWbXNyQ0dONFpOSHhEY255eVprTHRTd2xNX2pzNnlZeEJjbnNsdkw5UjlOdU1tcEh4dzRfMGg5YzQ3RXhQU3NyUEtWX2dhY1pmVW1md1dON0ZGNzZKTml5bXFvakF3cFpCcU9YY0UtT1BoUGdGemE1MNIBoAFBVV95cUxQY1ZtaHR3cEd6RU5RelJyc29hRHB2ZlJ3MGJhMWdqQ0xOUDV5b2hjaXZ3ZGd6MDdtb1poR210RHpPZ2dGNm9sb1hoa25HOUk4cFI5clIzWDlOSmZmSk0tc09VVjR2dTJMaFhMdTZYbnF4QnVxSG5udGhJOE5ZTE5IX1I0YXBGYUxuYmFtZm9rR0pWUDJrX293UktGTWpDYnox?oc=5",
+  "summary": "Governor Rin gives TiapTiap residents five days to return stolen property Eye Radio",
+  "date": "2026-12-13T08:00:00+00:00"
+ }
+]
