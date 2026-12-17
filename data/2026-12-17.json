@@ -1,0 +1,792 @@
+[
+ {
+  "source": "Anthropic news",
+  "family": "Modèles et labos",
+  "title": "Advancing the Model Hardware Standard with Arm",
+  "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
+  "summary": "nouveau lien repéré sur la page source",
+  "date": "2026-12-17T09:05:08.315098+00:00"
+ },
+ {
+  "source": "Higgsfield blog",
+  "family": "Vidéo, image et audio génératifs",
+  "title": "Editorials Introducing Muse 2.0 on Higgsfield: Meta’s New Image and Video Model Family 12 min · Dec 16, 2026 Read now",
+  "url": "https://higgsfield.ai/blog/muse-2-0-on-higgsfield",
+  "summary": "nouveau lien repéré sur la page source",
+  "date": "2026-12-17T09:05:08.315098+00:00"
+ },
+ {
+  "source": "Higgsfield blog",
+  "family": "Vidéo, image et audio génératifs",
+  "title": "Guides How to Generate AI Videos and Images in Cursor and Codex 14 min · Dec 16, 2026",
+  "url": "https://higgsfield.ai/blog/how-to-generate-ai-videos-and-images-in-cursor-and-codex",
+  "summary": "nouveau lien repéré sur la page source",
+  "date": "2026-12-17T09:05:08.315098+00:00"
+ },
+ {
+  "source": "Higgsfield blog",
+  "family": "Vidéo, image et audio génératifs",
+  "title": "Comparisons 5 Best Ways to Access Muse, Meta's Latest AI Model 8 min · Dec 16, 2026",
+  "url": "https://higgsfield.ai/blog/best-ways-to-access-meta-muse",
+  "summary": "nouveau lien repéré sur la page source",
+  "date": "2026-12-17T09:05:08.315098+00:00"
+ },
+ {
+  "source": "Higgsfield blog",
+  "family": "Vidéo, image et audio génératifs",
+  "title": "Comparisons 7 Best Krea Alternatives in 2027 15 min · Dec 16, 2026",
+  "url": "https://higgsfield.ai/blog/best-krea-alternatives",
+  "summary": "nouveau lien repéré sur la page source",
+  "date": "2026-12-17T09:05:08.315098+00:00"
+ },
+ {
+  "source": "fal.ai nouveaux modèles",
+  "family": "Vidéo, image et audio génératifs",
+  "title": "Meta Muse Video 2 is 50% off Until Jan 1 Get offer",
+  "url": "https://fal.ai/models/meta/muse-video-2/text-to-video",
+  "summary": "nouveau lien repéré sur la page source",
+  "date": "2026-12-17T09:05:08.315098+00:00"
+ },
+ {
+  "source": "fal.ai nouveaux modèles",
+  "family": "Vidéo, image et audio génératifs",
+  "title": "new meta / muse-video-2/reference-to-video Muse Video 2 generates videos with audio, guided by text, reference images of characters, products, or locations, and",
+  "url": "https://fal.ai/models/meta/muse-video-2/reference-to-video",
+  "summary": "nouveau lien repéré sur la page source",
+  "date": "2026-12-17T09:05:08.315098+00:00"
+ },
+ {
+  "source": "fal.ai nouveaux modèles",
+  "family": "Vidéo, image et audio génératifs",
+  "title": "meta/muse-video-2/video-to-video Muse Video 2 transforms videos through text instructions for restyling, subject changes, visual or sound effects, camera moveme",
+  "url": "https://fal.ai/models/meta/muse-video-2/video-to-video",
+  "summary": "nouveau lien repéré sur la page source",
+  "date": "2026-12-17T09:05:08.315098+00:00"
+ },
+ {
+  "source": "fal.ai nouveaux modèles",
+  "family": "Vidéo, image et audio génératifs",
+  "title": "meta/muse-video-2/continue-video Muse Video 2 continues a video from its final frame using text instructions and optional image or audio references, returning a",
+  "url": "https://fal.ai/models/meta/muse-video-2/continue-video",
+  "summary": "nouveau lien repéré sur la page source",
+  "date": "2026-12-17T09:05:08.315098+00:00"
+ },
+ {
+  "source": "fal.ai nouveaux modèles",
+  "family": "Vidéo, image et audio génératifs",
+  "title": "meta/muse-video-2/image-to-video Muse Video 2 animates an input image using text instructions for motion, camera movement, and dialogue, generating 4–30-second",
+  "url": "https://fal.ai/models/meta/muse-video-2/image-to-video",
+  "summary": "nouveau lien repéré sur la page source",
+  "date": "2026-12-17T09:05:08.315098+00:00"
+ },
+ {
+  "source": "fal.ai nouveaux modèles",
+  "family": "Vidéo, image et audio génératifs",
+  "title": "meta/muse-image-2/edit Muse Image 2 edits images through text instructions and combines elements from up to ten reference images, supporting changes to subjects",
+  "url": "https://fal.ai/models/meta/muse-image-2/edit",
+  "summary": "nouveau lien repéré sur la page source",
+  "date": "2026-12-17T09:05:08.315098+00:00"
+ },
+ {
+  "source": "fal.ai nouveaux modèles",
+  "family": "Vidéo, image et audio génératifs",
+  "title": "meta/muse-image-2 Muse Image 2 generates photographs, illustrations, posters, diagrams, and graphics with text from written prompts, with customizable output di",
+  "url": "https://fal.ai/models/meta/muse-image-2",
+  "summary": "nouveau lien repéré sur la page source",
+  "date": "2026-12-17T09:05:08.315098+00:00"
+ },
+ {
+  "source": "fal.ai nouveaux modèles",
+  "family": "Vidéo, image et audio génératifs",
+  "title": "minimax/h3-max/director/start-session Start Session endpoint for H3 Max Director",
+  "url": "https://fal.ai/models/minimax/h3-max/director/start-session",
+  "summary": "nouveau lien repéré sur la page source",
+  "date": "2026-12-17T09:05:08.315098+00:00"
+ },
+ {
+  "source": "ElevenLabs blog",
+  "family": "Vidéo, image et audio génératifs",
+  "title": "The world's first dubbing model that can sing",
+  "url": "https://elevenlabs.io/blog/eleven-dubbing-v2-5",
+  "summary": "nouveau lien repéré sur la page source",
+  "date": "2026-12-17T09:05:08.315098+00:00"
+ },
+ {
+  "source": "Descript",
+  "family": "Montage, motion et broadcast",
+  "title": "Retire the reshoot: fix framing, objects, and flubbed lines",
+  "url": "https://www.descript.com/blog/article/descript-updates-dec-2026",
+  "summary": "nouveau lien repéré sur la page source",
+  "date": "2026-12-17T09:05:08.315098+00:00"
+ },
+ {
+  "source": "n8n",
+  "family": "Agents, code et automatisation",
+  "title": "n8n-io/n8n n8n@3.6.6",
+  "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%403.6.6",
+  "summary": "3.6.6 (2026-12-17) Bug Fixes core, editor: Let users who can share credentials reveal executions that used a deleted credential ( #47806 ) ( 91f0c28 )",
+  "date": "2026-12-17T08:54:01+00:00"
+ },
+ {
+  "source": "Blackmagic (Google News)",
+  "family": "Montage, motion et broadcast",
+  "title": "Sony FX5: A Used Unit on Amazon Now Listed Above the Original Retail Price - Y.M.Cinema",
+  "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5fTk5qNFFfaXZRMmE1SXVIZ0tMOHgyUTc2VTFJNVpoMlFQMlNZb1hYN19SdFRwRXdTdWJrSjdlazh4SzlsMHlGaFNJODFjaXBXTUUxOWtFdHpCUlpITjVYRW9aTzc4YU5kMllqQkVUcGVSM0YxUTRHcldxQ00?oc=5",
+  "summary": "Sony FX5: A Used Unit on Amazon Now Listed Above the Original Retail Price Y.M.Cinema",
+  "date": "2026-12-17T08:53:55+00:00"
+ },
+ {
+  "source": "Latent Space",
+  "family": "Agents, code et automatisation",
+  "title": "[AINews] Gemini Titanium: frontier blue/red team cybersecurity",
+  "url": "https://latent.space/p/ainews-gemini-titanium-frontier-blue-red-team-cybersecurity/",
+  "summary": "December 16, 2026 — Google reports 140 previously unknown vulnerabilities in Chromium. Access is limited to approved partners.",
+  "date": "2026-12-17T08:45:17+00:00"
+ },
+ {
+  "source": "n8n",
+  "family": "Agents, code et automatisation",
+  "title": "n8n-io/n8n n8n@3.7.2",
+  "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%403.7.2",
+  "summary": "3.7.2 (2026-12-17) Bug Fixes ai-builder: Hide the empty Assistant while the onboarding prompt loads ( #47823 ) ( f723f50 ) core, editor: Let users who can share credentials reveal executions that used a deleted credential ( #47805 ) ( ce6931a ) editor: Show the trigger panel icons at one size and line up the names ( #47852 ) ( 93ef961 ) Features editor: Show model guardrail checks and reply when o",
+  "date": "2026-12-17T08:24:44+00:00"
+ },
+ {
+  "source": "n8n",
+  "family": "Agents, code et automatisation",
+  "title": "n8n-io/n8n n8n@2.50.15",
+  "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%402.50.15",
+  "summary": "2.50.15 (2026-12-17) Bug Fixes Bump @opentelemetry/resources to 2.12.1 ( #47818 ) ( a9c1ae2 ) core, editor: Let users who can share credentials reveal executions that used a deleted credential ( #47815 ) ( 5babb8d ) core: Cancel in-process sub-workflows at the worker drain deadline while queued jobs still run ( #47833 ) ( a456a79 ) core: Keep trigger files readable to a sub-workflow not awaited ( ",
+  "date": "2026-12-17T08:20:48+00:00"
+ },
+ {
+  "source": "Blackmagic (Google News)",
+  "family": "Montage, motion et broadcast",
+  "title": "Shitsukan Tools– color grading plugins for DaVinci Resolve Studio & Final Cut Pro - Newsshooter",
+  "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMGdEZlF1dVFqMVFkbTk4SUc2clRtQ2o0VEQyVUU5RUM3bGpxdUo0ektMRllxNE8zd0hZdW94d2I5bV9NeWg3b1hoNVplQVNaYTI3N0RhRWYycWtCWDF4NnBMZFVwRjI0aUZ6U1pZTlp3dEhVQ1lFM2ZRT3FoVFl5U3BTYTVIWm5IdVNJUzBPanQ3RndtOU1yRkZLQXVlSmtaQkplRkxLcUFHYXhUclZqTU1QQk5XYlJJdkE?oc=5",
+  "summary": "Shitsukan Tools– color grading plugins for DaVinci Resolve Studio & Final Cut Pro Newsshooter",
+  "date": "2026-12-17T05:47:10+00:00"
+ },
+ {
+  "source": "NDI (Google News)",
+  "family": "Montage, motion et broadcast",
+  "title": "Video Assist 2.4 - Newsshooter",
+  "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ORFRWeGRTdzJoVDZtckU3Y2FObXlnWF9FNGVGMTl4dzFxN3c2TkUyVEFiZ3A1SnNVZmZMT1V5cE85aUpKZzhKV01HV3YxTlRPWUdmcFZ5YU1lTEU2LUk0eU5Kb0pZQmM?oc=5",
+  "summary": "Video Assist 2.4 Newsshooter",
+  "date": "2026-12-17T05:32:03+00:00"
+ },
+ {
+  "source": "TechCrunch IA",
+  "family": "Business, prix et régulation",
+  "title": "How Higgsfield built a fast-growing business around AI video",
+  "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+  "summary": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors.",
+  "date": "2026-12-17T04:53:24+00:00"
+ },
+ {
+  "source": "NDI (Google News)",
+  "family": "Montage, motion et broadcast",
+  "title": "Chanel Ndi, College of Charleston Cougars, F - 2026-27 Splits Stats - NCAAW - CBS Sports",
+  "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVHU4djcxYi1qNE1tRzFpdlB2WUFzcTBNSkJBZ1Z3LVZxWkh5Y0dCX05ZNkt6UVlBZDFJNHRBMnRiRXdhbmFhNkluXzFLX2R5eTlod2lyTXVwYnc2Qzh1cnNnMnhQMDFZX0hnYmZKN3o0MWRQdUltbzE5UzhFYndmTU1oNXRMWEN1ZDBpLUtmc1A?oc=5",
+  "summary": "Chanel Ndi, College of Charleston Cougars, F - 2026-27 Splits Stats - NCAAW CBS Sports",
+  "date": "2026-12-17T04:16:07+00:00"
+ },
+ {
+  "source": "Blackmagic (Google News)",
+  "family": "Montage, motion et broadcast",
+  "title": "Ready when the door opens: 36 South Sudanese women prepare for leadership - Eye Radio",
+  "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxPZzdib0dWMjFWMnp4U0Zwb3hFZnl4RWszdExrUjZFa2xpTEY1M1dadXJyYk9rY3JqcVFvV0xoVXlyaUoxR1F0MERoS1VqUFRhNTRaRC0tN1c0cGhfVWxvTm5tVC0wWGNDbnBIXzVWZEFfQ0VGQ3kwWGJUVDNxZ0JfaWlmSW5BTzJSY0RLWEtpUTk0NFo4cnI1bmQwdmxIVGhua3ZzUlBxQk1MMFlvQjNmTzRKNDNrdW5zZTQ3aVpGcW5mbVd3MDVXWHIxc01wc3Yta1JQMWhUUlFlbU83NlFZUlI5eTgwYnR6VUNzTTA3bV9kalhjMjhKR1ZUQW4tTzVKLV9PN3RSV0JDV29hWWtzcm1UcHpkaDlpeF9HU2MtanlCaGwtRGtzZ1Y4NGlJYVBkLVF0dEJSWDdLUdIBugJBVV95cUxPZzdib0dWMjFWMnp4U0Zwb3hFZnl4RWszdExrUjZFa2xpTEY1M1dadXJyYk9rY3JqcVFvV0xoVXlyaUoxR1F0MERoS1VqUFRhNTRaRC0tN1c0cGhfVWxvTm5tVC0wWGNDbnBIXzVWZEFfQ0VGQ3kwWGJUVDNxZ0JfaWlmSW5BTzJSY0RLWEtpUTk0NFo4cnI1bmQwdmxIVGhua3ZzUlBxQk1MMFlvQjNmTzRKNDNrdW5zZTQ3aVpGcW5mbVd3MDVXWHIxc01wc3Yta1JQMWhUUlFlbU83NlFZUlI5eTgwYnR6VUNzTTA3bV9kalhjMjhKR1ZUQW4tTzVKLV9PN3RSV0JDV29hWWtzcm1UcHpkaDlpeF9HU2MtanlCaGwtRGtzZ1Y4NGlJYVBkLVF0dEJSWDdLUQ?oc=5",
+  "summary": "Ready when the door opens: 36 South Sudanese women prepare for leadership Eye Radio",
+  "date": "2026-12-17T04:08:46+00:00"
+ },
+ {
+  "source": "Hacker News IA",
+  "family": "Modèles et labos",
+  "title": "Safe AI bill would make frontier open weight models infeasible [pdf]",
+  "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
+  "summary": "36 points, 14 commentaires HN",
+  "date": "2026-12-17T02:59:38+00:00",
+  "hn": "https://news.ycombinator.com/item?id=50929977"
+ },
+ {
+  "source": "Latent Space",
+  "family": "Agents, code et automatisation",
+  "title": "🔬 A GPU for Biology — Adrian Veres & Sam Sinai, Dyno Therapeutics",
+  "url": "https://latent.space/p/dyno/",
+  "summary": "What’s the most valuable thing an AI model can do for a biologist? Sam Sinai has a pretty good answer. Save them an experiment. Sam and Adrian Veres were roommates long before they were cofounders. At Dyno Therapeutics, they’ve spent years on a decept...",
+  "date": "2026-12-17T02:22:56+00:00"
+ },
+ {
+  "source": "OpenAI Codex",
+  "family": "Agents, code et automatisation",
+  "title": "openai/codex 0.179.0-alpha.5.1",
+  "url": "https://github.com/openai/codex/releases/tag/rust-v0.179.0-alpha.5.1",
+  "summary": "Release 0.179.0-alpha.5.1",
+  "date": "2026-12-17T02:10:05+00:00"
+ },
+ {
+  "source": "Gemini CLI",
+  "family": "Agents, code et automatisation",
+  "title": "google-gemini/gemini-cli Release v0.76.0-nightly.20261217.g34a994f4e",
+  "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.76.0-nightly.20261217.g34a994f4e",
+  "summary": "What's Changed fix(core): make older tool response collapsing idempotent and batch-gated by @whosedream in #30597 fix(ci): scope linter cache by runtime and ignore .gemini-linters by @DavidAPierce in #30871 fix(core): fail closed on unclosed untrusted_context tags and preserve delimiters on truncation by @ssabat94 in #30870 fix(core,cli): add directory content signatures and filter CLI-managed fil",
+  "date": "2026-12-17T01:16:32+00:00"
+ },
+ {
+  "source": "TechCrunch IA",
+  "family": "Business, prix et régulation",
+  "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+  "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+  "summary": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
+  "date": "2026-12-17T01:09:22+00:00"
+ },
+ {
+  "source": "TechCrunch IA",
+  "family": "Business, prix et régulation",
+  "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+  "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+  "summary": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices.",
+  "date": "2026-12-17T00:21:58+00:00"
+ },
+ {
+  "source": "Simon Willison",
+  "family": "Modèles et labos",
+  "title": "Datasette Enrichments (Datasette Advent Day 16)",
+  "url": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
+  "summary": "Datasette Enrichments (Datasette Advent Day 16) Datasette Enrichments provides a way to apply row-by-row transformations to a table, for things like Geocoding or extracting data using regular expressions. The latest release adds support for Datasette Agent, so your agent can now suggest and configure enrichments for you to run against your data. Tags: youtube , datasette , enrichments , datasette-",
+  "date": "2026-12-16T23:54:15+00:00"
+ },
+ {
+  "source": "Claude Code changelog",
+  "family": "Agents, code et automatisation",
+  "title": "anthropics/claude-code v2.1.351",
+  "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.351",
+  "summary": "What's changed Bug fixes and reliability improvements",
+  "date": "2026-12-16T23:15:14+00:00"
+ },
+ {
+  "source": "Hacker News Claude",
+  "family": "Agents, code et automatisation",
+  "title": "Show HN: I'm 80 and built a wisdom playground with AI",
+  "url": "https://wisdomtable.ai/",
+  "summary": "277 points, 60 commentaires HN",
+  "date": "2026-12-16T23:02:25+00:00",
+  "hn": "https://news.ycombinator.com/item?id=50927560"
+ },
+ {
+  "source": "Simon Willison",
+  "family": "Modèles et labos",
+  "title": "xkcd 3338: Internet Friends",
+  "url": "https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/",
+  "summary": "xkcd 3338: Internet Friends Today's xkcd is beautiful, and worth spending some time with (it's a long one). Via Lobste.rs Tags: internet-history , xkcd , ai , generative-ai , llms",
+  "date": "2026-12-16T22:17:40+00:00"
+ },
+ {
+  "source": "NDI (Google News)",
+  "family": "Montage, motion et broadcast",
+  "title": "Brent Metcalf, Iowa State Takes 3rd at NDI | The Bader Show Ep 505 - FloWrestling",
+  "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQU1otYmlvZGQ4dkdBbzJRUEgwcGdsSV9YWGxRRUNjMWZRSG9LV0ZnRVNMTnBEZTdmSy1yLW9zQnpCMG0zMVhOc0lWME56YkF0QTFhS1ZOX1FRbDk5bW83eV9sXzhXdWVCSEJPSVhBR21VRUltaUFPUzhWQ2JfdFJRazBzdnpQU3BGNUt6WWFJLWVwWlA0QS1xM1dBenhOT2EybFpRQ2FuYjFoejA?oc=5",
+  "summary": "Brent Metcalf, Iowa State Takes 3rd at NDI | The Bader Show Ep 505 FloWrestling",
+  "date": "2026-12-16T22:15:41+00:00"
+ },
+ {
+  "source": "TechCrunch IA",
+  "family": "Business, prix et régulation",
+  "title": "Google launches Titanium, its first dedicated frontier cyber model",
+  "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+  "summary": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says.",
+  "date": "2026-12-16T22:01:11+00:00"
+ },
+ {
+  "source": "TechCrunch IA",
+  "family": "Business, prix et régulation",
+  "title": "State AGs say they don’t need new laws to rein in frontier AI",
+  "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+  "summary": "Four state attorneys general are invoking long-standing negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.",
+  "date": "2026-12-16T20:48:54+00:00"
+ },
+ {
+  "source": "TechCrunch IA",
+  "family": "Business, prix et régulation",
+  "title": "The unfolding Jensen Huang scandal: a timeline",
+  "url": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+  "summary": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
+  "date": "2026-12-16T20:40:00+00:00"
+ },
+ {
+  "source": "TechCrunch IA",
+  "family": "Business, prix et régulation",
+  "title": "Muse arrives on Meta AI glasses in the US",
+  "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
+  "summary": "The upgrade will let wearers access Muse's connected apps and services, continue conversations across devices, and use a custom wake word.",
+  "date": "2026-12-16T20:38:07+00:00"
+ },
+ {
+  "source": "Hacker News IA",
+  "family": "Modèles et labos",
+  "title": "Muse Ember 1.1",
+  "url": "https://dev.meta.ai/models/muse-ember",
+  "summary": "183 points, 80 commentaires HN",
+  "date": "2026-12-16T20:31:53+00:00",
+  "hn": "https://news.ycombinator.com/item?id=50925648"
+ },
+ {
+  "source": "Hacker News IA",
+  "family": "Modèles et labos",
+  "title": "Gemini Live 1 and Gemini Live Duplex 1",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+  "summary": "305 points, 118 commentaires HN",
+  "date": "2026-12-16T20:07:25+00:00",
+  "hn": "https://news.ycombinator.com/item?id=50925298"
+ },
+ {
+  "source": "Google DeepMind blog",
+  "family": "Modèles et labos",
+  "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+  "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+  "summary": "",
+  "date": "2026-12-16T20:03:38+00:00"
+ },
+ {
+  "source": "Claude Code changelog",
+  "family": "Agents, code et automatisation",
+  "title": "anthropics/claude-code v2.1.350",
+  "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.350",
+  "summary": "What's changed Bug fixes and reliability improvements",
+  "date": "2026-12-16T19:45:09+00:00"
+ },
+ {
+  "source": "ComfyUI releases",
+  "family": "Open source et recherche",
+  "title": "comfyanonymous/ComfyUI v0.49.2",
+  "url": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.49.2",
+  "summary": "ComfyUI v0.49.2",
+  "date": "2026-12-16T19:29:14+00:00"
+ },
+ {
+  "source": "Hacker News Claude",
+  "family": "Agents, code et automatisation",
+  "title": "Further theorems beyond the 41 dropped by Alpöge–Anon–Claude",
+  "url": "https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html",
+  "summary": "162 points, 114 commentaires HN",
+  "date": "2026-12-16T19:15:05+00:00",
+  "hn": "https://news.ycombinator.com/item?id=50924467"
+ },
+ {
+  "source": "TechCrunch IA",
+  "family": "Business, prix et régulation",
+  "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
+  "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+  "summary": "Cyera, which sells a software platform designed to help companies monitor and approve agent behavior, is now valued at $20 billion.",
+  "date": "2026-12-16T19:13:34+00:00"
+ },
+ {
+  "source": "arXiv vidéo",
+  "family": "Open source et recherche",
+  "title": "Noisy Latent Semantics Matter: Pushing the Reconstruction-Diffusability Frontier of VAEs for Multimodal Synthesis",
+  "url": "https://arxiv.org/abs/2612.27231v1",
+  "summary": "The variational autoencoder (VAE), a core component of latent diffusion models, is widely believed to suffer from a reconstruction-diffusability dilemma. Recent work has shown that aligning its clean latents with pretrained representations mitigates this tension. We further argue that improving the representations of noisy latents is the key to pushing the reconstruction-diffusability frontier. Gu",
+  "date": "2026-12-16T18:59:56+00:00"
+ },
+ {
+  "source": "arXiv vidéo",
+  "family": "Open source et recherche",
+  "title": "Cardea: Learning How Much Robot Policies Should Rely on Imagination",
+  "url": "https://arxiv.org/abs/2612.27229v1",
+  "summary": "Joint video-action models, or world action models, generate an imagined future with each action chunk, which their actions attend to. The joint-modeling policy always fully relies on it and the video-free policy never does, yet neither is best on every task. We present Cardea, which learns how much to rely on the imagined future in each state. An imagination gate scales the attention from action t",
+  "date": "2026-12-16T18:59:53+00:00"
+ },
+ {
+  "source": "arXiv vidéo",
+  "family": "Open source et recherche",
+  "title": "OpenVGL: Multi-view Pre-training Enables Efficient Visual Geometry Learning",
+  "url": "https://arxiv.org/abs/2612.27228v1",
+  "summary": "Feed-forward visual geometry models have steadily improved by training on ever-larger 3D-labeled datasets, with recent systems using millions of annotated sequences. However, such data is costly to obtain, and often proprietary, making these systems difficult to reproduce and study. We hypothesize that generalizable visual geometry prediction need not rely on large-scale 3D supervision, i.e., mult",
+  "date": "2026-12-16T18:59:37+00:00"
+ },
+ {
+  "source": "arXiv agents",
+  "family": "Open source et recherche",
+  "title": "Sampling a Language Model by Perturbing Its Weights",
+  "url": "https://arxiv.org/abs/2612.27227v1",
+  "summary": "Language models do not have to be sampled in token space alone. They can also be sampled in weight space. Sampling from a language model usually means drawing tokens from its output distribution while the weights stay fixed. We instead do the reverse: we perturb the weights of a model, in effect drawing an entire model from a distribution of models centered around the original, and always pick its",
+  "date": "2026-12-16T18:59:34+00:00"
+ },
+ {
+  "source": "arXiv agents",
+  "family": "Open source et recherche",
+  "title": "MOSAIC: Benchmarking Late-Bound Robotic Manipulation",
+  "url": "https://arxiv.org/abs/2612.27226v1",
+  "summary": "Humans often experience daily events without knowing which details a later request will need. Motivated by this, we formulate late-bound manipulation, where a robot collects experience before receiving its task instruction. In this setting, the current observation alone is insufficient, and only a task-dependent part of history is useful. Existing memory policies typically process the full history",
+  "date": "2026-12-16T18:59:31+00:00"
+ },
+ {
+  "source": "arXiv vidéo",
+  "family": "Open source et recherche",
+  "title": "NanoRelive: Interactive Video Replay in Real Time",
+  "url": "https://arxiv.org/abs/2612.27224v1",
+  "summary": "Interacting with a captured video requires faithful visual feedback as users change the camera, revisit moments, and edit objects. We present NanoRelive, a framework for real-time video replay across diverse real-world scenes. Our key insight is to store the world in an editable scene proxy and compact scene tokens, making high-fidelity replay a lightweight refinement task after each interaction. ",
+  "date": "2026-12-16T18:59:15+00:00"
+ },
+ {
+  "source": "arXiv vidéo",
+  "family": "Open source et recherche",
+  "title": "Causal Parallel Decoding Distillation for Few-Step Autoregressive Video Generation",
+  "url": "https://arxiv.org/abs/2612.27215v1",
+  "summary": "Autoregressive, few-step video diffusion models enable low-latency streaming by generating frames chunk by chunk, conditioned on a key-value (KV) cache of previous frames. Such causal generation, however, can suffer from visual drift and large context requirements over long time horizons. While existing methods try to mitigate error accumulation by matching the distribution of a pretrained teacher",
+  "date": "2026-12-16T18:58:10+00:00"
+ },
+ {
+  "source": "arXiv agents",
+  "family": "Open source et recherche",
+  "title": "Reckless Self-Improvement: Measuring If AIs Can Be Trusted With AI Development",
+  "url": "https://arxiv.org/abs/2612.27214v1",
+  "summary": "Frontier AI companies are increasingly using AIs to build AIs, a process known as recursive self-improvement (RSI). RSI is widely viewed as a risky process that could rapidly slip out of control, with catastrophic consequences. As AIs take on more research and development, consequential choices inside AI companies shift from human researchers to these agents, yet little is known about what risks t",
+  "date": "2026-12-16T18:58:06+00:00"
+ },
+ {
+  "source": "arXiv vidéo",
+  "family": "Open source et recherche",
+  "title": "Image to Code to Image: Bridging the Photorealism Gap with Coding Agent Harness",
+  "url": "https://arxiv.org/abs/2612.27210v1",
+  "summary": "Modern image generation relies on implicit visual representations by GANs, diffusion or autoregressive models, which synthesize pixels without explicit objects, lights or camera, so their output cannot be verified or corrected except by generating again. We explore an alternative paradigm: code as an executable visual representation (CEVR) implemented through an Image-to-Code-to-Image framework, i",
+  "date": "2026-12-16T18:56:20+00:00"
+ },
+ {
+  "source": "arXiv vidéo",
+  "family": "Open source et recherche",
+  "title": "LidarCity: LiDAR Simulation in a Procedurally Generated World",
+  "url": "https://arxiv.org/abs/2612.27206v1",
+  "summary": "We present LidarCity, a novel approach for LiDAR generation that harnesses frontier LLMs to automatically construct procedural simulators. Existing approaches to LiDAR generation typically rely on end-to-end generative models, which require large training budgets, extensive tuning, and have unclear failure modes. In contrast, LidarCity uses LLM agents to tune a procedural generator, which then cre",
+  "date": "2026-12-16T18:55:19+00:00"
+ },
+ {
+  "source": "arXiv agents",
+  "family": "Open source et recherche",
+  "title": "Constant-Factor Approximation for Generalized Max-Min Degree Arborescence in Quasi-Polynomial Time",
+  "url": "https://arxiv.org/abs/2612.27203v1",
+  "summary": "We give a constant-factor approximation for max--min degree arborescence (MMDA) in expected $n^{O(\\log n)}$ time, improving the $(\\log\\log n)^{O(1)}$-approximation of Bamas and Rohwedder. In MMDA, a special case of the Santa Claus problem, we seek vertex-disjoint arborescences rooted at prescribed sources in an $n$-vertex directed graph. We maximize the minimum out-degree among selected vertices t",
+  "date": "2026-12-16T18:54:50+00:00"
+ },
+ {
+  "source": "arXiv agents",
+  "family": "Open source et recherche",
+  "title": "A rank on order-$4$ tensors and exponentially small density for subsets of $\\mathbb{Z}_4^n$ without 4-term progressions",
+  "url": "https://arxiv.org/abs/2612.27199v1",
+  "summary": "We establish that if a subset $A$ of $\\mathbb{Z}_4^n$ contains no arithmetic progressions of length $4$ with pairwise distinct terms then $|A| \\le 3 e^{-n/200} 4^n$, overcoming the exponential barrier for this problem. The main auxiliary tool is a notion of rank on order-$4$ tensors defined by considering projections of that tensor. Here, this collection is chosen to satisfy a multilinear degree c",
+  "date": "2026-12-16T18:53:42+00:00"
+ },
+ {
+  "source": "arXiv agents",
+  "family": "Open source et recherche",
+  "title": "Data-Free Training of Neural Network Subgrid-Scale Models via Online Optimization of the Germano Identity",
+  "url": "https://arxiv.org/abs/2612.27198v1",
+  "summary": "This paper works towards addressing two challenges in large-eddy simulation (LES) subgrid-scale (SGS) modeling: (i) how to scale machine learning (ML) SGS models to high Reynolds numbers when generating direct numerical simulation (DNS) training data is computationally intractable, and (ii) how to stabilize dynamic SGS models without \\emph{ad hoc} clipping or averaging. We propose online Germano l",
+  "date": "2026-12-16T18:53:39+00:00"
+ },
+ {
+  "source": "arXiv vidéo",
+  "family": "Open source et recherche",
+  "title": "Perceptually Uniform Sliders for 3D Editing",
+  "url": "https://arxiv.org/abs/2612.27192v1",
+  "summary": "Instruction-based methods let users edit 3D assets from a text prompt but return a single edited asset, leaving users no control over how strongly the instruction is applied. We present perceptually uniform sliders for 3D editing, a training-free method that turns a 3D asset and a text instruction into a continuous sequence of assets, where equal slider steps produce equal perceptual change. Our m",
+  "date": "2026-12-16T18:52:14+00:00"
+ },
+ {
+  "source": "arXiv agents",
+  "family": "Open source et recherche",
+  "title": "Conformal Prediction Under Calibration Data Leakage in Language Models",
+  "url": "https://arxiv.org/abs/2612.27189v1",
+  "summary": "Conformal prediction is increasingly used to quantify uncertainty in language models. Its reliability, however, can be compromised when examples used for calibration have already been encountered during fine-tuning. The extent to which such exposure affects prediction coverage remains poorly understood. We investigate this problem through controlled experiments across 48 fine-tuned checkpoints spa",
+  "date": "2026-12-16T18:51:33+00:00"
+ },
+ {
+  "source": "Ars Technica IA",
+  "family": "Business, prix et régulation",
+  "title": "Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools",
+  "url": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/",
+  "summary": "US tech firms found Russian recruiters using their AI and social media tools.",
+  "date": "2026-12-16T18:47:34+00:00"
+ },
+ {
+  "source": "arXiv agents",
+  "family": "Open source et recherche",
+  "title": "kdsplines: Stable Computation of Interpolating Splines in Knot-Derivative Representation",
+  "url": "https://arxiv.org/abs/2612.27176v1",
+  "summary": "Interpolating splines are used in many domains, from industrial robotics to boundary value problems. While higher degree splines are smoother and have more degrees of freedom, they are well known to be numerically unstable. We show, that the de facto standard for computing interpolating splines, B-spline collocation, can become inaccurate already at low spline degrees. Instead, we set up the linea",
+  "date": "2026-12-16T18:46:59+00:00"
+ },
+ {
+  "source": "arXiv vidéo",
+  "family": "Open source et recherche",
+  "title": "InstantProtect: Zero-Shot Facial Privacy Protection via Identity-Anchored Dual Guidance",
+  "url": "https://arxiv.org/abs/2612.27171v1",
+  "summary": "Facial Recognition (FR) technology is widely used in large-scale image retrieval systems, which allow users to upload facial photos and retrieve a vast amount of online contents related to that individual. This technology not only infers identity but may also expose users' digital footprints (such as social media activities, private photos, and news reports), thereby raising serious privacy concer",
+  "date": "2026-12-16T18:44:08+00:00"
+ },
+ {
+  "source": "arXiv agents",
+  "family": "Open source et recherche",
+  "title": "Efficient Nonorthogonal Configuration Interaction via Active-Space Hamiltonian Precontraction and Polynomial Determinant-Derivative Contraction",
+  "url": "https://arxiv.org/abs/2612.27168v1",
+  "summary": "Nonorthogonal configuration interaction (NOCI) captures state-specific orbital relaxation with independently optimized orbitals, but requires evaluating many nonorthogonal determinant-pair matrix elements. Here we introduce active-space Hamiltonian precontraction NOCI for fragments (AHPC-NOCI-F), which moves the expensive full-orbital-space Hamiltonian contractions from the determinant-pair level ",
+  "date": "2026-12-16T18:43:32+00:00"
+ },
+ {
+  "source": "arXiv agents",
+  "family": "Open source et recherche",
+  "title": "Object-side Representation Engineering: Social Representations and their Function in Large Language Models",
+  "url": "https://arxiv.org/abs/2612.27167v1",
+  "summary": "Large language models increasingly interact with humans and other AI agents, raising concerns for multi-agent safety. Yet little is known about how they internally represent their social counterparts and how such representations shape their behavior. We study social representations: a model's internal social impressions of other entities. We introduce object-side representation engineering (ORepE)",
+  "date": "2026-12-16T18:43:22+00:00"
+ },
+ {
+  "source": "arXiv vidéo",
+  "family": "Open source et recherche",
+  "title": "Focused Diffusion: Improving Diffusion Vision-Language Models through Modality-Aware Masking",
+  "url": "https://arxiv.org/abs/2612.27166v1",
+  "summary": "Discrete diffusion vision-language models (VLMs) have recently shown strong potential in vision-language understanding. However, during training, diffusion models receive a loss signal only for masked tokens, leading to a drop in efficiency compared to autoregressive training. This loss sparsity is exacerbated by the general sparsity inherent to multimodal data, where many tokens do not require mu",
+  "date": "2026-12-16T18:42:21+00:00"
+ },
+ {
+  "source": "arXiv vidéo",
+  "family": "Open source et recherche",
+  "title": "SSUP3R: Geometric 3D Vision That Surpasses Its Supervision",
+  "url": "https://arxiv.org/abs/2612.27153v1",
+  "summary": "We present a novel method for 3D reconstruction, which lifts image features into dense 3D pointmaps and two-view correspondences without relying on 3D ground truth, known camera intrinsics, or pre-trained 3D networks. To achieve this, we distill a self-calibrating multi-view solver operating on self-supervised 2D vision features into a two-view 3D reconstruction network. We further feed the traine",
+  "date": "2026-12-16T18:36:31+00:00"
+ },
+ {
+  "source": "The Verge IA",
+  "family": "Business, prix et régulation",
+  "title": "You can talk to Muse on Meta’s AI smart glasses now",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
+  "summary": "Meta is starting to roll out Muse on its AI smart glasses in the US as a beta feature that lets users wake up their glasses with their Muse's name. Meta says you can use it on compatible glasses for things like setting a sale reminder for something you see while you're shopping, asking for […]",
+  "date": "2026-12-16T18:30:00+00:00"
+ },
+ {
+  "source": "The Verge IA",
+  "family": "Business, prix et régulation",
+  "title": "Google scraps plan to force schools to allow AI summaries to use search",
+  "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
+  "summary": "Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commission (FTC). On Wednesday, Google VP and General Manager of Education Chris Phillips wrote in a blog post that Google would soon let school administrators \"choose a version of Search that does not have […]",
+  "date": "2026-12-16T18:20:59+00:00"
+ },
+ {
+  "source": "arXiv vidéo",
+  "family": "Open source et recherche",
+  "title": "Mind and Hand: Unifying Visual Imagination and Tool Use for Visual Reasoning",
+  "url": "https://arxiv.org/abs/2612.27115v1",
+  "summary": "Visual reasoning often benefits from intermediate visual steps. Multimodal models can obtain them through one of two routes: generating images themselves (visual imagination) or calling external programs that return images (visual tool use). However, existing visual reasoning models typically rely on a single route, which has two drawbacks. No route works best across all tasks, and a model cannot ",
+  "date": "2026-12-16T18:20:35+00:00"
+ },
+ {
+  "source": "Claude Code changelog",
+  "family": "Agents, code et automatisation",
+  "title": "anthropics/claude-code v2.1.349",
+  "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.349",
+  "summary": "What's changed Added subscribing to events from MCP servers (opt-in beta on Pro, Max and Ultra). See https://code.claude.com/docs/en/mcp , and share feedback at https://github.com/anthropics/claude-code/issues Added Claude Platform, a built-in plugin that searches the Claude API docs as you build, on Pro, Max and Ultra in interactive terminal sessions; turn it off in /plugin Added a sign-in prompt",
+  "date": "2026-12-16T18:15:07+00:00"
+ },
+ {
+  "source": "arXiv vidéo",
+  "family": "Open source et recherche",
+  "title": "Fast 4D Image Registration with Time-Conditioned Implicit Neural Representations",
+  "url": "https://arxiv.org/abs/2612.27099v1",
+  "summary": "Registration with implicit neural representations (INRs) has been extended from image pairs to image sequences; one such extension, Temporal-IDIR, conditions a single displacement-field network on time. However, its network is large (five hidden layers of 512 units) and slow to optimize, and the contributions of its design features have not been systematically investigated. We build Fast Temporal-",
+  "date": "2026-12-16T18:10:43+00:00"
+ },
+ {
+  "source": "arXiv vidéo",
+  "family": "Open source et recherche",
+  "title": "Segmenting What Isn't There: Local Evidence Gating for Absent-Target Hallucination in Medical Segmentation",
+  "url": "https://arxiv.org/abs/2612.27097v1",
+  "summary": "Text-prompted medical segmenters return a mask for a named target, but they are evaluated only on targets that are present. In clinical use, such as querying every finding on a report template, many requested targets are absent, and any returned mask is a false finding. We study whether these segmenters recognize absent targets. We introduce MedAbsent, a benchmark built from 11 public datasets in ",
+  "date": "2026-12-16T18:10:22+00:00"
+ },
+ {
+  "source": "arXiv vidéo",
+  "family": "Open source et recherche",
+  "title": "BrainTRACE v2: Benchmarking Vision-Language Models and Tool-Using Agents on Multi-Disease, Longitudinal Brain MRI",
+  "url": "https://arxiv.org/abs/2612.27086v1",
+  "summary": "Radiologists read brain MRIs through a sequence of visual judgments across patient visits and synthesize their findings into a written report. However, existing vision-language model (VLM) benchmarks only ask isolated questions on preselected 2D slices, while medical agent benchmarks restrict brain tasks to tumor cohorts and omit written reports. To bridge these gaps, we introduce BrainTRACE v2, t",
+  "date": "2026-12-16T18:05:17+00:00"
+ },
+ {
+  "source": "TechCrunch IA",
+  "family": "Business, prix et régulation",
+  "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
+  "url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
+  "summary": "The maker of the AI coding agent Devin has acquired another startup as it builds out its cybersecurity offerings.",
+  "date": "2026-12-16T18:00:00+00:00"
+ },
+ {
+  "source": "Ars Technica IA",
+  "family": "Business, prix et régulation",
+  "title": "Google’s hard stance on AI search in schools just cost it $1 billion",
+  "url": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
+  "summary": "FTC gets Google to cave to parents’ demands on AI search in schools.",
+  "date": "2026-12-16T17:49:10+00:00"
+ },
+ {
+  "source": "TechCrunch IA",
+  "family": "Business, prix et régulation",
+  "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
+  "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
+  "summary": "Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without losing access to Search.",
+  "date": "2026-12-16T17:39:53+00:00"
+ },
+ {
+  "source": "Blackmagic (Google News)",
+  "family": "Montage, motion et broadcast",
+  "title": "Blackmagic Camera for iOS is Now Ready for Ambisonic Audio and Direct Live Streaming - No Film School",
+  "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1aOGJHcDhQT25nR2pjZkp6MjMzMzFRajhjWVFpRVpmb0xjaU9ONE51dDg2WTlDWWtJR0p5RFM3RjNfaFdUUUtZZ20tRF9jbEc4OU5vTlA2bFJrdi1YTzF0R0VLVEN5by02T1hUaldB?oc=5",
+  "summary": "Blackmagic Camera for iOS is Now Ready for Ambisonic Audio and Direct Live Streaming No Film School",
+  "date": "2026-12-16T17:19:51+00:00"
+ },
+ {
+  "source": "NDI (Google News)",
+  "family": "Montage, motion et broadcast",
+  "title": "How Two Producers Run Multiple OBSBOT Cameras at Live Events - PetaPixel",
+  "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxObHZRdnJac1lnWGdod2pWLXU3R3JrTXB6Y2pTb0dxTXNJVHlrQUhjOFNjQ0txYVRnVXNDN0M3NWZVRWRqVzZTbi1fTDBhZjNrdF81blZZRzFPX1dUYURWVTI1dDFBSGZvNHV0Yk44MEZUejB4cDUzRGNGSGtnNkIwZjZJbS1yZDViQklGNEN1X2l5VVR6eV9wdlRR?oc=5",
+  "summary": "How Two Producers Run Multiple OBSBOT Cameras at Live Events PetaPixel",
+  "date": "2026-12-16T16:57:19+00:00"
+ },
+ {
+  "source": "Simon Willison",
+  "family": "Modèles et labos",
+  "title": "California Brown Pelican",
+  "url": "https://simonwillison.net/2026/Dec/16/sighting-420517649/",
+  "summary": "California Brown Pelican, in Pillar Point Harbor, CA, US It's bad news that we still have these glorious pelicans on our local beaches at this time of year. Ocean conditions mean food is scarce, and these birds should have returned to the south end of their range for breeding season. International Bird Rescue wrote about this in A Tough Winter for Brown Pelicans Amid an Already Difficult Year for ",
+  "date": "2026-12-16T16:35:00+00:00"
+ },
+ {
+  "source": "The Verge IA",
+  "family": "Business, prix et régulation",
+  "title": "OpenAI thinks AI agents need to get simpler",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
+  "summary": "Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's development: There was the year of ideation, the year of experimentation, the year of deployment, and - most recently - the year of actually becoming able to handle real-world tasks. Thibault Sottiaux, OpenAI's head of […]",
+  "date": "2026-12-16T16:33:19+00:00"
+ },
+ {
+  "source": "Node-RED",
+  "family": "Agents, code et automatisation",
+  "title": "node-red/node-red 4.1.19: Maintenance Release",
+  "url": "https://github.com/node-red/node-red/releases/tag/4.1.19",
+  "summary": "What's Changed Handle spurious fs events on Mac in Watch node tests by @knolleary in #6170 Sanitize library content in diagnostics endpoint (v4) by @knolleary in #6171 Fix editor property handling (v4) by @knolleary in #6172 Sanitize http headers on redirect regardless of case (v4) by @knolleary in #6173 Fix login rate limits (v4) by @knolleary in #6174 Use null objects in core nodes to prevent pr",
+  "date": "2026-12-16T16:27:10+00:00"
+ },
+ {
+  "source": "Google DeepMind blog",
+  "family": "Modèles et labos",
+  "title": "Advancing frontier cyber defense with Gemini Titanium",
+  "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+  "summary": "",
+  "date": "2026-12-16T16:00:35+00:00"
+ },
+ {
+  "source": "Google AI blog",
+  "family": "Modèles et labos",
+  "title": "Advancing frontier cyber defense with Gemini Titanium",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+  "summary": "Gemini Titanium logo on a metallic blue background",
+  "date": "2026-12-16T16:00:00+00:00"
+ },
+ {
+  "source": "Hacker News IA",
+  "family": "Modèles et labos",
+  "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+  "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
+  "summary": "596 points, 229 commentaires HN",
+  "date": "2026-12-16T15:54:59+00:00",
+  "hn": "https://news.ycombinator.com/item?id=50921426"
+ },
+ {
+  "source": "TechCrunch IA",
+  "family": "Business, prix et régulation",
+  "title": "Ramp’s valuation nearly doubles in 6 months with $3B raise",
+  "url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
+  "summary": "Ramp is raising $3 billion at a $78 billion valuation, its third fundraise this year, to expand its financial operations platform and growing suite of AI tools.",
+  "date": "2026-12-16T15:54:58+00:00"
+ },
+ {
+  "source": "Node-RED",
+  "family": "Agents, code et automatisation",
+  "title": "node-red/node-red 5.0.11",
+  "url": "https://github.com/node-red/node-red/releases/tag/5.0.11",
+  "summary": "What's Changed Handle spurious fs events on Mac in Watch node tests by @knolleary in #6118 Harden udp port tooltip display by @knolleary in #6125 Protect tokens and creds stores from Object pollution by @knolleary in #6119 Validate flow ids to prevent prototype pollution by @knolleary in #6120 Use null objects in core nodes to prevent prototype access by @knolleary in #6121 Improve project name va",
+  "date": "2026-12-16T15:51:40+00:00"
+ },
+ {
+  "source": "The Verge IA",
+  "family": "Business, prix et régulation",
+  "title": "Photoshop and Lightroom will let you disable generative AI",
+  "url": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
+  "summary": "After increasingly cramming generative AI into its Creative Cloud apps, Adobe is now giving users the ability to block them entirely. The company is introducing a new setting that turns off \"all generative AI features in Creative Cloud\" starting with Photoshop and Lightroom, in response to requests from creatives who want more control and transparency […]",
+  "date": "2026-12-16T15:45:27+00:00"
+ },
+ {
+  "source": "TechCrunch IA",
+  "family": "Business, prix et régulation",
+  "title": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
+  "url": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/",
+  "summary": "Meta will also limit teens to two hours of usage across Instagram and Facebook starting next year.",
+  "date": "2026-12-16T15:34:04+00:00"
+ },
+ {
+  "source": "Blackmagic (Google News)",
+  "family": "Montage, motion et broadcast",
+  "title": "8 Best Mac Storage Tools for Video Editors - businessfocusmagazine.com",
+  "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOMVZ6NU10dEdOcGhiNHY5dXBVdk5ENDM1Y0xRWmpVTElUbC1HcE1kbEtXcmw0Y1Mxd2JrbF9uU01MQ2lGRFlwYjl1NUUzYjV6eXRiMUFlejlQekhweF9HSDNHZXh1SXpGYlgyelNQVnFDT0FycWVsQXBFNDZDd1ZFeGh2QQ?oc=5",
+  "summary": "8 Best Mac Storage Tools for Video Editors businessfocusmagazine.com",
+  "date": "2026-12-16T15:19:18+00:00"
+ },
+ {
+  "source": "TechCrunch IA",
+  "family": "Business, prix et régulation",
+  "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
+  "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
+  "summary": "Adobe's new setting will turn off features like Generative Fill. The move follows complaints from photographers over AI editing tools and concerns about the authenticity of their images.",
+  "date": "2026-12-16T14:00:00+00:00"
+ },
+ {
+  "source": "Hugging Face blog",
+  "family": "Open source et recherche",
+  "title": "Hugging Face Memo Series",
+  "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+  "summary": "",
+  "date": "2026-12-16T12:20:44+00:00"
+ },
+ {
+  "source": "NDI (Google News)",
+  "family": "Montage, motion et broadcast",
+  "title": "Chanel Ndi hits the bucket vs. Georgia Southern Eagles - ESPN",
+  "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE56RUpkaXdDLThLdHJWTXNlcGprU09CVEJuaTdpY0hRYmxZeWxSRVR4WWhKNm1TQnFZZU9vWGc5N1RTdl8xLXZleDFqYWFCX3dpTGpMUnZ5VVR4Zw?oc=5",
+  "summary": "Chanel Ndi hits the bucket vs. Georgia Southern Eagles ESPN",
+  "date": "2026-12-16T00:14:43+00:00"
+ },
+ {
+  "source": "OpenAI news",
+  "family": "Modèles et labos",
+  "title": "How Brex is testing Daybreak to speed up security reviews",
+  "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+  "summary": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
+  "date": "2026-12-16T00:00:00+00:00"
+ },
+ {
+  "source": "Hugging Face blog",
+  "family": "Open source et recherche",
+  "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+  "url": "https://huggingface.co/blog/tokenizers-v1-release",
+  "summary": "",
+  "date": "2026-12-16T00:00:00+00:00"
+ },
+ {
+  "source": "Blackmagic (Google News)",
+  "family": "Montage, motion et broadcast",
+  "title": "Blackmagic RAW 6.1 and Kodak Microfilm News - ProVideo Coalition",
+  "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOSU1XX1BORG8xS1dQRk5EZV9WQ2U2MUFYUFN1Vkx6ejh4LVNKSWdRdjN4dlIxRkN5TW5PdXBILVFiWW9RRXl0N0s2Mm42Tk56QnlWSDRvQVFjQVVqSmUzMHJ1aDFhOGtBWkJpMk5oQVlDOUhoNDdJWXRmQ0MtZzA0R3ltUUpnNXRJSC1actIBkgFBVV95cUxPbGE1YUFkWGxDem5VSXQ2YXB5VDByQ3RuMl9aRlJvWFJRdnA4Mnh1VzltSHM0WUlrNm53dEhyY01vcVR1dldiaE9zbVJkdC1LSE5TNDVUdlVSQ2NnODhVU21SOFV6ckp4a2RCb2wtU2ZYcFpqNmZ1WjMxZkxVbk1iLTRycVgzZUliZXBaZ1ptNTZkQQ?oc=5",
+  "summary": "Blackmagic RAW 6.1 and Kodak Microfilm News ProVideo Coalition",
+  "date": "2026-12-15T22:01:42+00:00"
+ }
+]
