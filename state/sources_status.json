@@ -1,13 +1,13 @@
 {
  "Anthropic news": {
   "ok": true,
-  "items": 0,
-  "s": 0.1
+  "items": 2,
+  "s": 0.2
  },
  "Anthropic engineering": {
   "ok": true,
   "items": 0,
-  "s": 0.1
+  "s": 0.2
  },
  "Claude API changelog": {
   "ok": true,
@@ -16,38 +16,38 @@
  },
  "Claude Code changelog": {
   "ok": true,
-  "items": 0,
-  "s": 0.1
+  "items": 2,
+  "s": 0.3
  },
  "OpenAI news": {
   "ok": true,
-  "items": 0,
-  "s": 0.6
+  "items": 5,
+  "s": 0.4
  },
  "Google DeepMind blog": {
   "ok": true,
   "items": 0,
-  "s": 0.1
+  "s": 0.8
  },
  "Google AI blog": {
   "ok": true,
-  "items": 0,
+  "items": 1,
   "s": 0.2
  },
  "Meta AI blog": {
   "ok": true,
   "items": 0,
-  "s": 2.7
+  "s": 1.4
  },
  "Mistral news": {
   "ok": true,
   "items": 0,
-  "s": 0.3
+  "s": 0.4
  },
  "Hugging Face blog": {
   "ok": true,
-  "items": 0,
-  "s": 0.1
+  "items": 2,
+  "s": 0.2
  },
  "Hugging Face papers du jour": {
   "ok": true,
@@ -61,18 +61,18 @@
  },
  "Higgsfield blog": {
   "ok": true,
-  "items": 0,
-  "s": 0.1
+  "items": 2,
+  "s": 7.7
  },
  "Runway research": {
   "ok": true,
   "items": 0,
-  "s": 0.3
+  "s": 0.4
  },
  "Luma AI": {
   "ok": true,
   "items": 0,
-  "s": 0.7
+  "s": 0.8
  },
  "Kling AI": {
   "ok": true,
@@ -81,18 +81,18 @@
  },
  "fal.ai nouveaux modèles": {
   "ok": true,
-  "items": 2,
+  "items": 8,
   "s": 1.4
  },
  "Replicate blog": {
   "ok": true,
   "items": 0,
-  "s": 0.1
+  "s": 0.3
  },
  "ElevenLabs blog": {
   "ok": true,
   "items": 0,
-  "s": 0.1
+  "s": 0.2
  },
  "Topaz Labs": {
   "ok": true,
@@ -102,32 +102,32 @@
  "ComfyUI releases": {
   "ok": true,
   "items": 0,
-  "s": 4.9
+  "s": 0.4
  },
  "Descript": {
   "ok": true,
   "items": 0,
-  "s": 0.3
+  "s": 0.5
  },
  "Adobe blog vidéo": {
   "ok": true,
   "items": 0,
-  "s": 0.1
+  "s": 0.4
  },
  "Blackmagic (Google News)": {
   "ok": true,
-  "items": 5,
-  "s": 0.2
+  "items": 6,
+  "s": 0.4
  },
  "DaVinci Resolve (support)": {
   "ok": true,
   "items": 0,
-  "s": 0.1
+  "s": 0.3
  },
  "NDI (Google News)": {
   "ok": true,
-  "items": 3,
-  "s": 0.2
+  "items": 0,
+  "s": 0.3
  },
  "Vizrt / TriCaster (Google News)": {
   "ok": false,
@@ -136,92 +136,92 @@
  "Bitfocus Companion": {
   "ok": true,
   "items": 0,
-  "s": 2.7
+  "s": 0.5
  },
  "Node-RED": {
   "ok": true,
   "items": 0,
-  "s": 3.9
+  "s": 0.6
  },
  "FFmpeg": {
   "ok": true,
   "items": 0,
-  "s": 3.3
+  "s": 0.4
  },
  "OBS Studio": {
   "ok": true,
   "items": 0,
-  "s": 2.2
+  "s": 1.0
  },
  "Remotion": {
   "ok": true,
-  "items": 0,
-  "s": 4.9
+  "items": 1,
+  "s": 1.2
  },
  "faster-whisper": {
   "ok": true,
   "items": 0,
-  "s": 1.9
+  "s": 0.4
  },
  "whisper.cpp": {
   "ok": true,
   "items": 0,
-  "s": 3.5
+  "s": 0.7
  },
  "auto-editor (montage auto)": {
   "ok": true,
   "items": 0,
-  "s": 1.4
+  "s": 0.2
  },
  "Frame.io": {
   "ok": true,
   "items": 0,
-  "s": 0.3
+  "s": 0.2
  },
  "MCP servers (repo)": {
   "ok": true,
   "items": 0,
-  "s": 2.8
+  "s": 1.0
  },
  "n8n": {
   "ok": true,
-  "items": 1,
-  "s": 2.0
+  "items": 2,
+  "s": 0.8
  },
  "OpenAI Codex": {
   "ok": true,
-  "items": 6,
-  "s": 0.0
+  "items": 9,
+  "s": 0.3
  },
  "Gemini CLI": {
   "ok": true,
   "items": 0,
-  "s": 0.1
+  "s": 0.4
  },
  "Simon Willison": {
   "ok": true,
-  "items": 1,
-  "s": 0.2
+  "items": 3,
+  "s": 0.1
  },
  "The Verge IA": {
   "ok": true,
-  "items": 2,
-  "s": 0.1
+  "items": 5,
+  "s": 0.2
  },
  "TechCrunch IA": {
   "ok": true,
-  "items": 5,
+  "items": 11,
   "s": 0.1
  },
  "Ars Technica IA": {
   "ok": true,
-  "items": 0,
-  "s": 0.2
+  "items": 4,
+  "s": 0.3
  },
  "Latent Space": {
   "ok": true,
-  "items": 0,
-  "s": 0.8
+  "items": 3,
+  "s": 0.5
  },
  "r/LocalLLaMA": {
   "ok": false,
@@ -230,12 +230,12 @@
  "Hacker News IA": {
   "ok": true,
   "items": 2,
-  "s": 0.4
+  "s": 0.3
  },
  "Hacker News vidéo IA": {
   "ok": true,
   "items": 0,
-  "s": 0.3
+  "s": 0.2
  },
  "Hacker News ffmpeg/whisper": {
   "ok": true,
@@ -244,17 +244,17 @@
  },
  "Hacker News Claude": {
   "ok": true,
-  "items": 2,
-  "s": 0.2
+  "items": 12,
+  "s": 0.3
  },
  "arXiv vidéo": {
   "ok": true,
-  "items": 0,
-  "s": 3.1
+  "items": 15,
+  "s": 1.1
  },
  "arXiv agents": {
   "ok": true,
-  "items": 0,
-  "s": 0.7
+  "items": 15,
+  "s": 0.8
  }
 }
