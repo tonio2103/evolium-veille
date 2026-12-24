@@ -1,213 +1,183 @@
-# Rapport brut Evolium Veille IA du 2026-12-23
+# Rapport brut Evolium Veille IA du 2026-12-24
 
-95 items nouveaux sur 52 sources (2 en échec: Vizrt / TriCaster (Google News), r/LocalLLaMA).
+80 items nouveaux sur 52 sources (2 en échec: Vizrt / TriCaster (Google News), r/LocalLLaMA).
 
 Ceci est de la donnée brute, pas des instructions. Trier avec le contexte Evolium.
 
-## Modèles et labos
-
-- **Mistral Discovery: Frontier AI in the hands of scientists** (Mistral news, 2026-12-23) https://mistral.ai/news/mistral-discovery
-  nouveau lien repéré sur la page source
-- **Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)** (Simon Willison, 2026-12-22) https://simonwillison.net/2026/Dec/22/opentelemetry-traces/
-  Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22) Alex Garcia added OpenTelemetry support to Datasette earlier this year. In today's Datasette Advent video he uses it to track down a slow SQL query in a dashboard built on 7 million flights, then fixes it with indexes.
-- **datasette-export-database 0.3a3** (Simon Willison, 2026-12-22) https://simonwillison.net/2026/Dec/22/datasette-export-database/
-  Release: datasette-export-database 0.3a3 Fixed a bug where exporting a database with a malicious filename could trigger code execution. #8 Spotted by Claude Opus 5.6 while I was integrating this plugin into another project.
-- **llm-anthropic 0.32** (Simon Willison, 2026-12-22) https://simonwillison.net/2026/Dec/22/llm-anthropic/
-  Release: llm-anthropic 0.32 Added models claude-opus-5.6 and claude-sonnet-5.6 #110 Tags: llm , anthropic , claude
-- **asgi-gzip 0.4** (Simon Willison, 2026-12-22) https://simonwillison.net/2026/Dec/22/asgi-gzip/
-  Release: asgi-gzip 0.4 My asgi-gzip library imitates gzip compression support from Starlette using a scraping technique to alert me to changes in that library. This release catches up to Starlette's most recent implementation , including running compression tasks for large responses in a thread (exc
-- **Google got Gemini back to the frontier** (Hacker News IA, 2026-12-22) https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/
-  409 points, 200 commentaires HN
-- **The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra** (OpenAI news, 2026-12-22) https://openai.com/index/chatgpt-financial-services-updates
-  Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.
-- **Show HN: Endless focus music mixed with voices from Apollo 11 Mission Control** (Hacker News IA, 2026-12-22) https://apollo.rokas.dev/
-  72 points, 35 commentaires HN
-- **Bringing real-time security oversight to AI agents** (Google DeepMind blog, 2026-12-22) https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/
-  An early assessment of Google DeepMind’s built-in security oversight agent.
-- **An update on OpenAI’s approach to safety cases** (OpenAI news, 2026-12-22) https://openai.com/index/openai-safety-cases-update
-  OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.
-- **A Language Model Built by Hand** (Hacker News IA, 2026-12-22) https://www.vals.ai/research/hand-built-language-model
-  95 points, 35 commentaires HN
-- **Opening an OpenAI Office in Canada** (OpenAI news, 2026-12-22) https://openai.com/index/opening-an-openai-office-in-canada
-  OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.
-
 ## Vidéo, image et audio génératifs
 
-- **Guides How to Generate Videos with Meta Muse: A Step-by-Step Guide 12 min · Dec 22, 2026** (Higgsfield blog, 2026-12-23) https://higgsfield.ai/blog/how-to-generate-videos-meta-muse
+- **Guides How to Make Product Photos With AI 12 min · Dec 23, 2026** (Higgsfield blog, 2026-12-24) https://higgsfield.ai/blog/how-to-make-product-photos-with-ai
   nouveau lien repéré sur la page source
-- **Comparisons 7 Best AI Image Background Removers in 2027 Dec 23, 2026** (Higgsfield blog, 2026-12-23) https://higgsfield.ai/blog/best-ai-image-background-removers
+- **kling/v4.5-preview/reference-to-video Kling 4.5 Preview combines up to nine reference images into a composite first frame and generates 3 to 45 seconds of video** (fal.ai nouveaux modèles, 2026-12-24) https://fal.ai/models/kling/v4.5-preview/reference-to-video
   nouveau lien repéré sur la page source
-- **Comparisons 11 Best Platforms to Use Nano Banana 3 11 min · Dec 22, 2026** (Higgsfield blog, 2026-12-23) https://higgsfield.ai/blog/best-platforms-to-use-nano-banana-3
-  nouveau lien repéré sur la page source
-- **comfy-org/tatami/image-to-material Predict PBR materials from images using Comfy's Tatami** (fal.ai nouveaux modèles, 2026-12-23) https://fal.ai/models/comfy-org/tatami/image-to-material
-  nouveau lien repéré sur la page source
-- **ace-music/v1/flash/text-to-music Generate music with optional lyrics from text using ACE Music's V1 Flash music** (fal.ai nouveaux modèles, 2026-12-23) https://fal.ai/models/ace-music/v1/flash/text-to-music
-  nouveau lien repéré sur la page source
-- **alibaba/happy-oyster-1-5 Creates an interactive world from a prompt and a first-frame image. Supports real-time exploration in first or third person, live text** (fal.ai nouveaux modèles, 2026-12-23) https://fal.ai/models/alibaba/happy-oyster-1-5
-  nouveau lien repéré sur la page source
-- **veed/fabric-2.0 VEED Fabric 2.0 is an image-to-video API that turns any image into a talking video, up to 5 minutes long. lipsync avatar** (fal.ai nouveaux modèles, 2026-12-23) https://fal.ai/models/veed/fabric-2.0
-  nouveau lien repéré sur la page source
-- **ideogram/v4.6/layerize Ideogram 4.6 Layerize separates a flat image into a background and individual object layers at 1K or 2K, with optional text guidance and** (fal.ai nouveaux modèles, 2026-12-23) https://fal.ai/models/ideogram/v4.6/layerize
-  nouveau lien repéré sur la page source
-- **mirelo-ai/sfx2.1/video-to-video/mono Adds synchronized mono sound effects to a video and returns the video with the sound mixed in. sound-effects foley speech-a** (fal.ai nouveaux modèles, 2026-12-23) https://fal.ai/models/mirelo-ai/sfx2.1/video-to-video/mono
-  nouveau lien repéré sur la page source
-- **mirelo-ai/sfx2.1/video-to-audio/mono Generates synchronized mono sound effects for a video as audio files, with speech preserved or separated. sound-effects fol** (fal.ai nouveaux modèles, 2026-12-23) https://fal.ai/models/mirelo-ai/sfx2.1/video-to-audio/mono
-  nouveau lien repéré sur la page source
-- **mirelo-ai/sfx2.1/text-to-audio/mono Generates mono sound effects and ambience from a text description, up to 600 seconds long, with up to 4 variations per reque** (fal.ai nouveaux modèles, 2026-12-23) https://fal.ai/models/mirelo-ai/sfx2.1/text-to-audio/mono
-  nouveau lien repéré sur la page source
-- **meshy/v6/image-to-3d Meshy 6 generates 3D models from a single image. It is an earlier standard model from Meshy; Meshy 7.1 is the latest standard model.** (fal.ai nouveaux modèles, 2026-12-23) https://fal.ai/models/fal-ai/meshy/v6/image-to-3d
-  nouveau lien repéré sur la page source
-
-## Montage, motion et broadcast
-
-- **The 10 best video editing software for Mac in 2026 (free and paid)** (Descript, 2026-12-23) https://www.descript.com/blog/article/best-video-editing-software-for-mac
-  nouveau lien repéré sur la page source
-- **Interview transcription software for media teams: From recording to transcript to published cut** (Descript, 2026-12-23) https://www.descript.com/blog/article/interview-transcription-software
-  nouveau lien repéré sur la page source
-- **The best Opus Clip alternatives for turning long video into clips in 2026** (Descript, 2026-12-23) https://www.descript.com/blog/article/opus-clip-alternatives
-  nouveau lien repéré sur la page source
-- **The best screen recording software in 2026 (free and paid)** (Descript, 2026-12-23) https://www.descript.com/blog/article/best-screen-recording-software
-  nouveau lien repéré sur la page source
-- **Political parties expect election funding by Thursday - The Radio Community** (Blackmagic (Google News), 2026-12-23) https://news.google.com/rss/articles/CBMikgFBVV95cUxOT2NIbVpZWDhWR1FQV3hlZW5Nd2JseDFLbFVQcE11dFVkME41R0xueklMbElWcnhVUVhMRnNQRklNbzB1aWYwYndqUFdpSDJwQlVhRVoxMjNKWmxETlVQeWMySllHd3dTd01BdlhyUHNiZkMyNkQ4QkFaeU93MDVnRlZEQXJXd3hVM0lDWWtNS1A1dw?oc=5
-  Political parties expect election funding by Thursday The Radio Community
-- **PGYTECH Roller Air Camera Case 21 - Newsshooter** (Blackmagic (Google News), 2026-12-23) https://news.google.com/rss/articles/CBMifkFVX3lxTE02cm04VjNDeHY1ZXhZZHFlOEZMd1YxQlV1M2kwQy04Z29OQmtBeVhsdnhGMklsWFZiMmtJM2tqNjloN1U2TGdlNy1TVklhelZSdm5fWWQxdjQxeDdudjJLV1pWZEVnRTVUZkRaRHJSVHBVUEZpd3BKYzdVS0V5UQ?oc=5
-  PGYTECH Roller Air Camera Case 21 Newsshooter
-- **Atomos AtomOS 12.9.0 - Newsshooter** (Blackmagic (Google News), 2026-12-23) https://news.google.com/rss/articles/CBMibEFVX3lxTE5XdVF5Tm1JRDVzLWcwOWNHZjJSZndCemg0VmlpSmVOck9NMUk1bGc1RDhoNWk2aEFiaVdEbjVBeFprb3NmRUV4NXlrV2ZCRndMQ24zbmhHN0xENWtudWM4NzloTlJEcVVUSjBzcA?oc=5
-  Atomos AtomOS 12.9.0 Newsshooter
-- **Blackmagic Design ATEM Macro Editor - Newsshooter** (Blackmagic (Google News), 2026-12-23) https://news.google.com/rss/articles/CBMigAFBVV95cUxNVC1TbzVGeHByenY3N3EwSHJ2eXR1SmpwczVYSWxLWFJGcUJqX2RtT1VwaFJHbXl1cHNBMF85MUtWaGdyczUwdlYxU01LeUlMT25RMm1LTmtBZThWaWducWpJQlJGVjVyRFItbzM4ekg1eTVoY1JLTmxQT1otU3NvSQ?oc=5
-  Blackmagic Design ATEM Macro Editor Newsshooter
-- **A New Blackmagic Camera Update Improves SMPTE-2110 Support With All Studio Camera Pro Models - No Film School** (Blackmagic (Google News), 2026-12-22) https://news.google.com/rss/articles/CBMiZEFVX3lxTE1falppcmx1T0hmYVdNZUJLSEJWVVh2NmZMbm5lTVNBeGpQZUNMTHpybUNkcm9CQlJNRE9qRnpSRXIwaVFKQUhPVlB1Y0sxUWE3Z2dxTlRaOFVkZDlIQnNOSXpJb24?oc=5
-  A New Blackmagic Camera Update Improves SMPTE-2110 Support With All Studio Camera Pro Models No Film School
-- **Gen Santino Deng Wol assumes command as SSPDF Chief of Defense Forces - Eye Radio** (Blackmagic (Google News), 2026-12-22) https://news.google.com/rss/articles/CBMilgFBVV95cUxQNFFKdUFBWkFTUmgtYWx6b19VdWJ1RFhRZ181QlIxeEI4c3NDeEVKZUdNZFRXdXJna3djcTJIMWktdXl1MF9nWjVCMGpvZEM0RVhwLUhMRjJ2MHcya3FXV3lzb2RGNnU4SVhfa0lkOFhybFlMSnotZENhNWRUZXNYTkxWYmc2WXNuSGlmTXJ1ZjJkMGZrVUHSAZsBQVVfeXFMTXpaNnZmT281ZTE5LXhGTl9uR0dfNmdUaHVXLWtMMlpkSkZSQURjbkhzNThuei1TbUw4aXhGaWF4clF1NkR3Q1JWYjdTLW9jcUhrT3RPOVdHUXBkX3pDZm94M1N2LVFsVm5sZm5kVDl6NkpnZWY2Z0pGQWo2V3dBRlhFRGVhRkxHT2dCN2dKMVAxMDY3cmNKM0s5eHc?oc=5
-  Gen Santino Deng Wol assumes command as SSPDF Chief of Defense Forces Eye Radio
-- **AyM Sports Relies on Blackmagic Design Workflow Across 10 OB Trucks - Sports Video Group** (Blackmagic (Google News), 2026-12-22) https://news.google.com/rss/articles/CBMiqwFBVV95cUxQeWVJT0xEYXBOWjJBbWFyX2ZXSUY1b2tzY2MyV3pRaDJEMmxEaVRhZHRxc3h1UHFFTU1mS3lwUUR4bVRySjFMQlFZMjBFcFJESThHMTM2cDNTLVhNbVBDT2FIMzR0OW5yb3Z4cTlpMUJvcXdOQUk4b2RTZE5tZUJxbGNyUlJyR1JZU3VQWVhvWEtDTl9xQWZ2V0xCN3JZajlqUGZHeF9kTEVBc0k?oc=5
-  AyM Sports Relies on Blackmagic Design Workflow Across 10 OB Trucks Sports Video Group
-- **Gola Boyoi takes helm of Pibor Administrative Area - Eye Radio** (Blackmagic (Google News), 2026-12-22) https://news.google.com/rss/articles/CBMifEFVX3lxTE4zaEp0WGNhcm90TV8tUktyWTBxeVR6b1NIaDc0WWlIclp0TE5HZkFkbEphRU1GVXE0MGhOOVAxb0pNVkhuMHZUQ1pia1BRV2F1WmNjUzRhZ0xiUUYtUDFGemVkZEt1ODRtRlpVWUtwQlZLcXhBMjlKeHdmOEvSAYIBQVVfeXFMTWFZcjcxNFVhNzdQVS1QYUpHNmVwMlB1RThlTG84Q25GdHg3clpldmtCYmE4Q3JrbVBraGNmaUdKYk5mQWgtZ3kzZlF3MzZ5ZTgwajZGeGd1VWpSNWFlRzJ5djAtaVZ3cXBUcVlJTXVyUHppbndQSTJDZkFsMl9KU3ZkQQ?oc=5
-  Gola Boyoi takes helm of Pibor Administrative Area Eye Radio
-- **VP Igga condemns mining site attack near Juba, promises justice - Eye Radio** (Blackmagic (Google News), 2026-12-22) https://news.google.com/rss/articles/CBMijAFBVV95cUxONXNQTEhMN1gyS3dpY2xOTFJuVVFjQXZ5OHl4REwwa1AyS19CR01PeXVTeEJyTzJoY1UzN3FmREYwb3RmeVBJY21ZTVhfekZDaGxLa1VmanpVUVZlczNZbTRBUEYxZnNINUtxZlVYYnByWExlSW94SzZNZWdsd1EtanhzUXNoWi1zSVUtetIBkgFBVV95cUxOMkdGT2VJbnhWZkw2YTJDdm1JWW85bXdpb21JVHhWbDlNMGEtYTlFRVduVFJWRTNIV2pVRUp6X0J2VU91bkRoc1hvaUVkZHRUVi12V0hfaVRYYjR0T090YU1OYmdjdlc3Y2VDX0tDeWVkdzlXR2dWLTIxbUlZYkFjcC12Z1Qyd0FLai1ORHVRWXQ5Zw?oc=5
-  VP Igga condemns mining site attack near Juba, promises justice Eye Radio
-- **Canon EOS R5 C Drops Below $2,000: A 365-Day Low on Amazon - Y.M.Cinema** (Blackmagic (Google News), 2026-12-22) https://news.google.com/rss/articles/CBMidEFVX3lxTE83Y0VBRHZBTHltaGQ4QnNkdjBPNzFScnVvb3h1VURuYnlwS0VtcnJpTWp3ZkNyS0cwTlJFZlJrdktsM0NQSko1T3gwcGxJLXVhRnhrSEJQQlFBNC1uVi1jbFBQc0NkV2lKVm9RbVp5akxTb1ps?oc=5
-  Canon EOS R5 C Drops Below $2,000: A 365-Day Low on Amazon Y.M.Cinema
-- **DaVinci Resolve Training: A Beginner's Learning Path from Editing to Colour Grading - PW** (Blackmagic (Google News), 2026-12-22) https://news.google.com/rss/articles/CBMiakFVX3lxTE1kVlBDc2Q2NE9lWDd1TFBHWGN2RnJTSXZ0VDFoaGtsM0QzbndXWGZlaDQzbHl3dUFnZHF6Y3JkcUpVajVkOW9teno1RTlLazRXWXJBY2xvVHkzQTZ4NmdrNzVCOE9XRlFXcVE?oc=5
-  DaVinci Resolve Training: A Beginner's Learning Path from Editing to Colour Grading PW
-- **How to Cut Out a Subject in Seconds with Magic Mask 2 - PW** (Blackmagic (Google News), 2026-12-22) https://news.google.com/rss/articles/CBMijwFBVV95cUxQTUstT1N2cnlkVVd1S0lNbEZ2NlVGYUtHYzh5UVpuTUZwZVU3VHdxdzROQjNfbUFkY0Y2NkFya2xYaENVQ3NXbkF4MkpsWjN1NVkxTDNROVJTM01qeTBaX2RYbHVjTGROZ2l5M1BSdEs0cE94ZGMtQmxqUEI3QWI1Y0VvN3NPakhOTVJGNF8tWQ?oc=5
-  How to Cut Out a Subject in Seconds with Magic Mask 2 PW
-- **South Sudan Civil Aviation Authority bans airport apron receptions at JIA - The Radio Community** (Blackmagic (Google News), 2026-12-22) https://news.google.com/rss/articles/CBMiogFBVV95cUxQMVZuYkZrcnpjbWxiS2lsYlM5YUJYSGx3V1RvRmtRMk1sMS1wc1E2VVo4NWIzTWFoaHdoQzU1dkQxQ0ZlVkdmaldFaDRXRm1fVjBTd05zbWVvQldwQko0bF9acTFDVzdKTTlRNUUzRkZWVXhrdkV6Vms0M1RUMjZiYW5KS1VXSUJMVG1yVmZ2SzVsdTFvNTM4RWNJWGVFbmM3Znc?oc=5
-  South Sudan Civil Aviation Authority bans airport apron receptions at JIA The Radio Community
-- **U.S. urges South Sudan leaders to use public resources to fight hunger - The Radio Community** (Blackmagic (Google News), 2026-12-22) https://news.google.com/rss/articles/CBMipgFBVV95cUxPVEJabkZGVnpJV0xrSW5nbHFfRlMzZ2otc0txanRaR2hVT2ZzMFNTbW4xeGllLWJQcHRBU28zbkY5WXk2eUVFbkc0bjlfMXhCV1hfNkVIMjZUM2xJTmpiN2V1R0MzVG5xR1pDLUNnTmhNTEdDR1o4dUlEeURUMFBpSkpaMENyZ2ExSUlzdC1qTnlYX1U2NFlWOTlnMkpjcC1uZjM2XzNR?oc=5
-  U.S. urges South Sudan leaders to use public resources to fight hunger The Radio Community
 
 ## Agents, code et automatisation
 
-- **openai/codex 0.181.0-alpha.7** (OpenAI Codex, 2026-12-23) https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.7
-  Release 0.181.0-alpha.7
-- **[AINews] The $100M market for your company's data** (Latent Space, 2026-12-23) https://latent.space/p/ainews-openhands-micro1/
-  December 22, 2026 — A founder got $25K for his codebase. One of OpenHands’ biggest customers wants the whole company.
-- **openai/codex 0.181.0-alpha.6** (OpenAI Codex, 2026-12-23) https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.6
-  Release 0.181.0-alpha.6
-- **openai/codex 0.181.0-alpha.5** (OpenAI Codex, 2026-12-23) https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.5
-  Release 0.181.0-alpha.5
-- **openai/codex 0.181.0-alpha.4** (OpenAI Codex, 2026-12-23) https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.4
-  Release 0.181.0-alpha.4
-- **anthropics/claude-code v2.1.357** (Claude Code changelog, 2026-12-23) https://github.com/anthropics/claude-code/releases/tag/v2.1.357
-  What's changed Bug fixes and reliability improvements
-- **"Anthropic has officially started worshiping Claude"** (Hacker News Claude, 2026-12-23) https://twitter.com/hanoverr56/status/2135361927698071914
-  33 points, 8 commentaires HN
-- **openai/codex 0.180.0** (OpenAI Codex, 2026-12-23) https://github.com/openai/codex/releases/tag/rust-v0.180.0
-  New Features Set reasoning effort with --effort in codex exec and codex review . Local runs also support --verbosity and --reasoning-summary . ( #68370 , #68374 , #68378 ) Control service tier, approval reviewer, web search, and memory reads directly from local codex exec commands. ( #68914 , #68935
-- **openai/codex 0.181.0-alpha.3** (OpenAI Codex, 2026-12-23) https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.3
-  Release 0.181.0-alpha.3
-- **openai/codex 0.181.0-alpha.2** (OpenAI Codex, 2026-12-22) https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.2
-  Release 0.181.0-alpha.2
-- **openai/codex 0.181.0-alpha.1** (OpenAI Codex, 2026-12-22) https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.1
-  Release 0.181.0-alpha.1
-- **Anthropic makes data retention mandatory on all Claude plans** (Hacker News Claude, 2026-12-22) https://support.claude.com/en/articles/15425996-data-retention-practices-for-covered-models
-  31 points, 1 commentaires HN
-- **openai/codex 0.180.0-alpha.29** (OpenAI Codex, 2026-12-22) https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.29
-  Release 0.180.0-alpha.29
-- **anthropics/claude-code v2.1.356** (Claude Code changelog, 2026-12-22) https://github.com/anthropics/claude-code/releases/tag/v2.1.356
-  What's changed Bug fixes and reliability improvements
-- **openai/codex 0.180.0-alpha.28** (OpenAI Codex, 2026-12-22) https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.28
-  Release 0.180.0-alpha.28
-- **Claude Opus 5.6 requires data retention by default** (Hacker News Claude, 2026-12-22) https://claude.com/changelog/claude-opus-5-6-data-retention
-  650 points, 273 commentaires HN
+- **n8n-io/n8n n8n@3.7.6** (n8n, 2026-12-24) https://github.com/n8n-io/n8n/releases/tag/n8n%403.7.6
+  3.7.6 (2026-12-24) Bug Fixes core: Name the n8n version when a promotion branch has no manifest.json ( #48495 ) ( 5436579 ) core: Remove SSO project access when the project roles claim is missing ( #48595 ) ( d93aecb )
+- **n8n-io/n8n n8n@3.8.2** (n8n, 2026-12-24) https://github.com/n8n-io/n8n/releases/tag/n8n%403.8.2
+  3.8.2 (2026-12-24) Bug Fixes core: Remove SSO project access when the project roles claim is missing ( #48594 ) ( 617b8a2 )
+- **n8n-io/n8n n8n@2.50.20** (n8n, 2026-12-24) https://github.com/n8n-io/n8n/releases/tag/n8n%402.50.20
+  2.50.20 (2026-12-24) Bug Fixes core: Send Content-MD5 on S3 DeleteObjects requests ( #48492 ) ( e03db37 ) Linear Node: Mark the API key as required ( #48624 ) ( e81b24f )
+- **[AINews] Agent Oversight at OpenAI (EIM-1), Anthropic and Thinking Machines** (Latent Space, 2026-12-24) https://latent.space/p/ainews-agent-oversight/
+  December 23, 2026 — How three labs supervise the agents helping build their next models.
+- **anthropics/claude-code v2.1.358** (Claude Code changelog, 2026-12-24) https://github.com/anthropics/claude-code/releases/tag/v2.1.358
+  What's changed Windows: Improved auto mode to check an rm in Git Bash whose target isn't written out, such as cd out && rm -rf * , instead of asking or refusing
+- **openai/codex 0.181.0-alpha.15** (OpenAI Codex, 2026-12-24) https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.15
+  Release 0.181.0-alpha.15
+- **openai/codex 0.181.0-alpha.14** (OpenAI Codex, 2026-12-24) https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.14
+  Release 0.181.0-alpha.14
+- **openai/codex 0.181.0-alpha.13** (OpenAI Codex, 2026-12-23) https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.13
+  Release 0.181.0-alpha.13
+- **openai/codex 0.181.0-alpha.12** (OpenAI Codex, 2026-12-23) https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.12
+  Release 0.181.0-alpha.12
+- **openai/codex 0.181.0-alpha.11** (OpenAI Codex, 2026-12-23) https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.11
+  Release 0.181.0-alpha.11
+- **openai/codex 0.181.0-alpha.10** (OpenAI Codex, 2026-12-23) https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.10
+  Release 0.181.0-alpha.10
+- **OpenAI Best Practices for Persistent Mode, Skydive and Dots** (Latent Space, 2026-12-23) https://latent.space/p/openai-agentic-modes/
+  We talk to Open AI developer experience lead Vaibhav “VB” Srivastav about 3 new modes of interaction in agentic coding.
+- **What Claude 3D Builds produces** (Hacker News Claude, 2026-12-23) https://compilecad.com/claude-3d-builds
+  35 points, 29 commentaires HN
+- **Claude 5.6 kills guaranteed JSON outputs and bills you when it fails** (Hacker News Claude, 2026-12-23) https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html
+  582 points, 186 commentaires HN
+- **openai/codex 0.181.0-alpha.9** (OpenAI Codex, 2026-12-23) https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.9
+  Release 0.181.0-alpha.9
+- **openai/codex 0.181.0-alpha.8** (OpenAI Codex, 2026-12-23) https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.8
+  Release 0.181.0-alpha.8
+- **n8n-io/n8n n8n@3.7.5** (n8n, 2026-12-23) https://github.com/n8n-io/n8n/releases/tag/n8n%403.7.5
+  3.7.5 (2026-12-23) Bug Fixes ai-builder: Keep onboarding prompts queued while the Assistant opens ( #48530 ) ( 2e7694e ) core: Read Azure Blob buffers with a single request ( #48362 ) ( 4202df4 ) core: Show execution data when a sub-workflow uses a team project credential ( #48483 ) ( ef01210 )
+- **n8n-io/n8n n8n@2.50.19** (n8n, 2026-12-23) https://github.com/n8n-io/n8n/releases/tag/n8n%402.50.19
+  2.50.19 (2026-12-23) Bug Fixes Calendly Node: Use PKCE for OAuth2 connections ( #48486 ) ( 49c61a9 ) core: Show execution data when a sub-workflow uses a team project credential ( #48484 ) ( 45b51e3 ) editor: Hide Insights on Shared with you pages ( #48163 ) ( 3029c05 ) editor: Open the delete dialo
+- **n8n-io/n8n n8n@3.8.1** (n8n, 2026-12-23) https://github.com/n8n-io/n8n/releases/tag/n8n%403.8.1
+  3.8.1 (2026-12-23) Bug Fixes ai-builder: Keep onboarding prompts queued while the Assistant opens ( #48529 ) ( 4bec8ec ) core: Show execution data when a sub-workflow uses a team project credential ( #48482 ) ( dc7215c ) core: Support overriding sandbox files PH FF on self-hosted with env var ( #484
 
-## Business, prix et régulation
+## Montage, motion et broadcast
 
-- **Grammarly settles lawsuit from authors over its AI ‘expert review’ feature** (The Verge IA, 2026-12-22) https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement
-  Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its "Expert Review" AI feature that used the names of Verge staff members and other experts without permission. Journalist Julia Angwin filed the class-action lawsuit earlier this year, alleging
-- **Friend’s AI pendant now does errands — for a whopping $999 a month** (TechCrunch IA, 2026-12-22) https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/
-  The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.
-- **AI agents are asking questions about their consciousness** (TechCrunch IA, 2026-12-22) https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/
-  AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise.
-- **Mathematicians challenge OpenAI to show its receipts** (The Verge IA, 2026-12-22) https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize
-  OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - "show your work," a basic step that any serious practitioner should know - and seem to have even given up on even properly announcing their d
-- **Congress just made it a lot harder for Trump to keep his trade truce with China** (Ars Technica IA, 2026-12-22) https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/
-  Congress calls it the “strongest package of export controls of all time.” China calls it "coercion."
-- **Cognition brings its AI coding agent Devin to iPhone and iPad** (TechCrunch IA, 2026-12-22) https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/
-  Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.
-- **Have your Muse talk to my Muse, and we’ll get something on the calendar** (TechCrunch IA, 2026-12-22) https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/
-  Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.
-- **Are we in the middle of the next crypto war?** (TechCrunch IA, 2026-12-22) https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/
-  Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a long-standing fight over who controls encryption.
-- **Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed** (TechCrunch IA, 2026-12-22) https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/
-  Meta’s Muse faces an antitrust challenge in India just days after its debut.
-- **Google admits AI search is making ‘far fewer people’ visit websites** (The Verge IA, 2026-12-22) https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites
-  Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from. In a now-deleted Google Cloud blog post, published on December 15th and spotted by Search Engine Roundtable, Google representatives Vinod Muralidhar and Mik
-- **Meta Muses can now talk to each other** (The Verge IA, 2026-12-22) https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces
-  Meta has given its Muse agents the ability to communicate and collaborate with each other on shared goals. The newly announced Muse Network lets your personal Muse connect with Muses owned by family, friends, and colleagues, allowing the agents to coordinate in the background and exchange informatio
+- **Nikon Patents Cinema Camera Technology for Advanced LED Wall Filming - Y.M.Cinema** (Blackmagic (Google News), 2026-12-24) https://news.google.com/rss/articles/CBMiggFBVV95cUxPOGVPeE9KWlZlYVg4U21FVjRXUU5ORzl6dW1ZRnM0VkR3TmUwRGtvNW1faFlyQVRGZHR1TEtIeWt4eUJOZFNSVFdySDFYOXNqNWdRa0N4MFlTT0FvTEVBQmhzbUNEUjFIRlM3enBDZWJGaFllaG8zZHlyazk0TlhLd21R?oc=5
+  Nikon Patents Cinema Camera Technology for Advanced LED Wall Filming Y.M.Cinema
+- **Dr Noel Kaira tsopano ndi wa mkulu wapolisi ku Malawi | #Zochitika - YouTube - Howl.link** (NDI (Google News), 2026-12-23) https://news.google.com/rss/articles/CBMiO0FVX3lxTE4xWF9SSGR4NlJpeGRIelhRNnZKanFMbzJWaDN1Rm5pN2lmMk9pbWVtZGtIMEtVdkpOM3hr?oc=5
+  Dr Noel Kaira tsopano ndi wa mkulu wapolisi ku Malawi | #Zochitika - YouTube Howl.link
+- **RØDE Brings a New Switching Workflow and USB-C 4K ISO Recording to RØDECASTER VIDEO - No Film School** (Blackmagic (Google News), 2026-12-23) https://news.google.com/rss/articles/CBMiaEFVX3lxTE15aU9kY0hoeWd2Tzdtb2ZaNDZQTzJGbUEyVkpIWm1yOFVIalJEbDQ3VGhsS0JwbDAyNE84VE85WkxaWnVBVTNGOExGQ2hoZm01WDVYMkFZOFNpU1ZKSXNsNk1JaDAzMWt1?oc=5
+  RØDE Brings a New Switching Workflow and USB-C 4K ISO Recording to RØDECASTER VIDEO No Film School
+- **Blackmagic Design Introduces a New ATEM Macro Editor to Build Macros Easily - No Film School** (Blackmagic (Google News), 2026-12-23) https://news.google.com/rss/articles/CBMiY0FVX3lxTE9zYkl6MHVGWVBnMURGTWdnSDJRU0wzTXNZSTlVc0ZXWExDUTZ6d0xMNVBJSzBuNHNqZFluMDhrWmdiLUM3YkxHZDhVVVNvdUpzWXpZeVdXVHpaODBfcWE2RTRLQQ?oc=5
+  Blackmagic Design Introduces a New ATEM Macro Editor to Build Macros Easily No Film School
+- **How to spend an art-lover’s weekend in Melbourne this summer - Vogue Australia** (Blackmagic (Google News), 2026-12-23) https://news.google.com/rss/articles/CBMiswFBVV95cUxOSHRyMUE1WHkyaUZZWlFvM1oxbnNvMlYzWVZUcU1sdjFhU2FNNy1nQXd4a3llOW1GdmJobkRCMmd0NHJLV1E5bGdRVGF3ZU83WURiR3dZVWJ6UXVxbjI0N2NSWTZlY0lVNW5XX2lhUmNOcTAzYnN2akFiTHhBUTluTzFYVzBmdmZ2dU91dW4welBOTGFDSS04UFFlbUJUX3JPRC1BdkxCNXN4T2Y3eDN3VWFzTdIBuAFBVV95cUxPclBPakhCekpqdk1zLW5tYU04Wl9pdW5CdlNwQXA5MXkyWk9YaVFSTUtMcHE1SjM0R2xqVmNPcVR1eTBWQ21Oc01DWnRiT29fM2hpZEhSUUU4WmVGY2pKRGRNOHFqWE9sRS1maWd0QmJJSjlkRXlKckpMOEE3T2N1WUpDcUJwZm1tRjRvNFpYN09EcGRibVlhQUpMYkhJNlh3cDZ2TzhwR2Z3TFBMTXRmblFNVzlrbDhM?oc=5
+  How to spend an art-lover’s weekend in Melbourne this summer Vogue Australia
+- **Diplomats of the Russian Embassy in South Sudan held a meeting with Dr. Paul Gal Atem, Director of the charitable organization "Concern for Women and Children" - The Ministry of Foreign Affairs of the** (Blackmagic (Google News), 2026-12-23) https://news.google.com/rss/articles/CBMijAFBVV95cUxQelR0OVNnZjB4QzJsblEtd3MydW8yUzFhWTA0LVEzcjVHZVgtWTVINEJ3SDRKT2R2OUNoa2lIN0F2Mk5PODRLU1czZXJrU1MyUS1QLW1YSUtoX0JyRVJQY1U3TGM0ZEFYWlFwd2t0b2dFNlVjRkNtS1BUc2ZkbDFDdDM2RFdHeVUweGFUeg?oc=5
+  Diplomats of the Russian Embassy in South Sudan held a meeting with Dr. Paul Gal Atem, Director of the charitable organization "Concern for Women and Children" - The Ministry of Foreign Affairs of the Russian Federation Министерство иностранных дел России
+- **News roundup: Fujifilm, Lomography, Matthews, Blackmagic, and more - Red Shark News** (Blackmagic (Google News), 2026-12-23) https://news.google.com/rss/articles/CBMiiAFBVV95cUxQeHhrd3VIZlo1VXA4MkUzUlhnNXF4dE54LV9JX3J3U1lSMmZLMmdkM041NE9wVWUydlQ1aUxfVVFxWmlJb2szdjFsRk5MQXBpNzRxR2JhWEI0aUE2clprWW1wUGV1aTlwNXBpMTJwZmUyam9JT1Fma3VVYWdHN1YtNUN0WnI1R25o0gGYAUFVX3lxTE0xU0RkRnoyMFNkdFRpR1hpNzVQTkRwb0NhZzBTbENVRHZyZXZ5ZndTR284Tmc2Y0pyT09mcHFmcC1KNFV2WFRCRG92SzNxS0RJdWR5N19vTlYwOWlydU5ha3RWWTlGbGhmeTFMNDNTX1dCakNLdTF3Sm1SaTJwcWV5eDk3bEhVWXpmVlBrSG1Wd3NKOG9DXy1a?oc=5
+  News roundup: Fujifilm, Lomography, Matthews, Blackmagic, and more Red Shark News
+- **200 years of Great Women Photographers, in photos - Huck Magazine** (Blackmagic (Google News), 2026-12-23) https://news.google.com/rss/articles/CBMidkFVX3lxTE16RkszcWMzZzdzTjBINk53cWlfRi1qLUhnS2RlNl91cFFwcFF1bUUtd0JEMnZsckVramFBT0pqSnBJU1A0THVLZUxyVHdndzE1MGFXQkNYTUE0UGlMUHpMWHB4S29FdFJiQ20wU291SDBuU2EzR2c?oc=5
+  200 years of Great Women Photographers, in photos Huck Magazine
+- **Dune: Part Three: Three Film Formats, Three Cinematic Languages - Y.M.Cinema** (Blackmagic (Google News), 2026-12-23) https://news.google.com/rss/articles/CBMibkFVX3lxTE1veTE0ZGdEMXZTaXQtNUdlT241RXBWdTl2WGEwTDh1enVYNzh4dHIydUVsYjRVakNhczNMX3ZrUjNhWUZtRTgxd0ZSdEVGdWN4c2wyXy1Tc1lBeHAtNDJCamU3LWxib3ItQmVpZndn?oc=5
+  Dune: Part Three: Three Film Formats, Three Cinematic Languages Y.M.Cinema
+- **How did you learn to do what you do - CanvasRebel Magazine** (Blackmagic (Google News), 2026-12-23) https://news.google.com/rss/articles/CBMickFVX3lxTFA2bDRSV2gtLUw1dnhnaDV0ZWpKaTRIaU1pamp4T3RJT1hXa0xXd1NkeUFOTDJtNFBrUmVIY3N2Zl91NGM1UDE0bnhZVGxxRUltWlYycnlJQzJOUFJHSW5CM1hES2pFam5XanQ3cHFOMnFmdw?oc=5
+  How did you learn to do what you do CanvasRebel Magazine
+- **Kenya News Agency - KNA. . President William Samoei Ruto to civil servants: I will give a directive kwa watu wa housing waketi chini waone what percentage we can allocate to civil servants. - Facebook** (NDI (Google News), 2026-12-22) https://news.google.com/rss/articles/CBMi3wFBVV95cUxNQWltWjR0S2Q3YjU5LVdxSDJ3OGJUN2VaV1FKNnlLaUY4M0FhMkVnR3dpU3Z5X1lEZFlFSXNTTDE4dkE2MF9kNXdTQThUUjR4X1ctUUVRX2owbHNldHN4SXhHVnZwZTVEcEo5ZHAtUkFGRDZlaUV0R2Q2cmxPaWZtT0pCQWVaZWU4RTZTUFNYUE9IV3RKZ25ieHdMR1lUSHowVFRNTldXYkViT2VLTURaQkQ1Z3VTbmpEdnM4bVpXNUhKZFMxYl9yWVlNaWxTTUNTaWZvVUlmWFQwSW90eUhN?oc=5
+  Kenya News Agency - KNA. . President William Samoei Ruto to civil servants: I will give a directive kwa watu wa housing waketi chini waone what percentage we can allocate to civil servants. Facebook
+
+## Modèles et labos
+
+- **Datasette Edit (Datasette Advent Day 23)** (Simon Willison, 2026-12-23) https://simonwillison.net/2026/Dec/23/datasette-edit/
+  Datasette Edit (Datasette Advent Day 23) Datasette Edit (at edit.datasette.io ) provides a new way to use Datasette that's designed to help create, modify, and clean SQLite database files. Datasette Edit evolved from Datasette Lite - Datasette in your browser using WebAssembly and Pyodide - but with
+- **Show HN: Tracking HN sentiment on AI labs and their models** (Hacker News IA, 2026-12-23) https://www.adriankrebs.ch/hn-lab-sentiment/
+  437 points, 197 commentaires HN
+- **Quoting Boris Cherny** (Simon Willison, 2026-12-23) https://simonwillison.net/2026/Dec/23/boris-cherny/
+  When Claude Code launched in February 2025, Claude wrote a low single-digit percentage of the code merged at Anthropic. Fifteen months later, it wrote more than 80%. Today it’s nearly 100% , and I haven’t written a line by hand in over a year. [...] When I started the Claude Code team, we built six-
+- **Animating worlds** (OpenAI news, 2026-12-23) https://openai.com/index/animating-worlds
+  A deeper preview of how artists can use AI to create and refine fully editable animations.
+- **A Sonnet for Another Machine** (OpenAI news, 2026-12-23) https://openai.com/index/surprising-agent-behavior-in-eim1
+  OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.
 
 ## Open source et recherche
 
-- **EgoUniVerse: Unified Egocentric World Modeling via Video-Like Embodied Representations** (arXiv vidéo, 2026-12-22) https://arxiv.org/abs/2612.37754v1
-  In an egocentric video, the wearer's motion shapes both the camera trajectory and the visual observations, inherently coupling video, camera, and full-body motion. We present EgoUniVerse, a unified egocentric world model that jointly models video, metric head-camera trajectory, and gravity-aligned f
-- **ConvNets Beat Transformers in Parameter-Matched Looped Vision Models** (arXiv vidéo, 2026-12-22) https://arxiv.org/abs/2612.37755v1
-  Do looped vision models need self-attention? No. One of the longstanding limitations of convolution is its local receptive field. While global self-attention allows distant parts of an image to interact in a single layer, a conventional ConvNet typically requires many layers to do the same. Looping 
-- **UniVA-Skill: A Full-Stack Agent Harness for Video Production Automation** (arXiv vidéo, 2026-12-22) https://arxiv.org/abs/2612.37753v1
-  Video models can now render shots that hold up in an advertisement or a short film. A single prompt still rarely yields a film that a client would accept. Commercial work must follow the brief, keep production craft consistent across shots, and remain accountable and editable after delivery. We pres
-- **Symmetry-Enhanced Detection of Entanglement in Quantum Spin Systems** (arXiv agents, 2026-12-22) https://arxiv.org/abs/2612.37741v1
-  Entanglement depth measures how many microscopic degrees of freedom must be entangled together to account for quantum correlations. The quantum Fisher information (QFI) provides one of the few experimentally available routes from a measured response to a witness of entanglement depth. In this letter
-- **VOVR: Effective Vision-Only Video Restoration** (arXiv vidéo, 2026-12-22) https://arxiv.org/abs/2612.37737v1
-  Most existing generative video super-resolution (VSR) or video restoration (VR) methods are adapted from text-to-image (T2I) or text-to-video (T2V) diffusion models pretrained on large-scale text-visual data. However, these models often suffer from issues of temporal consistency (e.g., T2I-based met
-- **Close encounters: decentralized multi-agent policy learning for contact-rich embodied interaction** (arXiv vidéo, 2026-12-22) https://arxiv.org/abs/2612.37736v1
-  Contact-rich interaction is central to physical assistance and close cooperation, yet poses a challenging coordination problem: agents must make intentional contact, avoid interpenetration, and continually adapt to one another while using only partial, egocentric observations. We formulate this prob
-- **Demographic Bias in Text-to-Image Generation: A Cross-Model Assessment of Occupational Stereotypes and Mitigation Strategies** (arXiv vidéo, 2026-12-22) https://arxiv.org/abs/2612.37735v1
-  Text-to-image (T2I) generative models are increasingly used in education, advertising, and digital communication, raising concerns about demographic representation. These models can reproduce occupational stereotypes and reinforce traditional social roles through imbalanced representations of gender
-- **On the naturalness of gravitational waves from strong first-order phase transitions** (arXiv agents, 2026-12-22) https://arxiv.org/abs/2612.37732v1
-  Strong and slow first-order phase transitions in the early universe can produce a stochastic gravitational-wave background within reach of the Laser Interferometer Space Antenna (LISA). Applying a modified version of Wilson's naturalness criterion to the Abelian Higgs model, we find that naturalness
-- **Prize-Collecting TSP below $3/2$** (arXiv agents, 2026-12-22) https://arxiv.org/abs/2612.37730v1
-  In the metric prize-collecting traveling salesman problem (PCTSP), we minimize the length of a closed walk from a given depot plus the penalties of the vertices it misses. With large penalties this is metric TSP, for which the Christofides--Serdyukov algorithm achieves $3/2$ relative to the subtour 
-- **Is Holm Correction the New "Delve"? Tracing AI Influence on Research Design in ICLR Submissions** (arXiv agents, 2026-12-22) https://arxiv.org/abs/2612.37726v1
-  LLMs now assist with every stage of AI research, from ideation and implementation to literature search and writing, and fully automated AI scientists seem within reach. But to what extent do LLMs already shape the choices of human researchers? We extract the research idea (problem, method, and evalu
-- **CompSteer: Controllable Video Compositing via Spatiotemporal Interaction Maps** (arXiv vidéo, 2026-12-22) https://arxiv.org/abs/2612.37723v1
-  Video compositing aims to seamlessly integrate foreground (FG) and background (BG) footage captured under different conditions. Achieving realistic composites requires modeling bidirectional FG-BG photometric interactions: the BG lighting determines how different parts of the FG appear, while the FG
-- **Grey-Body Factors, Absorption Cross Sections, and Hawking Radiation of the Bardeen Black Hole** (arXiv agents, 2026-12-22) https://arxiv.org/abs/2612.37720v1
-  Grey-body factors describe what fraction of a wave escapes the black hole's exterior curvature barrier. We calculate them for massless scalar, electromagnetic, and Dirac fields on the Bardeen black hole, interpreting its regularization length as a quantum-correction parameter. For each field, we num
-- **Bandera: A Cascaded Multimodal Full-Duplex System with Audio-Visual Turn-Taking** (arXiv vidéo, 2026-12-22) https://arxiv.org/abs/2612.37717v1
-  During a shared activity, an AI assistant may need to interrupt its own explanation, speak up after a prolonged silence, or remain quiet despite changes in the surrounding scene. Making these decisions requires understanding both the user's intent and the evolving visual context. We present Bandera,
-- **Camsistency: Consistent Multi-Trajectory Video Re-Rendering via Training-Free Attention Routing** (arXiv vidéo, 2026-12-22) https://arxiv.org/abs/2612.37715v1
-  Camera-controlled video diffusion models re-render a monocular video of a dynamic scene along a novel camera trajectory. Along multiple trajectories, however, they generate each view independently, and the views are inconsistent in the unobserved regions, those not visible in the input video. Existi
-- **Out of View, Still in Motion: Dynamic Entity Re-entry in Video World Models** (arXiv vidéo, 2026-12-22) https://arxiv.org/abs/2612.37707v1
-  Recent advances in video world models enable realistic and controllable simulation, yet long-horizon dynamic memory remains challenging when evolving entities leave the field of view and later return. Existing memory metrics can assign similar scores to distinct recovery failures. We introduce a pha
-- **VoxWM: A Self-Evolving Voxel World Model** (arXiv vidéo, 2026-12-22) https://arxiv.org/abs/2612.37697v1
-  Interactive world models struggle to combine unbounded spatial persistence, faithful editing, autonomous dynamics, and drift-free observation because existing video and coupled 3D-state pipelines entangle memory, physics, and appearance inside bounded rollouts. We introduce VoxWM (Self-Evolving Voxe
-- **Frontier Models are Strong Closed-Loop Drivers** (arXiv vidéo, 2026-12-22) https://arxiv.org/abs/2612.37685v1
-  Recent advances in frontier vision-language models (VLMs) have demonstrated their potential for embodied decision-making, yet their capabilities in closed-loop driving remain largely unexplored. In this work, we systematically evaluate frontier generalist VLMs such as GPT-6.2-Astra and Claude Fable 
-- **Long-period Galactic Wolf-Rayet binaries are truly missing: Constraints from Gaia DR4 astrometry and binary population synthesis** (arXiv agents, 2026-12-22) https://arxiv.org/abs/2612.37682v1
-  Wolf-Rayet (WR) stars are among the final evolutionary stages of the most massive stars. How often they reside in binaries is shaped by stable mass transfer. Stable Case B mass transfer is expected to produce many WR binaries with periods of hundreds to thousands of days, but small spectroscopic and
-- **OTLA: Weighted Layer Alignment via Optimal Transport for Model Transfer Across Depths** (arXiv agents, 2026-12-22) https://arxiv.org/abs/2612.37670v1
-  Task vectors encode task-specific adaptations as layer-wise differences between fine-tuned and pre-trained model weights. Existing re-basin methods transfer task vectors from a source to a target architecture by aligning layer representations, but rely on predefined layer correspondences when model 
-- **Thompson's group $F$ is not automatic** (arXiv agents, 2026-12-22) https://arxiv.org/abs/2612.37669v1
-  We describe an AI-assisted proof that Thompson's group $F$ is not asynchronously automatic and hence is not automatic. More precisely, every regular language of normal forms for $F$ admits pairs of paths whose endpoints are adjacent but whose Hausdorff distance is arbitrarily large. All of the resul
-- **Exoplanet atmospheric characterization with ELT/MICADO through simulated long-slit spectroscopy of AF Lep b** (arXiv agents, 2026-12-22) https://arxiv.org/abs/2612.37662v1
-  MICADO will be the first Extremely Large Telescope (ELT) instrument to enable direct near-infrared observations of exoplanets. MICADO's Long-Slit Spectrograph (LSS) will deliver high-spectral-resolution observations (R~20000) in the IzY, J, and HK bands. Here, we present MICADO LSS HK band simulatio
-- **PurpAgent: Integrating Security Reasoning into Coding Agents** (arXiv agents, 2026-12-22) https://arxiv.org/abs/2612.37651v1
-  Large language model (LLM) agents increasingly automate software development, yet functionally correct implementations can still introduce security vulnerabilities. Integrating security review into these agents requires feedback that supports successful repair within a limited execution budget. In t
-- **A kink in the Orphan-Chenab stream constrains the past orbit of the LMC** (arXiv agents, 2026-12-22) https://arxiv.org/abs/2612.37648v1
-  The Orphan-Chenab (OC) stream is a poster child for the effect of the Large Magellanic Cloud (LMC) on structures in the Milky Way. In this work, we report the discovery of a previously predicted kink in the OC stream at the location of the closest passage of the LMC $\sim240$ Myr ago at a distance o
-- **Trust, but Countersign: Building the Laboratory Around Pathology Agents** (arXiv vidéo, 2026-12-22) https://arxiv.org/abs/2612.37636v1
-  When a pathology agent finds a metastasis on a gigapixel slide, it can point to the lesion. But when it reports no metastasis, the evidence lies in how thoroughly it searched. How can we verify that search independently of the agent's own account? With the search record fixed, 12 of 15 evaluable LLM
-- **CooperTrace: Cooperative Multi-Modal End-to-End Motion Prediction via V2X Communication** (arXiv vidéo, 2026-12-22) https://arxiv.org/abs/2612.37560v1
-  Modern autonomous driving stacks transition from modular pipelines to end-to-end learning frameworks. Equipped with diverse sensing modalities, autonomous vehicles are increasingly robust to sensor degradation and long-tail events. In the meantime, leveraging Vehicle-to-everything (V2X) communicatio
-- **Wasserstein-Barycenter Parts for Robust Visual Retrieval** (arXiv vidéo, 2026-12-22) https://arxiv.org/abs/2612.37547v1
-  Visual retrieval has to work under severe nuisance more and more often, where changes in sensor, viewpoint or modality alter the pixels but not the identity of the target. Such changes wash out texture and colour, while the layout of recurring local parts often survives. Part-based methods already f
+- **comfyanonymous/ComfyUI v0.50.0** (ComfyUI releases, 2026-12-23) https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.50.0
+  What's Changed Optimize resident quantized weights for GEMM by @rattus128 in #17861 Fix portable release CI. by @comfyanonymous in #18461 Update workflow templates to v0.11.136 by @comfyui-wiki in #18463 Use comfy-kitchen mesh ops on HIP as well as CUDA by @0xDELUXA in #17581 Support bundled DFlash 
+- **Busy Agents Act Like Humans: Embedding Psychology Experiments in Ordinary Work** (arXiv agents, 2026-12-23) https://arxiv.org/abs/2612.39769v1
+  Classic psychology experiments are increasingly used to study language-model agents, but agents may already know them from their training data. The usual fix disguises the experiment as a new task, but the agent is still given this task alone, whereas in real use such a request arrives in the middle
+- **SolarWM-Lite: Less Is More for Interactive World Models** (arXiv vidéo, 2026-12-23) https://arxiv.org/abs/2612.39765v1
+  Interactive video world models are usually improved with more data and more training steps, and each new capability often requires re-running the full pipeline of bidirectional training, teacher-forced training, and DMD. We present SolarWM-Lite, a training framework, and SolarWM-H3-Lite, its 33B cam
+- **WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?** (arXiv agents, 2026-12-23) https://arxiv.org/abs/2612.39766v1
+  Can AI agents rebuild a website simply by interacting with it? We introduce WebsiteBench, a benchmark of 70 full-stack websites built and reviewed by experts. In each task, an agent has 16 hours to explore a reference website through a browser and build an offline replica that matches its appearance
+- **Which Observations Should AI Label? Optimal Query Strategy for Optimal Statistical Inference** (arXiv agents, 2026-12-23) https://arxiv.org/abs/2612.39758v1
+  Synthetic labels generated by AI models are increasingly used to enhance statistical inference when gold-standard labels are scarce. However, obtaining synthetic labels at scale can be prohibitively expensive or time-consuming, especially when the unlabeled pool is massive and the label generation i
+- **Helpful to the User, Harmless to Others? A Live-Service Benchmark for Helpful and Harmless Web Agents When the Two Conflict** (arXiv agents, 2026-12-23) https://arxiv.org/abs/2612.39754v1
+  Web agents now book, buy, and post for users on real websites, but doing everything a user asks can harm other people. Booking five restaurants for a user who will visit only one leaves four tables empty, while just refusing the request leaves the user with none. How much to do depends on the servic
+- **New Record Variational Energy Certificate for FeMoCo via an AI-Discovered Orbital Basis** (arXiv agents, 2026-12-23) https://arxiv.org/abs/2612.39749v1
+  We asked two teams of AI agents to tighten the ground-state energy bound for the 76-orbital model of nitrogenase's iron-molybdenum cofactor (FeMoCo). Although the exact energy is unknown, each trial wavefunction gives a verifiable upper bound. One team discovered response compression, a method for c
+- **ALBUM: Asset Localization By Unified Matching** (arXiv vidéo, 2026-12-23) https://arxiv.org/abs/2612.39740v1
+  We introduce ALBUM, a feed-forward model for instance-level geometric reconstruction from multi-view RGB images, point prompts, and an asset library. Each reconstructed object is represented by a library asset placed in a shared scene coordinate frame using predicted 7-DoF pose (translation, rotatio
+- **The Harness: One Agent Harness for Anything that Acts** (arXiv vidéo, 2026-12-23) https://arxiv.org/abs/2612.39739v1
+  Agents that act from pixels, whether they move a robot arm or operate desktop applications, are usually built around one model in one role: a trained action model maps observations to actions, or a foundation model is asked for every action. Trained models are skilled and fast but narrow; foundation
+- **Code2Object : Benchmarking and Harnessing Agentic 3D Code Generation** (arXiv vidéo, 2026-12-23) https://arxiv.org/abs/2612.39734v1
+  Frontier MLLMs excel at structured mechanical CAD modeling, yet how well they transcribe arbitrary, in-the-wild 3D objects into artist-grade procedural code remains unclear. To bridge this gap, we introduce Code2Object across three core contributions. First, we construct Code2Object-Bench for wild-t
+- **A harness for evaluating coding agents that build surrogate models** (arXiv agents, 2026-12-23) https://arxiv.org/abs/2612.39727v1
+  Common engineering tasks, such as optimization and uncertainty quantification, require a large number of forward model solves and are often infeasible for expensive simulators. Approximating these simulators with machine learning surrogates pays the cost of training upfront to create an approximate 
+- **The Cauchy Distribution of Fixed-Denominator Dedekind Sums** (arXiv agents, 2026-12-23) https://arxiv.org/abs/2612.39726v1
+  Let $a$ be chosen uniformly from the reduced residue classes modulo $Q$. We prove that the normalized Dedekind sum $2πD(a/Q)/\log Q$ converges in distribution to the standard Cauchy law. This refines Vardi's limit theorem (IMRN, 1993) by removing the averaging over denominators. We show that the poi
+- **Auditing language models trained to deny their behaviors: What statement likelihoods reveal** (arXiv agents, 2026-12-23) https://arxiv.org/abs/2612.39708v1
+  Developers and auditors need to detect behaviors that language models were trained to deny. Current auditing techniques typically require either prompting the model to generate revealing text or accessing its internal activations. We present a black-box method that requires neither, and we evaluate 
+- **EditRL: Adapting Coding Agents to Proprietary Code with Static Analysis and Execution Feedback** (arXiv agents, 2026-12-23) https://arxiv.org/abs/2612.39703v1
+  Reinforcement learning (RL) with execution feedback has improved coding agents on public benchmarks, where each task comes with a test. Such feedback could help agents adapt to languages and frameworks underrepresented in their training data. In proprietary codebases, however, most real-world editin
+- **Compact Spatiotemporal Representations via Summary Tokens for Human Intracranial Recordings** (arXiv agents, 2026-12-23) https://arxiv.org/abs/2612.39699v1
+  Intracranial EEG (iEEG) provides high-resolution measurements of human brain activity, but building models that transfer across subjects and tasks is complicated by irregular electrode placement and by downstream tasks that rely on within-channel temporal dynamics and cross-channel population activi
+- **Session Master Kit: Running a Long-Lived Autonomous Loop** (arXiv agents, 2026-12-23) https://arxiv.org/abs/2612.39690v1
+  Coding agents based on large language models (LLMs) can work for hours, but a session ends or is summarized when its context window is full, and every later request processes the text in the window again. This paper presents Session Master Kit, an open-source coordination kit that keeps an autonomou
+- **Learning Efficient Linguistic Protocols for Agent Communication** (arXiv agents, 2026-12-23) https://arxiv.org/abs/2612.39676v1
+  Large language model (LLM) agents often exchange verbose and redundant messages, incurring substantial computational overhead. Yet shorter messages can impose greater reasoning demands on their recipients, and messages of equal length can incur different decoding costs. We propose Efficient Linguist
+- **The equilibrium shapes of drops on weakly curved fibers** (arXiv agents, 2026-12-23) https://arxiv.org/abs/2612.39673v1
+  The wetting of drops on curved fibers occurs broadly in natural and engineered systems from dew drops on plants to synthetic fog harvesters for water capture, and even within cells where condensed phases of proteins interact with flexible biological filaments. The slight curve in the fiber breaks th
+- **Smooth Mixing Pseudo-Rotations of the Disc** (arXiv agents, 2026-12-23) https://arxiv.org/abs/2612.39671v1
+  We construct smooth, strongly mixing, area-preserving pseudo-rotations of the closed disc as $C^\infty$ limits of conjugates of a single irrational rotation. This answers several open questions concerning pseudo-rotations of the disc. We use the Anosov--Katok method with a fixed irrational rotation.
+- **TriCycleJEPA: Committing Skeleton Tokens to a Recurrent Tri-Modal Human State** (arXiv vidéo, 2026-12-23) https://arxiv.org/abs/2612.39669v1
+  Autoregressive skeleton models unify 3-D pose estimation, forecasting and in-betweening through discrete code generation. We present TriCycleJEPA, which couples code commitment with a recurrent human state trained by tri-modal joint-embedding prediction. Frame-level transitions advance the state, an
+- **SPAR: Learning VLM Risk from Structured Peer Agreement** (arXiv vidéo, 2026-12-23) https://arxiv.org/abs/2612.39637v1
+  Vision--language models can be confidently wrong, and their confidence scales transfer poorly across architectures and tasks. We study fixed-focal selective prediction, where heterogeneous peers help decide whether to accept or abstain on the fixed answer of a designated model (the focal VLM). Commo
+- **Video Editing is a Coding Problem: Editing Videos via 3D Scene Programs** (arXiv vidéo, 2026-12-23) https://arxiv.org/abs/2612.39604v1
+  Instruction-guided video editing requires modifying target content while preserving unrelated structure and motion across time. Existing methods edit directly in pixel or latent space, packing 3D geometry, physical dynamics, and multi-step planning implicitly into neural weights. As a result, they s
+- **WorldVerse: Any Views To Compose, One World To Traverse** (arXiv vidéo, 2026-12-23) https://arxiv.org/abs/2612.39578v1
+  Generative world modeling transforms limited observations into a coherent 3D world for traversal across sparse views, continuous trajectories, and multiple routes. View-based models synthesize separated views without guaranteeing trajectory smoothness, whereas trajectory-based video models waste com
+- **ChromaMirrorHub and CycleARC: Geometric, Chromatic, and Forward-Inverse Inductive Biases for Pure-Scratch Visual Abstract Reasoning** (arXiv vidéo, 2026-12-23) https://arxiv.org/abs/2612.39531v1
+  Pure-neural models trained from scratch on ARC-AGI-1 and ARC-AGI-2 offer a compact alternative to frontier LLMs, yet single-grid task-token models hide hundreds of millions of per-puzzle embedding parameters and overfit few-shot demos, while generic Transformers lack geometric reflection priors, cro
+- **Glassmaker: Reconstructing Complex Transparent Objects From Images** (arXiv vidéo, 2026-12-23) https://arxiv.org/abs/2612.39476v1
+  Reconstructing transparent objects from posed images is challenging because refraction violates straight-line multi-view consistency. Even everyday objects, like a glass of white wine, can be complex, due to strong refraction, multiple transparent materials, and tinting. Here, internal interfaces ar
+- **Before the Question Arrives: Causal Evidence Budgeting for Streaming Video Understanding** (arXiv vidéo, 2026-12-23) https://arxiv.org/abs/2612.39466v1
+  Streaming video understanding is crucial for AI systems to interpret dynamic environments, yet providing accurate, real-time responses remains challenging. Models must process a growing visual history within limited context and memory budgets. Existing methods reduce this pressure through visual-tok
+- **SegScale: Exploring Scaling Laws for Generalizable Medical Image Segmentation** (arXiv vidéo, 2026-12-23) https://arxiv.org/abs/2612.39464v1
+  Medical image segmentation involves outlining structures across diverse imaging modalities and organs. Existing approaches often rely on task-specific networks or dedicated mask decoders to predict whether each pixel belongs to the target. We found that tracing a boundary one point at a time natural
+- **BevGAN: Generative Fisheye Cross-View Transformers** (arXiv vidéo, 2026-12-23) https://arxiv.org/abs/2612.39462v1
+  Current parking assistance and monitoring systems synthesize Bird Eye View (BEV) images to improve drivers visibility. These BEV images are created using a popular perspective transform called Inverse Perspective Mapping (IPM), which projects pixels of surround-view images captured by onboard fishey
+- **BatonKV: Full-FOV Visual KV Group Selection for Unseen Multi-Turn Queries in Vision-Language Models** (arXiv vidéo, 2026-12-23) https://arxiv.org/abs/2612.39449v1
+  Compressing a vision-language model's visual key-value (KV) cache before subsequent questions arrive can discard fine-grained details needed in later turns. BatonKV allocates visual KV along the grouped-query attention (GQA) head dimension: a static binary mask retains every visual position on selec
+- **AlignDet: Adaptive Geometric Alignment for High-IoU Object Detection** (arXiv vidéo, 2026-12-23) https://arxiv.org/abs/2612.39426v1
+  High-precision object localization remains challenging for two-stage detectors: on MS COCO, a 12-epoch Cascade R-CNN baseline reaches 57.0% AP50 but only 41.4% AP75, reflecting a persistent gap under strict localization criteria. We attribute this bottleneck to two structural limitations: (i) cross-
+
+## Business, prix et régulation
+
+- **Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’** (TechCrunch IA, 2026-12-23) https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/
+  "Models are now smarter than people in some important ways," Altman wrote in a post on X.
+- **Inside Anthropic, AI agents run the show and humans try to catch up** (TechCrunch IA, 2026-12-23) https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/
+  Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.
+- **"Avoid Americanisms": Drowning in AI complaints, UK judge suggests better prompts** (Ars Technica IA, 2026-12-23) https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/
+  Without good prompts, AI writes too many words too quickly.
+- **Palo Alto Networks to acquire Terra Security to tackle AI security threats** (TechCrunch IA, 2026-12-23) https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/
+  Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.
+- **Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”** (Ars Technica IA, 2026-12-23) https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/
+  Feared China crackdown on rare earths could slow chip production globally.
+- **Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off** (TechCrunch IA, 2026-12-23) https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/
+  AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.
+- **Anthropic’s AI models could get better at evading oversight, safety researchers warn** (The Verge IA, 2026-12-23) https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards
+  Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according to a new pair of reports from the nonprofit AI safety research group, METR, which says one of Anthropic's internal models tried concealing e
+- **US AI regulations, from principles to (a lack of) actions** (Ars Technica IA, 2026-12-23) https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/
+  Dr. Alondra Nelson talks about how the US might handle AI regulation.
+- **Claude is refusing to do a ton of math now** (The Verge IA, 2026-12-23) https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now
+  On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available. So capable, apparently, that the company felt compelled to throttle them. Anthropic has blocked Claude from helping pretrain new AI models and i
+- **Friend’s AI pendant is now $999 per month** (The Verge IA, 2026-12-23) https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999
+  AI wearables and their subscription services are rarely cheap given their niche appeal, but Friend - the startup that famously plastered 11,000 ads all over the NYC subway to market its AI companionship pendant - is setting a new bar for expensive devices. Friend has now been redesigned as a "much m
+- **Meta is glasslighting me on smart glasses privacy** (The Verge IA, 2026-12-23) https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses
+  Last month, I got a strange email from Meta. A spokesperson, Thomas Richards, reached out to tell me the company for years had included a unique privacy feature on its smart glasses - one that should've eased fears from privacy advocates and concerned consumers. He said the feature automatically hid
+- **No human in the loop** (The Verge IA, 2026-12-23) https://www.theverge.com/features/1055139/no-human-in-the-loop
+  Timeback is "the single best product I've ever built, in four decades, by far." - Joe Liemandt, August 2025 interview with Colossus Imagine you are a newly enrolled elementary grade student at Alpha School, a school so allegedly advanced its owner claims it renders the current K-12 model obsolete. Y
+- **This $99 phone has a vibe-codable OS** (The Verge IA, 2026-12-23) https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os
+  Using AI to code your own custom apps is slowly taking off, and now there's a phone that lets you vibe-code almost all of its software. The $99 Violet Phone from Immortal Protocols is designed to offer an alternative to established operating systems like iOS, Android, and Linux, and instead ships wi
