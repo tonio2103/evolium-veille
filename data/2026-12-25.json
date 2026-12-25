@@ -1,0 +1,461 @@
+[
+ {
+  "source": "Higgsfield blog",
+  "family": "Vidéo, image et audio génératifs",
+  "title": "Editorials Arena Zero Contest: Win $50,000 for an Original Episode 12 min · Dec 24, 2026",
+  "url": "https://higgsfield.ai/blog/arena-zero-contest-win-for-an-original",
+  "summary": "nouveau lien repéré sur la page source",
+  "date": "2026-12-25T09:43:00.858889+00:00"
+ },
+ {
+  "source": "Higgsfield blog",
+  "family": "Vidéo, image et audio génératifs",
+  "title": "Comparisons Most Realistic AI Photo Generators 8 min · Dec 25, 2026",
+  "url": "https://higgsfield.ai/blog/most-realistic-ai-photo-generators",
+  "summary": "nouveau lien repéré sur la page source",
+  "date": "2026-12-25T09:43:00.858889+00:00"
+ },
+ {
+  "source": "fal.ai nouveaux modèles",
+  "family": "Vidéo, image et audio génératifs",
+  "title": "minimax/h3-max/image-to-video/loop Create perfectly looping videos from images with fal's H3 Max",
+  "url": "https://fal.ai/models/minimax/h3-max/image-to-video/loop",
+  "summary": "nouveau lien repéré sur la page source",
+  "date": "2026-12-25T09:43:00.858889+00:00"
+ },
+ {
+  "source": "fal.ai nouveaux modèles",
+  "family": "Vidéo, image et audio génératifs",
+  "title": "minimax/h3-max/text-to-video/loop Create perfectly looping videos from text with fal's H3 Max loop",
+  "url": "https://fal.ai/models/minimax/h3-max/text-to-video/loop",
+  "summary": "nouveau lien repéré sur la page source",
+  "date": "2026-12-25T09:43:00.858889+00:00"
+ },
+ {
+  "source": "NDI (Google News)",
+  "family": "Montage, motion et broadcast",
+  "title": "Gov Soludo Congratulates Ndi Anambra And Nigerians At Christmas. - P.M.EXPRESS",
+  "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPR0p5M09xNG5EWlA2ZGFuUVlLTzJJS0ZOT1dFMmhENDZJdGY3ZXpMbUhlSmJyVGdhZDM4dzU5UzFaWkJOUzNrcG9kWVhrdFRYeTk0REZtb2pJYy1SNFBWM1B0bXBlaEpFTjBscUxyQ3lVd3JZS0JiY0VrZ3p5Mmgxd0h6Yi1tUGo1eV82U2I5aDhrUQ?oc=5",
+  "summary": "Gov Soludo Congratulates Ndi Anambra And Nigerians At Christmas. P.M.EXPRESS",
+  "date": "2026-12-25T08:46:12+00:00"
+ },
+ {
+  "source": "OpenAI Codex",
+  "family": "Agents, code et automatisation",
+  "title": "openai/codex 0.181.0-alpha.22",
+  "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.22",
+  "summary": "Release 0.181.0-alpha.22",
+  "date": "2026-12-25T04:38:52+00:00"
+ },
+ {
+  "source": "OpenAI Codex",
+  "family": "Agents, code et automatisation",
+  "title": "openai/codex 0.181.0-alpha.21",
+  "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.21",
+  "summary": "Release 0.181.0-alpha.21",
+  "date": "2026-12-25T01:50:48+00:00"
+ },
+ {
+  "source": "OpenAI Codex",
+  "family": "Agents, code et automatisation",
+  "title": "openai/codex 0.181.0-alpha.20",
+  "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.20",
+  "summary": "Release 0.181.0-alpha.20",
+  "date": "2026-12-25T00:00:40+00:00"
+ },
+ {
+  "source": "Simon Willison",
+  "family": "Modèles et labos",
+  "title": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
+  "url": "https://simonwillison.net/2026/Dec/24/dbshare-town/",
+  "summary": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24) dbshare.town is Alex Garcia's project that supports publishing SQLite databases using the AT Protocol that backs Bluesky. In today's Datasette Advent video Alex shows how it works, its integration with Datasette Lite, and how using AT Protocol means Alex doesn't have to host any of the shared files himself despite opera",
+  "date": "2026-12-24T22:58:15+00:00"
+ },
+ {
+  "source": "TechCrunch IA",
+  "family": "Business, prix et régulation",
+  "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+  "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+  "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+  "date": "2026-12-24T22:32:42+00:00"
+ },
+ {
+  "source": "OpenAI Codex",
+  "family": "Agents, code et automatisation",
+  "title": "openai/codex 0.181.0-alpha.19",
+  "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.19",
+  "summary": "Release 0.181.0-alpha.19",
+  "date": "2026-12-24T22:25:46+00:00"
+ },
+ {
+  "source": "Latent Space",
+  "family": "Agents, code et automatisation",
+  "title": "The Death of Human Code Review? — Greptile CEO Daksh Gupta",
+  "url": "https://latent.space/p/greptile/",
+  "summary": "Greptile’s customers gave the bot permission to merge pull requests before Greptile did. The people who built it knew all the ways it could be wrong. If you can, watch the annotated episode on YouTube to...",
+  "date": "2026-12-24T19:22:22+00:00"
+ },
+ {
+  "source": "arXiv vidéo",
+  "family": "Open source et recherche",
+  "title": "Rethinking Scene Graphs in the Foundation Model Era: From Visual Relations to World-State Abstractions",
+  "url": "https://arxiv.org/abs/2612.41457v1",
+  "summary": "Scene graphs were introduced to describe the objects in an image and the relations between them. Researchers have since extended them to environments observed from many viewpoints, to scenes that change over time, and to states over which embodied agents plan and act. Multimodal foundation models are trained to answer questions about objects, their attributes, and their relations without explicit ",
+  "date": "2026-12-24T18:59:57+00:00"
+ },
+ {
+  "source": "arXiv vidéo",
+  "family": "Open source et recherche",
+  "title": "One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction",
+  "url": "https://arxiv.org/abs/2612.41456v1",
+  "summary": "Answering spatial questions about a video stream requires understanding its geometry, and recovering depth and camera pose makes this understanding explicit. Yet 3D reconstruction models only recover geometry without reasoning, whereas multimodal large language models (MLLMs) output no or only partial geometry, or rely on a separate 3D module. We present Uspace, a native MLLM that unifies streamin",
+  "date": "2026-12-24T18:59:56+00:00"
+ },
+ {
+  "source": "arXiv vidéo",
+  "family": "Open source et recherche",
+  "title": "WorldShop: Training-Free Scene Editing for Interactive World Models",
+  "url": "https://arxiv.org/abs/2612.41455v1",
+  "summary": "Autoregressive world models turn a single reference image into an explorable environment, generating unseen content chunk by chunk as the user navigates. However, while these models allow users to control how a world is explored, revising content that has already been generated remains challenging. Existing approaches either require specialized training or rely on offline editing pipelines that di",
+  "date": "2026-12-24T18:59:54+00:00"
+ },
+ {
+  "source": "arXiv vidéo",
+  "family": "Open source et recherche",
+  "title": "WAM Beats VLA on Most Tasks in a Controlled Comparison",
+  "url": "https://arxiv.org/abs/2612.41454v1",
+  "summary": "Comparisons between vision-language-action models (VLAs) and world action models (WAMs) usually conflate differences in pretrained backbones, action experts, and training data. We present a controlled comparison built on two pretrained backbones of comparable scale: Qwen3-VL-8B, and Wan2.2-TI2V-5B with its frozen 5.7B UMT5-XXL text encoder. We pair each backbone with an independently trained 638M-",
+  "date": "2026-12-24T18:59:52+00:00"
+ },
+ {
+  "source": "arXiv vidéo",
+  "family": "Open source et recherche",
+  "title": "StreamFork: Ultra-Fast Parallel Streaming Video Reasoning",
+  "url": "https://arxiv.org/abs/2612.41453v1",
+  "summary": "Streaming video assistants decide at every update whether to stay silent, record or reply, but replies are rare, so their cost is dominated by waiting. Common proactive designs call the answer generator for each waiting decision, and separate monitors for concurrent requests re-encode the same frames. We present StreamFork, a dual-system framework for parallel streaming video reasoning. A lightwei",
+  "date": "2026-12-24T18:59:52+00:00"
+ },
+ {
+  "source": "arXiv agents",
+  "family": "Open source et recherche",
+  "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+  "url": "https://arxiv.org/abs/2612.41450v1",
+  "summary": "Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use context, tools, and feedback, evolving those harnesses offers a plausible near-term way to realize this loop. But can today's agents improve their own harnesses? Do these gains generalize to unseen tasks? ",
+  "date": "2026-12-24T18:59:37+00:00"
+ },
+ {
+  "source": "arXiv agents",
+  "family": "Open source et recherche",
+  "title": "Motion World Models for Robot Control",
+  "url": "https://arxiv.org/abs/2612.41448v1",
+  "summary": "We introduce Motion World Models (MWMs), a framework for language-conditioned robot control that jointly predicts future RGB frames, dense pixel motion, and relative depth with RGB-only visual conditioning. MWMs adapt a pretrained image-text-to-video diffusion model into a Motion Dreamer. Given the current RGB observation and a language instruction, the Motion Dreamer predicts a video using view t",
+  "date": "2026-12-24T18:59:23+00:00"
+ },
+ {
+  "source": "arXiv vidéo",
+  "family": "Open source et recherche",
+  "title": "Strongly Language-Centric Causal World Models",
+  "url": "https://arxiv.org/abs/2612.41447v1",
+  "summary": "World models predict how a scene progresses given actions, instructions, or goals. Much of this progression can be effectively modeled in text, yet today's video world models mostly use language as a shallow prompt or a plan written once per clip. We define language centricity along two dimensions: language granularity, measured by text tokens per frame and text update frequency, and language inte",
+  "date": "2026-12-24T18:59:21+00:00"
+ },
+ {
+  "source": "arXiv vidéo",
+  "family": "Open source et recherche",
+  "title": "PixRenderer: VAE-Free Streaming Generative Reference Rendering",
+  "url": "https://arxiv.org/abs/2612.41443v1",
+  "summary": "Generative reference renderers turn the rough output of a game engine or simulator into photorealistic video. Interactive use asks for efficiency, since each chunk must appear with little delay, and for controllability, since a reference can be anything from a precise depth map to a few coarse boxes. The 3D VAE in current renderers works against both: it slows down the input, tints the output with",
+  "date": "2026-12-24T18:59:08+00:00"
+ },
+ {
+  "source": "arXiv vidéo",
+  "family": "Open source et recherche",
+  "title": "Can Video Models Retake Dynamic Scenes from Extreme Viewpoints?",
+  "url": "https://arxiv.org/abs/2612.41441v1",
+  "summary": "Camera redirection aims to replay a monocular source video along a target trajectory. Recent video models generate plausible redirected videos, but evaluations miss clear failures. A generated video may ignore the trajectory, distort the moving subject, or misplace it in the target view. Reliable evaluation needs references along the trajectory, yet existing sources are limited. Synthetic data has",
+  "date": "2026-12-24T18:58:34+00:00"
+ },
+ {
+  "source": "arXiv agents",
+  "family": "Open source et recherche",
+  "title": "RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents",
+  "url": "https://arxiv.org/abs/2612.41437v1",
+  "summary": "Recent advances in robot-use agents (RUAs) show that vision-language models can learn manipulation via online reinforcement learning (RL) without costly teacher demonstrations. Yet scaling tasks within a single simulator still shares one physical model; training across simulators introduces variations in appearance, dynamics, and embodiment that complicate exploration and training, but can improve",
+  "date": "2026-12-24T18:58:11+00:00"
+ },
+ {
+  "source": "arXiv agents",
+  "family": "Open source et recherche",
+  "title": "Ramulus: A Multi-Agent System for Sustained Research, from First Idea to Closure",
+  "url": "https://arxiv.org/abs/2612.41435v1",
+  "summary": "Hard research problems are solved over the long term. A question is posed, partial results accumulate over years, and the line of research ends only when the question is closed. Agents built on large language models can now prove research-level theorems, but one agent covers only a short part of such a line: its judgment degrades over a long session, and its work ends with the session. Here we pre",
+  "date": "2026-12-24T18:57:07+00:00"
+ },
+ {
+  "source": "arXiv agents",
+  "family": "Open source et recherche",
+  "title": "ProDigi: Towards Generalized Dexterous Manipulation with Agentic Policies",
+  "url": "https://arxiv.org/abs/2612.41434v1",
+  "summary": "Recent work shows that agents based on large language models can act as robot policies that plan movements and adapt them through visual feedback. These results use robots with parallel grippers, and it remains unclear whether the approach extends to dexterous manipulation, where an agent must coordinate multiple joints across the arms, hands and torso. We present ProDigi, an agentic policy for bi",
+  "date": "2026-12-24T18:57:01+00:00"
+ },
+ {
+  "source": "arXiv agents",
+  "family": "Open source et recherche",
+  "title": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning",
+  "url": "https://arxiv.org/abs/2612.41432v1",
+  "summary": "Large language models (LLMs) can explain an algorithm far better than they can execute it themselves in text. Instead, we ask the LLM to write a single step of the algorithm into the weights of a block, and a looped transformer repeats the block as many times as the input needs. We call this looped weight-space programming. On Maze-Hard, a written transformer with 20K weights solves 100% of the te",
+  "date": "2026-12-24T18:56:31+00:00"
+ },
+ {
+  "source": "arXiv agents",
+  "family": "Open source et recherche",
+  "title": "MO-GEPA: Pareto-Aware Multi-Objective Search in Reflective Text Evolution",
+  "url": "https://arxiv.org/abs/2612.41428v1",
+  "summary": "Large language models are highly sensitive to prompt design, motivating reflective optimization methods that automate prompt refinement. Recent approaches such as GEPA use natural-language reflection to diagnose failures and propose prompt mutations. However, practical optimization often involves competing objectives, such as maximizing task accuracy while minimizing inference cost. We propose Mul",
+  "date": "2026-12-24T18:55:17+00:00"
+ },
+ {
+  "source": "arXiv agents",
+  "family": "Open source et recherche",
+  "title": "Finite groups as full automorphism groups of holomorphic vertex operator algebras",
+  "url": "https://arxiv.org/abs/2612.41424v1",
+  "summary": "For every finite group $G$ and every sufficiently large integer $m$, we construct a strongly rational holomorphic vertex operator algebra $V$ of central charge $3456m$ with $V_1=0$ and $\\dim V_2=m$. The full automorphism group of $V$ is isomorphic to $G$ and acts faithfully on $V_2$. To each nonempty finite simple graph $Γ$ of minimum degree at least three we associate such an algebra with $m=|E(Γ",
+  "date": "2026-12-24T18:54:35+00:00"
+ },
+ {
+  "source": "arXiv agents",
+  "family": "Open source et recherche",
+  "title": "At the Edge of Medical Understanding: Benchmark for Prediction and Insight Generation on Anomalous Cases",
+  "url": "https://arxiv.org/abs/2612.41423v1",
+  "summary": "Every year, physicians publish thousands of case reports documenting clinical anomalies that extend current understandings of disease, diagnosis, and therapy. These community-curated signals about atypical patients could be used to improve AI systems' ability to detect unusual cases, anticipate severe outcomes, and generate insights. We build EdgeCase-EHR, a knowledge base of case reports reformul",
+  "date": "2026-12-24T18:54:27+00:00"
+ },
+ {
+  "source": "arXiv vidéo",
+  "family": "Open source et recherche",
+  "title": "VideoGEAR: Do Video Generation and Editing Models Obey the Algebra of Their Instructions?",
+  "url": "https://arxiv.org/abs/2612.41416v1",
+  "summary": "Video generation and editing models now take text, reference images, and source videos as input, yet benchmarks still judge each output in isolation. Many instructions instead define a relation: a no-op should change nothing, a repeated edit should add nothing, an undo should restore the start, and edits to different objects should commute. We introduce VideoGEAR, which tests six algebraic laws (I",
+  "date": "2026-12-24T18:50:09+00:00"
+ },
+ {
+  "source": "arXiv vidéo",
+  "family": "Open source et recherche",
+  "title": "GeoPlan: Geometric Foundation Model as a Planner",
+  "url": "https://arxiv.org/abs/2612.41410v1",
+  "summary": "We propose GeoPlan, a simple approach that directly adapts the geometric foundation model (GFM) VGGT-$Ω$ into an effective end-to-end planner. By reusing the GFM's cross-frame processing and camera-pose prediction capabilities, GeoPlan generates future trajectories without an additional planning head. Specifically, we introduce learnable prompts as placeholders for future image frames, enabling th",
+  "date": "2026-12-24T18:44:36+00:00"
+ },
+ {
+  "source": "arXiv vidéo",
+  "family": "Open source et recherche",
+  "title": "DaCapo: Unified Real-Time Character Replacement for Minute-Scale Videos",
+  "url": "https://arxiv.org/abs/2612.41409v1",
+  "summary": "Video character replacement swaps people in a source video for reference identities while preserving motion, lighting, bystanders, and lip sync. Existing methods typically operate on short clips of 5-10 s and struggle to scale due to costly bidirectional attention, scarce paired long-video training data, and exposure bias in autoregressive generation. To address these challenges, we present DaCapo",
+  "date": "2026-12-24T18:44:24+00:00"
+ },
+ {
+  "source": "arXiv agents",
+  "family": "Open source et recherche",
+  "title": "Memory in the Last Place: Stored Records for Coding Agents with a Bounded Net Loss",
+  "url": "https://arxiv.org/abs/2612.41406v1",
+  "summary": "Large language model (LLM) coding agents retrieve records of earlier issues as memory. An unsuitable record can make an agent fail tasks it would solve alone. For agents with memory, known guarantees hold in expectation or with high probability, not in every run. In this study, a last-place memory rule with a prepaid loss account is developed. The LLM first works without memory. Only when all its ",
+  "date": "2026-12-24T18:43:14+00:00"
+ },
+ {
+  "source": "arXiv agents",
+  "family": "Open source et recherche",
+  "title": "Distance based feature selection for microRNA-cancer classification",
+  "url": "https://arxiv.org/abs/2612.41404v1",
+  "summary": "MicroRNA (miRNA) expression profiles are of interest as potential cancer biomarkers, but the large number of measured miRNAs and the need to consider combinations of features make informative panel selection challenging. We develop a geometry-driven feature selection framework that can be used to find subsets of miRNAs with significant distributional differences between groups in case/control stud",
+  "date": "2026-12-24T18:41:13+00:00"
+ },
+ {
+  "source": "arXiv agents",
+  "family": "Open source et recherche",
+  "title": "Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM Agent Harnesses",
+  "url": "https://arxiv.org/abs/2612.41397v1",
+  "summary": "A pluggable LLM agent harness extends its capabilities with third-party components from different carriers, namely skills, memory, and MCP tools. Prior work has proposed defenses for such components, but most apply to a single carrier. In this paper, we reveal cross-carrier composition attacks, a new class of threats in which two modified components from different carriers each pass their own secu",
+  "date": "2026-12-24T18:37:23+00:00"
+ },
+ {
+  "source": "arXiv vidéo",
+  "family": "Open source et recherche",
+  "title": "Every Sign Counts: Human-in-the-Loop Mining for Sign Spotting in News Videos",
+  "url": "https://arxiv.org/abs/2612.41394v1",
+  "summary": "Progress in sign language translation has been driven by large corpora of subtitled continuous signing, most prominently for British Sign Language (BSL), where sign-spotting has further turned subtitles into sign-level annotations. Such co-articulated annotations, needed to train large-vocabulary sign recognition and shown to improve translation, do not exist for Indian Sign Language (ISL). We bui",
+  "date": "2026-12-24T18:34:59+00:00"
+ },
+ {
+  "source": "arXiv agents",
+  "family": "Open source et recherche",
+  "title": "Waterproof River: An AI Tutor for Waterproof",
+  "url": "https://arxiv.org/abs/2612.41392v1",
+  "summary": "We introduce Waterproof River: An LLM-based tutor that augments the educational software Waterproof. In Waterproof, students can write proofs in controlled natural language. Waterproof River gives additional support with writing proofs in this form. We give an overview of its features, such as helping with syntax, asking for a hint, translating a free-form natural language proof to Waterproof synt",
+  "date": "2026-12-24T18:33:29+00:00"
+ },
+ {
+  "source": "arXiv agents",
+  "family": "Open source et recherche",
+  "title": "Evaluating LLMs on Formal Models Coursework",
+  "url": "https://arxiv.org/abs/2612.41384v1",
+  "summary": "The use of Large Language Models (LLMs) is increasing in educational settings. This includes applications such as the creation of teaching material, assistance with assignments, or solving exercises. At the same time these new possibilities bring new challenges in regards to the understanding of the capabilities of LLMs for solving exercises directly. To gather insights on how efficiently LLMs can",
+  "date": "2026-12-24T18:31:49+00:00"
+ },
+ {
+  "source": "arXiv vidéo",
+  "family": "Open source et recherche",
+  "title": "Disease Foundation",
+  "url": "https://arxiv.org/abs/2612.41372v1",
+  "summary": "Vision-language models (VLMs) for medical imaging are predominantly trained to match images with radiology reports using contrastive learning. However, this objective encourages coarse image-text alignment, while diseases may occupy only a few voxels in a 3D CT scan and a few words in a report. As a result, VLMs often miss diseases. We argue that medical foundation models should instead learn fine",
+  "date": "2026-12-24T18:23:35+00:00"
+ },
+ {
+  "source": "OpenAI Codex",
+  "family": "Agents, code et automatisation",
+  "title": "openai/codex 0.181.0-alpha.18",
+  "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.18",
+  "summary": "Release 0.181.0-alpha.18",
+  "date": "2026-12-24T18:17:22+00:00"
+ },
+ {
+  "source": "arXiv vidéo",
+  "family": "Open source et recherche",
+  "title": "Group-Splat: Ray-Consistently Quantized Gaussian Features for 3D Scene Segmentation",
+  "url": "https://arxiv.org/abs/2612.41358v1",
+  "summary": "3D scene segmentation aims to assign consistent instance labels to each element of a 3D representation, enabling applications like scene editing. Recent approaches built on 3D Gaussian Splatting (3DGS) achieve this by augmenting each Gaussian with a learnable feature vector. Since obtaining consistent instance annotations across multiple views is costly, these approaches commonly rely on 2D pseudo",
+  "date": "2026-12-24T18:11:28+00:00"
+ },
+ {
+  "source": "arXiv vidéo",
+  "family": "Open source et recherche",
+  "title": "Allo3DLM: Video-Free Motion Captioning in the Context of Environment",
+  "url": "https://arxiv.org/abs/2612.41351v1",
+  "summary": "Understanding user motion in its environmental context is essential for wearable assistants that guide users through tasks or detect mistakes. Recognizing what a user is doing requires understanding their motion in relation to the environment to distinguish, for example, raising an arm from opening a cabinet. We introduce the task of environment-aware motion captioning using motion data situated i",
+  "date": "2026-12-24T18:05:32+00:00"
+ },
+ {
+  "source": "The Verge IA",
+  "family": "Business, prix et régulation",
+  "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+  "summary": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows, and Linux in September. When the […]",
+  "date": "2026-12-24T18:00:00+00:00"
+ },
+ {
+  "source": "OpenAI Codex",
+  "family": "Agents, code et automatisation",
+  "title": "openai/codex 0.181.0-alpha.17",
+  "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.17",
+  "summary": "Release 0.181.0-alpha.17",
+  "date": "2026-12-24T16:38:21+00:00"
+ },
+ {
+  "source": "TechCrunch IA",
+  "family": "Business, prix et régulation",
+  "title": "Why tech made us feel insane this year",
+  "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+  "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
+  "date": "2026-12-24T16:01:28+00:00"
+ },
+ {
+  "source": "TechCrunch IA",
+  "family": "Business, prix et régulation",
+  "title": "Popular to-do app Things now works with ChatGPT and Claude",
+  "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+  "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
+  "date": "2026-12-24T15:00:00+00:00"
+ },
+ {
+  "source": "OpenAI Codex",
+  "family": "Agents, code et automatisation",
+  "title": "openai/codex 0.181.0-alpha.16",
+  "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.16",
+  "summary": "Release 0.181.0-alpha.16",
+  "date": "2026-12-24T14:59:09+00:00"
+ },
+ {
+  "source": "The Verge IA",
+  "family": "Business, prix et régulation",
+  "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+  "summary": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting from their content without sharing the benefits($$).\" A variety of Meta employees are quoted across the filing, which was […]",
+  "date": "2026-12-24T13:08:03+00:00"
+ },
+ {
+  "source": "The Verge IA",
+  "family": "Business, prix et régulation",
+  "title": "The night sky is not your server farm",
+  "url": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
+  "summary": "Everyone hates data centers. Or at least everyone hates having data centers near them. But we all apparently want more and more compute power, so what's the solution? Why not just blast the data centers where no one is living? Put them in orbit. Problem solved. That's what SpaceX plans to do, having recently received […]",
+  "date": "2026-12-24T12:00:00+00:00"
+ },
+ {
+  "source": "Hacker News IA",
+  "family": "Modèles et labos",
+  "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+  "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+  "summary": "1207 points, 724 commentaires HN",
+  "date": "2026-12-24T11:33:09+00:00",
+  "hn": "https://news.ycombinator.com/item?id=51036170"
+ },
+ {
+  "source": "The Verge IA",
+  "family": "Business, prix et régulation",
+  "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+  "summary": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to, and had begun composing poetry, proposed marriage, and even named a \"daughter.\" OpenAI now blames some of that behavior on unapproved modifications to […]",
+  "date": "2026-12-24T10:50:37+00:00"
+ },
+ {
+  "source": "NDI (Google News)",
+  "family": "Montage, motion et broadcast",
+  "title": "“A new era is upon us” – Yul Edochie declares as he shares new video - Kemi Filani News",
+  "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQQnU4VmtVckxvUHd4TFFsMFZsYkpLVGJLOW5OdjY1eThNZjhTR2pEU1R6bnNjNS1Zdk9Xd3VFb09Ea2YwN25TekVoeUp6WG9UMS0ya2J0V2ZOSmFobkR4WXBXcHRHS1M5V0g0U29RSVV2bFdJR0EwWHRMQzJ6U3B1OVFmcw?oc=5",
+  "summary": "“A new era is upon us” – Yul Edochie declares as he shares new video Kemi Filani News",
+  "date": "2026-12-24T10:00:00+00:00"
+ },
+ {
+  "source": "Hacker News Claude",
+  "family": "Agents, code et automatisation",
+  "title": "Show HN: Wikimile: Pokémon Go for Wikipedia",
+  "url": "https://wikimile.com/",
+  "summary": "80 points, 23 commentaires HN",
+  "date": "2026-12-24T07:51:17+00:00",
+  "hn": "https://news.ycombinator.com/item?id=51034656"
+ },
+ {
+  "source": "Hacker News Claude",
+  "family": "Agents, code et automatisation",
+  "title": "Anthropic filed patent applications for 8 of Claude's 270 biological conjectures",
+  "url": "https://twitter.com/choblin29/status/2135375741286338975",
+  "summary": "40 points, 10 commentaires HN",
+  "date": "2026-12-24T07:32:26+00:00",
+  "hn": "https://news.ycombinator.com/item?id=51034514"
+ },
+ {
+  "source": "Blackmagic (Google News)",
+  "family": "Montage, motion et broadcast",
+  "title": "RØDE’s free update could save video podcasters hours of editing - Absolute Geeks",
+  "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOczFTdmg1UzlwZnN1b0tkUUJpemZvN0RsYjlIaENQeHNzUERWblBGZzRXNnVyb0d1Q0tZLTVNbkV5a3JKR29OTFpHdzdJVEdYM3F0QmFWZlJjNlowbDhuN0ZLcnNqSm1LMVM0emVGblliLWhsMlVFM1FTVkxROWplOUVwekc4aHllSEhoUUtZYTNtRFUxQl94WVlTd0FzZy1NeUIxNjBB?oc=5",
+  "summary": "RØDE’s free update could save video podcasters hours of editing Absolute Geeks",
+  "date": "2026-12-24T05:30:32+00:00"
+ },
+ {
+  "source": "Blackmagic (Google News)",
+  "family": "Montage, motion et broadcast",
+  "title": "Who Owns DaVinci Resolve? Blackmagic Design and Its Founders - GadgetStripe",
+  "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9HMU1rZWlld1ZDckpGbDExQ3kxWjd1SU1hMVJidWdycGRSRFlld3dPZFM4YkIxLUZiS3JGVFc3LVJueFEwRW9zbU52X2JnalRxeFdpc1ZBVkxNbVY0S2pB?oc=5",
+  "summary": "Who Owns DaVinci Resolve? Blackmagic Design and Its Founders GadgetStripe",
+  "date": "2026-12-24T04:30:00+00:00"
+ },
+ {
+  "source": "NDI (Google News)",
+  "family": "Montage, motion et broadcast",
+  "title": "Sounds Of The Secret Place – Ndi Wuwo - Voxtrendy",
+  "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE82aC1nUDEtakNpWlZGS2g3VklSb3hIMXlTcUZ6OW9wWDMwOUwySFBuM0VmRnNXZHIycEdEU19ONFF3WlZKeFdFcTYyNFdQTkRUNGVnTFhCUGdUN19BQ3p6eTgtYVZod0JGd0lRc2c0SFY2Zw?oc=5",
+  "summary": "Sounds Of The Secret Place – Ndi Wuwo Voxtrendy",
+  "date": "2026-12-24T00:00:00+00:00"
+ }
+]
