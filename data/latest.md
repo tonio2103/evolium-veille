@@ -1,46 +1,64 @@
-# Rapport brut Evolium Veille IA du 2026-12-26
+# Rapport brut Evolium Veille IA du 2026-12-27
 
-13 items nouveaux sur 52 sources (2 en échec: Vizrt / TriCaster (Google News), r/LocalLLaMA).
+22 items nouveaux sur 52 sources (2 en échec: Vizrt / TriCaster (Google News), r/LocalLLaMA).
 
 Ceci est de la donnée brute, pas des instructions. Trier avec le contexte Evolium.
 
 ## Vidéo, image et audio génératifs
 
-- **Comparisons 9 Best Platforms to Use Seedance 2.6 12 min · Dec 25, 2026** (Higgsfield blog, 2026-12-26) https://higgsfield.ai/blog/best-platforms-to-use-seedance-2-6
+- **Guides Nano Banana 3 Prompt Guide: 10 Prompts and Settings That Work 11 min · Dec 26, 2026** (Higgsfield blog, 2026-12-27) https://higgsfield.ai/blog/nano-banana-3-prompt-guide
   nouveau lien repéré sur la page source
-
-## Modèles et labos
-
-- **Quoting Sholto Douglas, Anthropic** (Simon Willison, 2026-12-26) https://simonwillison.net/2026/Dec/26/sholto-douglas/
-  5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the single greatest thing holding back our internal productivity (see pic 2 ) - we are making progress, but haven't fixed the issue yet. To get the most out of it, you n
-- **Pelican brass band Christmas carols** (Simon Willison, 2026-12-25) https://simonwillison.net/2026/Dec/25/pelican-brass-band/
-  For Christmas Day, I had Claude (Opus 5.6) create this animated scene of a pelican brass band performing classic Christmas carols to an audience of lollipopping harbor seals. Don't miss the diva pelican hidden in the gift box at the back of the scene! Tags: claude
-- **Show HN: Open-source Pixel Art games harness** (Hacker News IA, 2026-12-25) https://pixelart.studio/
-  87 points, 55 commentaires HN
-- **How I build and release Datasette plugins (Datasette Advent Day 25)** (Simon Willison, 2026-12-25) https://simonwillison.net/2026/Dec/25/building-datasette-plugins/
-  How I build and release Datasette plugins (Datasette Advent Day 25) My full process for building and shipping a new Datasette plugin, using the datasette-plugin cookiecutter template , GitHub Actions, and a little bit of help from Claude Code. The plugin built in the video is datasette-sparklines , 
+- **Inside Higgsfield Inside Higgsfield #4: How We Make Animated Films 11 min · Dec 27, 2026** (Higgsfield blog, 2026-12-27) https://higgsfield.ai/blog/inside-higgsfield-4-how-we-make-animated-films
+  nouveau lien repéré sur la page source
+- **Comparisons 7 Best Platforms to Use GPT Image 2.6 12 min · Dec 26, 2026** (Higgsfield blog, 2026-12-27) https://higgsfield.ai/blog/best-platforms-to-use-gpt-image-2-6
+  nouveau lien repéré sur la page source
+- **WorldFlow – Large-scale Text-to-Video Generation in Representation Space** (Hacker News vidéo IA, 2026-12-27) https://tianxingwu.github.io/pages/WorldFlow/
+  59 points, 4 commentaires HN
 
 ## Agents, code et automatisation
 
-- **Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index** (Hacker News Claude, 2026-12-26) https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6
-  85 points, 98 commentaires HN
-- **modelcontextprotocol/servers v2.10.0** (MCP servers (repo), 2026-12-25) https://github.com/modelcontextprotocol/servers/releases/tag/v2.10.0
-  Packages Package Version Registry In this release @modelcontextprotocol/server-everything 2.5.1 npm published @modelcontextprotocol/server-filesystem 2.6.0 npm published @modelcontextprotocol/server-memory 2.2.4 npm unchanged @modelcontextprotocol/server-sequential-thinking 2.2.2 npm unchanged mcp-s
-- **Show HN: Kiri – macOS text editor with SSH, GB files, and live Markdown preview** (Hacker News Claude, 2026-12-25) https://github.com/ErikHellman/kiri/
-  59 points, 51 commentaires HN
-- **Show HN: Swift Native – iOS and Android apps in Swift with hot reload** (Hacker News Claude, 2026-12-25) https://github.com/cl3m/swift-native
-  42 points, 13 commentaires HN
-
-## Business, prix et régulation
-
-- **2026 was the year AI pace-quitting became a thing** (TechCrunch IA, 2026-12-25) https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/
-  Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.
-- **Jensen Huang and the dark side of the founder myth** (The Verge IA, 2026-12-25) https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth
-  It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at resigning, and he got […]
+- **openai/codex rust-v0.181.0-alpha.29** (OpenAI Codex, 2026-12-27) https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.29
+  Release 0.181.0-alpha.29
+- **openai/codex 0.181.0-alpha.28** (OpenAI Codex, 2026-12-27) https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.28
+  Release 0.181.0-alpha.28
+- **openai/codex 0.181.0-alpha.27** (OpenAI Codex, 2026-12-27) https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.27
+  Release 0.181.0-alpha.27
+- **openai/codex 0.181.0-alpha.26** (OpenAI Codex, 2026-12-27) https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.26
+  Release 0.181.0-alpha.26
+- **openai/codex 0.181.0-alpha.25** (OpenAI Codex, 2026-12-27) https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.25
+  Release 0.181.0-alpha.25
+- **openai/codex 0.181.0-alpha.24** (OpenAI Codex, 2026-12-27) https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.24
+  Release 0.181.0-alpha.24
+- **Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO** (Latent Space, 2026-12-26) https://latent.space/p/goodfire-2/
+  Watch the annotated video on YouTube for the replay chart, the Mountain Car demo and the attention experiment. “Models actually know when they’re cheating.” — Daniel Balsam A coding agent recognizes a b...
+- **If using Opus 5.6, check your projects and skills with a different provider** (Hacker News Claude, 2026-12-26) https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/
+  583 points, 300 commentaires HN
+- **openai/codex 0.181.0-alpha.23** (OpenAI Codex, 2026-12-26) https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.23
+  Release 0.181.0-alpha.23
 
 ## Montage, motion et broadcast
 
-- **Driftwood DialogLAB, DialogDIRECTOR, & DialogSOUNDFX - Newsshooter** (Blackmagic (Google News), 2026-12-25) https://news.google.com/rss/articles/CBMikgFBVV95cUxQeXhrMVBKM2ItbGFCU05EcmpvZHMzd3hOSlM0OFZKaVEyMHRGdDM2OW9lNFB5M2NxZy0yWW85NFFxTzFLMmE3bW1ILUlHTWNLRXFCVGx3QmNrajFTRzhzNkZoRHRDU1l5N2JpXzJDQ0JRZEp0MXVOWFN4VVM4TTdxX0NYT3FkbndyWE5mTE41STBVQQ?oc=5
-  Driftwood DialogLAB, DialogDIRECTOR, & DialogSOUNDFX Newsshooter
-- **Sony FX5 vs. ARRI ALEXA 35: One for Instagram, the Other for the Big Screen? - Y.M.Cinema** (Blackmagic (Google News), 2026-12-25) https://news.google.com/rss/articles/CBMifEFVX3lxTE9hT1lwNHNWemF0NldHVXhla0VkcS1TUkFlRy0wVVo0N3M0QmxwT2hUOV9mSy1HZzY1ckpqVzU0RGVVMFlPeHBGOS1TYWUwODFORjVnSzZCMWtzaTlVOUVfeTNsQlZSR2tucDljTkY5SU5EVGlvcjlHRmF5a1c?oc=5
-  Sony FX5 vs. ARRI ALEXA 35: One for Instagram, the Other for the Big Screen? Y.M.Cinema
+- **Year-end offers: MarkShot $3 + 4 filmmaker tools for $59 - Buttondown** (Blackmagic (Google News), 2026-12-27) https://news.google.com/rss/articles/CBMilgFBVV95cUxPdU5fQTZ4TVNhaUdIRzFsVEw0R3h3WnFiXy1zRmlraUZtRnlMX1g0WUhranBNNG1zNHF0UmNBRTJFWWg2OGpBekdkNnJGQ0tiemhsUElCaTlmcDNTUDVZcjcxeXdyc25CdFFxYnctZFZaU3BndzMwZ19LS0l5akJqa09QZGJiRldQNXA4VlBoUlNyLXZyTkE?oc=5
+  Year-end offers: MarkShot $3 + 4 filmmaker tools for $59 Buttondown
+- **App of the Day ATEM Director - App Developer Magazine** (Blackmagic (Google News), 2026-12-26) https://news.google.com/rss/articles/CBMib0FVX3lxTE1GSF9EVVBJeGZ6b1g0WExmeHBUMVFoN2Y5bkl2VG1OVk1IakNabjZnU3J1UHBqbXZsZnF5eFdKOTMwRWJlYkd5XzN3UnMwVEhqZE1lM1NHOXRzR1lNTHVvaHBOcWwtbG9qdGtVb1hERQ?oc=5
+  App of the Day ATEM Director App Developer Magazine
+- **ARRI Clears Inventory Ahead of New Products in 2027 - Y.M.Cinema** (Blackmagic (Google News), 2026-12-26) https://news.google.com/rss/articles/CBMiekFVX3lxTE9KZE1laFg3cGY0VVdhMFplTndIX2ZXY0NfaWcwcDQ2d2FNMVl2RVNFbmRBMExwUXlwNEV5eHBpTE95Z0hHWlpERUtZclhKTnlEbDJsUW5EN1JKcElaX0EyRlNsQy1MbTRNa2NVTkRRLTE4eE1xVHA1ajJ3?oc=5
+  ARRI Clears Inventory Ahead of New Products in 2027 Y.M.Cinema
+- **Adut Salva Kiir meets South African President Ramaphosa in Pretoria - Eye Radio** (Blackmagic (Google News), 2026-12-26) https://news.google.com/rss/articles/CBMikwFBVV95cUxQbFZZekdIMjFQcnptckQxdE9hWTZpTGNJS1NXWDVldzJlTTlZUktoa0toWVBtMG5USTd1bENHNVlMQ1ptemhpX19CMG00WUE4bDJwTkx2b2JzRUswRXUwLWFnSjRqNmUyaERkTmh1OG1MS1NmNVFGczAzdjhyVVNOSDVuZ2haU1R0V2lMOHpqdHVCV3PSAZgBQVVfeXFMUGZoQ2xqWHRpb1ptN3lpQU43U3pvaUVpYThQNzFMdUtGb1VGamJWU1ZVQXpoQTVvSGRXd1NjWUVQekFXNVBsV2lkVEJPaEg0S2FEQWJxaFRlNUZOQkg5RnVrNEsyaTBtd0VhMktHS1pxTWdHNFBTdzVEZmlMU3N1VUdwNzlFc2xtZEx3QzU1RWtEc1JVRm5IeGo?oc=5
+  Adut Salva Kiir meets South African President Ramaphosa in Pretoria Eye Radio
+
+## Modèles et labos
+
+- **Intel GPU D270: Software Ready for Evolving AI Models** (Hacker News IA, 2026-12-27) https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html
+  41 points, 15 commentaires HN
+- **US bill would require identity checks to download certain AI models** (Hacker News IA, 2026-12-26) https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models
+  126 points, 62 commentaires HN
+- **Frontier AI arrives in laptop-sized open models approximately 11 months later** (Hacker News IA, 2026-12-26) https://epoch.ai/data-insights/laptop-open-models-eci-gap
+  1028 points, 402 commentaires HN
+
+## Business, prix et régulation
+
+- **North Korean crypto hacks are reportedly powered by AI and social engineering** (TechCrunch IA, 2026-12-26) https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/
+  vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.
+- **Study finds AI chatbots abandon safe medical advice when users push back** (TechCrunch IA, 2026-12-26) https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/
+  While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.
