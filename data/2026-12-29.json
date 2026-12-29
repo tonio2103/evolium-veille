@@ -1,0 +1,535 @@
+[
+ {
+  "source": "Higgsfield blog",
+  "family": "Vidéo, image et audio génératifs",
+  "title": "Editorials Higgsfield Genkai: Turn Live-Action Videos into Cinematic Anime 8 min · Dec 27, 2026 Read now",
+  "url": "https://higgsfield.ai/blog/higgsfield-genkai-live-to-anime",
+  "summary": "nouveau lien repéré sur la page source",
+  "date": "2026-12-29T10:17:15.560612+00:00"
+ },
+ {
+  "source": "Higgsfield blog",
+  "family": "Vidéo, image et audio génératifs",
+  "title": "Editorials How to Use Higgsfield Unlimited Models Through MCP 5 min · Dec 28, 2026",
+  "url": "https://higgsfield.ai/blog/higgsfield-unlimited-models-mcp",
+  "summary": "nouveau lien repéré sur la page source",
+  "date": "2026-12-29T10:17:15.560612+00:00"
+ },
+ {
+  "source": "fal.ai nouveaux modèles",
+  "family": "Vidéo, image et audio génératifs",
+  "title": "krea/v2/medium/turbo/image-to-image Transform a starting image with a text prompt extremely fast using Krea 2 Medium Turbo, with adjustable strength, aspect rat",
+  "url": "https://fal.ai/models/krea/v2/medium/turbo/image-to-image",
+  "summary": "nouveau lien repéré sur la page source",
+  "date": "2026-12-29T10:17:15.560612+00:00"
+ },
+ {
+  "source": "fal.ai nouveaux modèles",
+  "family": "Vidéo, image et audio génératifs",
+  "title": "krea/v2/medium/image-to-image Transform a starting image with a text prompt using Krea 2 Medium, with adjustable strength, aspect ratio, creativity, seed contro",
+  "url": "https://fal.ai/models/krea/v2/medium/image-to-image",
+  "summary": "nouveau lien repéré sur la page source",
+  "date": "2026-12-29T10:17:15.560612+00:00"
+ },
+ {
+  "source": "fal.ai nouveaux modèles",
+  "family": "Vidéo, image et audio génératifs",
+  "title": "krea/v2/large/image-to-image Transform a starting image with a text prompt using Krea 2 Large, with adjustable strength, aspect ratio, creativity, seed controls",
+  "url": "https://fal.ai/models/krea/v2/large/image-to-image",
+  "summary": "nouveau lien repéré sur la page source",
+  "date": "2026-12-29T10:17:15.560612+00:00"
+ },
+ {
+  "source": "fal.ai nouveaux modèles",
+  "family": "Vidéo, image et audio génératifs",
+  "title": "mureka/v9.6/generate/instrumental Generates up to three instrumental variations without vocals from a text description or a previously uploaded instrumental ref",
+  "url": "https://fal.ai/models/mureka/v9.6/generate/instrumental",
+  "summary": "nouveau lien repéré sur la page source",
+  "date": "2026-12-29T10:17:15.560612+00:00"
+ },
+ {
+  "source": "fal.ai nouveaux modèles",
+  "family": "Vidéo, image et audio génératifs",
+  "title": "mureka/v9.6/generate/instrumental/stream Streams an instrumental track without vocals as it is generated from a text description or a previously uploaded instru",
+  "url": "https://fal.ai/models/mureka/v9.6/generate/instrumental/stream",
+  "summary": "nouveau lien repéré sur la page source",
+  "date": "2026-12-29T10:17:15.560612+00:00"
+ },
+ {
+  "source": "fal.ai nouveaux modèles",
+  "family": "Vidéo, image et audio génératifs",
+  "title": "mureka/v9.6/generate/song/stream Streams a song from a text prompt or supplied lyrics as the audio becomes available, with controls for musical style, vocals, r",
+  "url": "https://fal.ai/models/mureka/v9.6/generate/song/stream",
+  "summary": "nouveau lien repéré sur la page source",
+  "date": "2026-12-29T10:17:15.560612+00:00"
+ },
+ {
+  "source": "fal.ai nouveaux modèles",
+  "family": "Vidéo, image et audio génératifs",
+  "title": "mureka/v9.6/generate/song Generates up to three song variations from a text prompt or supplied lyrics, with controls for musical style, vocals, reference audio,",
+  "url": "https://fal.ai/models/mureka/v9.6/generate/song",
+  "summary": "nouveau lien repéré sur la page source",
+  "date": "2026-12-29T10:17:15.560612+00:00"
+ },
+ {
+  "source": "fal.ai nouveaux modèles",
+  "family": "Vidéo, image et audio génératifs",
+  "title": "mureka/v9.6/stream Streams a song from a text prompt or supplied lyrics through the default Mureka 9.6 streaming route, with controls for vocals, melody and tar",
+  "url": "https://fal.ai/models/mureka/v9.6/stream",
+  "summary": "nouveau lien repéré sur la page source",
+  "date": "2026-12-29T10:17:15.560612+00:00"
+ },
+ {
+  "source": "n8n",
+  "family": "Agents, code et automatisation",
+  "title": "n8n-io/n8n n8n@1.123.113",
+  "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%401.123.113",
+  "summary": "1.123.113 (2026-12-29) Bug Fixes Bump axios, undici, vue-i18n, vite and other dependencies on 1.x ( #48026 ) ( fa529d1 )",
+  "date": "2026-12-29T09:16:40+00:00"
+ },
+ {
+  "source": "n8n",
+  "family": "Agents, code et automatisation",
+  "title": "n8n-io/n8n n8n@2.50.21",
+  "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%402.50.21",
+  "summary": "2.50.21 (2026-12-29) Features core: Let pruning remove workflow versions saved over MCP ( #48857 ) ( 182104f )",
+  "date": "2026-12-29T08:21:53+00:00"
+ },
+ {
+  "source": "NDI (Google News)",
+  "family": "Montage, motion et broadcast",
+  "title": "Pastor Bolaji's accuser Obinna breaks silence after release, shares fresh update - Yen News",
+  "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNdlA1a19XQjR2VjctejlTaXdMcElxUmJQbzZSTXZzSzdFYXpibXRxZFJ0b1NDRFFfWVBLVEdGVG43S2ZhMTQ1OWUwRWRUV1B2UjQwOWo1SFlxRHAzR0VvNzYtV0pqMDZkaGZvZUhvZWNRaHhadVdEbFJFNS1ZU25NR2wtWkc5MncxbDlZUFQtSGdpTmFzMDFMMlYxdGJBcXNTaDB1NVh2WDVlbE8xVFdUVldXMXlybmlkeWZSZU9PQjhLWGZSa3NtbzNFejh3aHhzQ0E?oc=5",
+  "summary": "Pastor Bolaji's accuser Obinna breaks silence after release, shares fresh update Yen News",
+  "date": "2026-12-29T06:47:06+00:00"
+ },
+ {
+  "source": "Latent Space",
+  "family": "Agents, code et automatisation",
+  "title": "[AINews] #DeClaude — Developer sentiment toward Anthropic hits a new low... as $ANT passes $2 Trillion",
+  "url": "https://latent.space/p/ainews-declaude/",
+  "summary": "December 28, 2026 — Gergely Orosz uninstalls Claude Desktop. Three of the top four stories on Hacker News were about Anthropic.",
+  "date": "2026-12-29T06:27:20+00:00"
+ },
+ {
+  "source": "Hacker News Claude",
+  "family": "Agents, code et automatisation",
+  "title": "Anthropic under fire for hoovering up metadata on Claude users",
+  "url": "https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502",
+  "summary": "36 points, 1 commentaires HN",
+  "date": "2026-12-29T05:03:20+00:00",
+  "hn": "https://news.ycombinator.com/item?id=51099141"
+ },
+ {
+  "source": "NDI (Google News)",
+  "family": "Montage, motion et broadcast",
+  "title": "NEW YEAR PAGAN ROOTS [OFFICIAL VIDEO MUSIC ] BY PEREZ NDI || LATEST GOSPEL MUSIC - YouTube",
+  "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5hWkhpOXRSU2l3YTZZSF9OYnFCeVFsSHNudjB2UkZkXzFDVGdkTWVzMzN1NGE2ekNOUDRDZkZfZjZVdXlFdTR6Tm5FZGhDZE1IVDBKZ0JHWVFxcUJM?oc=5",
+  "summary": "NEW YEAR PAGAN ROOTS [OFFICIAL VIDEO MUSIC ] BY PEREZ NDI || LATEST GOSPEL MUSIC YouTube",
+  "date": "2026-12-29T02:40:06+00:00"
+ },
+ {
+  "source": "Hacker News Claude",
+  "family": "Agents, code et automatisation",
+  "title": "Removing a fraud prevention test from Claude",
+  "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+  "summary": "651 points, 444 commentaires HN",
+  "date": "2026-12-29T01:18:53+00:00",
+  "hn": "https://news.ycombinator.com/item?id=51097445"
+ },
+ {
+  "source": "TechCrunch IA",
+  "family": "Business, prix et régulation",
+  "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+  "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+  "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+  "date": "2026-12-28T22:30:28+00:00"
+ },
+ {
+  "source": "TechCrunch IA",
+  "family": "Business, prix et régulation",
+  "title": "Can a word-guessing game keep AI under control?",
+  "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+  "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+  "date": "2026-12-28T21:27:00+00:00"
+ },
+ {
+  "source": "Hacker News Claude",
+  "family": "Agents, code et automatisation",
+  "title": "Check if Claude Desktop's hidden device check ran on your computer",
+  "url": "https://github.com/LayoutXML/Umber-Finch-check",
+  "summary": "956 points, 329 commentaires HN",
+  "date": "2026-12-28T20:36:56+00:00",
+  "hn": "https://news.ycombinator.com/item?id=51093851"
+ },
+ {
+  "source": "Hacker News Claude",
+  "family": "Agents, code et automatisation",
+  "title": "Time to DeClaude",
+  "url": "https://de-claude.net/",
+  "summary": "1728 points, 401 commentaires HN",
+  "date": "2026-12-28T20:36:07+00:00",
+  "hn": "https://news.ycombinator.com/item?id=51093837"
+ },
+ {
+  "source": "TechCrunch IA",
+  "family": "Business, prix et régulation",
+  "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+  "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+  "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
+  "date": "2026-12-28T20:33:01+00:00"
+ },
+ {
+  "source": "NDI (Google News)",
+  "family": "Montage, motion et broadcast",
+  "title": "CHRISTMAS/NEW YEAR MESSAGE: DR. EJIKE CHUKWU FELICITATES NDI IMO, PREACHES HOPE, UNITY, PROSPERITY - Imo Trumpeta",
+  "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB0VmF0Mm1fNS1BY0JHcjIxLVdJMEFsd2RuSmV5Ym4xLW9uMldRT1p6YVFfQW1JSTZJU1VLY2dyb25PbnFQY0hfS1Q3aw?oc=5",
+  "summary": "CHRISTMAS/NEW YEAR MESSAGE: DR. EJIKE CHUKWU FELICITATES NDI IMO, PREACHES HOPE, UNITY, PROSPERITY Imo Trumpeta",
+  "date": "2026-12-28T20:14:37+00:00"
+ },
+ {
+  "source": "arXiv vidéo",
+  "family": "Open source et recherche",
+  "title": "Evo4D: Agentic Evolution of Seen & Unseen 4D Worlds for Video Generation",
+  "url": "https://arxiv.org/abs/2612.45392v1",
+  "summary": "Camera-controlled video generators simulate only what a camera sees. Once objects or ongoing actions leave the view, off-screen dynamics stall, breaking consistency across time and cameras. We trace this failure to state representation: these models passively cache past observations rather than modeling an underlying world, so unseen dynamics cannot progress coherently. We present Evo4D, an agenti",
+  "date": "2026-12-28T18:59:52+00:00"
+ },
+ {
+  "source": "arXiv agents",
+  "family": "Open source et recherche",
+  "title": "Reelvolve: Recursively Self-Evolving Code-Video Agents",
+  "url": "https://arxiv.org/abs/2612.45391v1",
+  "summary": "Code-video agents use 3D programs to stage scenes and render proxy videos that guide video foundation models. However, collaboration between code and video models still faces the dual challenges of under-following and over-following. The generated video may deviate from the interaction timing specified in code while faithfully reproducing the proxy video's crude appearance. This makes it difficult",
+  "date": "2026-12-28T18:59:43+00:00"
+ },
+ {
+  "source": "arXiv vidéo",
+  "family": "Open source et recherche",
+  "title": "Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation",
+  "url": "https://arxiv.org/abs/2612.45387v1",
+  "summary": "Multi-robot manipulation requires robots to coordinate their actions while reliably performing their individual operations. Existing approaches often face a trade-off between decentralized policies that preserve per-robot controllers but lack global coordination context, and centralized policies that model team interactions but tightly couple coordination with joint action generation. In this pape",
+  "date": "2026-12-28T18:59:09+00:00"
+ },
+ {
+  "source": "arXiv vidéo",
+  "family": "Open source et recherche",
+  "title": "CodePlot-CoT-R1: Reinforced Mathematical Visual Reasoning By Thinking with Code-Driven Images",
+  "url": "https://arxiv.org/abs/2612.45386v1",
+  "summary": "Mathematical reasoning often requires visual constructions, such as auxiliary lines or function plots. Text-only reasoning cannot directly inspect these constructions, while generating images in pixel space offers limited control over geometric relationships. We present CodePlot-CoT-R1, a framework that interleaves mathematical reasoning with executable plotting code. The model observes each rende",
+  "date": "2026-12-28T18:59:05+00:00"
+ },
+ {
+  "source": "arXiv agents",
+  "family": "Open source et recherche",
+  "title": "A Theory of Collective Communications",
+  "url": "https://arxiv.org/abs/2612.45381v1",
+  "summary": "Collectives are core primitives for constructing distributed systems such as distributed machine learning systems. The importance of collectives has motivated a large number of studies, resulting in advances in both effective scheduling algorithms such as ring-based algorithms and high-performance implementation frameworks such as NCCL. In particular, the recent forests-based approaches apply grap",
+  "date": "2026-12-28T18:58:18+00:00"
+ },
+ {
+  "source": "arXiv agents",
+  "family": "Open source et recherche",
+  "title": "PodeRUA: Pointing and Coding Turn Small VLMs into Robot-Use Agents",
+  "url": "https://arxiv.org/abs/2612.45377v1",
+  "summary": "Enabling robots to perform long-horizon manipulation requires combining high-level visual-language reasoning with low-level control. End-to-end policies, i.e., vision-language-action models (VLAs) and world-action models (WAMs), entangle 3D geometry and kinematics inside their weights and degrade under spatial perturbations. Frontier-model agents incur high API costs and latency. Compact vision-la",
+  "date": "2026-12-28T18:57:20+00:00"
+ },
+ {
+  "source": "Hacker News Claude",
+  "family": "Agents, code et automatisation",
+  "title": "Claude Desktop ran hidden system checks on users' PCs",
+  "url": "https://www.neowin.net/news/claude-desktop-quietly-ran-hidden-system-checks-on-users-pcs/",
+  "summary": "79 points, 14 commentaires HN",
+  "date": "2026-12-28T18:51:26+00:00",
+  "hn": "https://news.ycombinator.com/item?id=51092266"
+ },
+ {
+  "source": "arXiv agents",
+  "family": "Open source et recherche",
+  "title": "Molecular Dynamics with Universal Hamiltonian Flow Maps Across Chemical Space",
+  "url": "https://arxiv.org/abs/2612.45361v1",
+  "summary": "Machine-learned force fields (MLFFs) have substantially reduced the cost of predicting quantum-mechanical forces, yet molecular dynamics remains limited by the need for sequential femtosecond integration steps. Here, we show that the same static datasets used to train general-purpose MLFFs suffice to train a transferable, large-timestep molecular propagator, without generating reference trajectori",
+  "date": "2026-12-28T18:50:34+00:00"
+ },
+ {
+  "source": "arXiv agents",
+  "family": "Open source et recherche",
+  "title": "DSparse: Long-Context KV Retrieval for Parallel Speculative Decoding",
+  "url": "https://arxiv.org/abs/2612.45354v1",
+  "summary": "Parallel speculative drafters condition on target hidden states to propose multiple tokens in a single forward pass. As sequences grow longer, caching and attending to the full history of hidden states becomes increasingly expensive. Restricting the drafter to a local window bounds both costs but can exclude earlier passages that recur later in generation. We show that a small subset of target att",
+  "date": "2026-12-28T18:48:13+00:00"
+ },
+ {
+  "source": "arXiv agents",
+  "family": "Open source et recherche",
+  "title": "CodeWorld-Bench: Evaluating Code-to-Video Pipelines from Scene Construction to Video Synthesis",
+  "url": "https://arxiv.org/abs/2612.45348v1",
+  "summary": "In code-to-video generation, a coding agent writes a scene program whose rendering guides video synthesis. Providing a reference animation lets us test how well a generator follows a plan, but creating that plan is itself part of the task. To evaluate the full pipeline, we introduce CodeWorld-Bench, which pairs recordings of the intended shots with editable reference programs across six task famil",
+  "date": "2026-12-28T18:46:40+00:00"
+ },
+ {
+  "source": "arXiv agents",
+  "family": "Open source et recherche",
+  "title": "Constant Share: Compute-Optimal Recursive Self-Improvement",
+  "url": "https://arxiv.org/abs/2612.45343v1",
+  "summary": "Self-improving AI systems rewrite their own prompts, code and agents, yet there is no principled answer to when to stop improving and start deployment. Both draw on one total budget of model calls. Across hundreds of logged runs of prompt optimizers, GEPA and HyperAgents, running self-improvement to completion (the full-run baseline) can yield fewer correct answers than the no-improvement baseline",
+  "date": "2026-12-28T18:43:47+00:00"
+ },
+ {
+  "source": "arXiv agents",
+  "family": "Open source et recherche",
+  "title": "RoPE-Filter: Identifying Long-Range Dependencies for Long-Context Data Selection",
+  "url": "https://arxiv.org/abs/2612.45342v1",
+  "summary": "Long-context modeling is a core capability of large language models. Continued pretraining on long-context data is a standard approach for extending model context windows. Effective long-context extension requires data with strong long-range dependencies, but simply increasing the length of training sequences does not reliably improve long-context capabilities. In this work, we introduce the Frequ",
+  "date": "2026-12-28T18:43:22+00:00"
+ },
+ {
+  "source": "arXiv vidéo",
+  "family": "Open source et recherche",
+  "title": "VAMANA4D: Compact 4D Gaussian Splatting from Casual Videos",
+  "url": "https://arxiv.org/abs/2612.45341v1",
+  "summary": "We present VAMANA4D, a feed-forward 4D Gaussian splatting method that converts an unposed casual video into a compact representation averaging 4.3MB (16Mbps). Existing methods face a trade-off. Per-scene optimization produces high-quality results but takes several minutes to hours, while feed-forward methods are fast but produce large representations that are difficult to store and stream. To brid",
+  "date": "2026-12-28T18:40:53+00:00"
+ },
+ {
+  "source": "arXiv agents",
+  "family": "Open source et recherche",
+  "title": "When a Phonological Deficit Becomes Dyslexia: Grain Size as Cost Minimization Across Orthographies",
+  "url": "https://arxiv.org/abs/2612.45337v1",
+  "summary": "The same phonological deficit may lead to dyslexia in one writing system but not another. The granularity-and-transparency hypothesis predicts this from the size of written units and how consistently they map to sounds. We formalize this account as a cost readers minimize by choosing a grain size, the unit size used to pronounce every word. A grain's cost adds three parts: uncertainty about pronun",
+  "date": "2026-12-28T18:37:24+00:00"
+ },
+ {
+  "source": "arXiv agents",
+  "family": "Open source et recherche",
+  "title": "Mean-field feedback control on N-agent swarms: long-time local stabilization guarantees",
+  "url": "https://arxiv.org/abs/2612.45336v1",
+  "summary": "Mean-field control defines a control law for large populations by considering the continuum model. In practice, however, only the agents are observed, whereas the law designed on this model uses their density. We study how to implement the control law for noisy interacting agents on a periodic domain whose mean-field limit is a Wasserstein gradient flow, using a finite-rank feedback control that l",
+  "date": "2026-12-28T18:36:19+00:00"
+ },
+ {
+  "source": "arXiv agents",
+  "family": "Open source et recherche",
+  "title": "AcceleGrad#: Adaptive Geometry-Aware Acceleration",
+  "url": "https://arxiv.org/abs/2612.45328v1",
+  "summary": "Modern neural-network optimizers occupy a three-way design space: online adaptivity, architecture-aware geometry, and acceleration. We introduce AcceleGrad#, an accelerated linear-coupling template that couples an adaptive anchor with a norm-induced sharp, mirror, or linear-minimization geometry branch. The scalar-anchor specialization recovers the accelerated $O(1/K^2)$ rate for smooth convex obj",
+  "date": "2026-12-28T18:34:09+00:00"
+ },
+ {
+  "source": "arXiv agents",
+  "family": "Open source et recherche",
+  "title": "Nearly Minimax Optimal Reinforcement Learning for Two-Player Zero-Sum Linear Markov Games",
+  "url": "https://arxiv.org/abs/2612.45316v1",
+  "summary": "We study online reinforcement learning in episodic two-player zero-sum Markov games with linear function approximation, where the transition kernel and the reward function are linear in a known $d$-dimensional feature map. For $K$ episodes of horizon $H$, the best known computationally efficient algorithm has $\\tilde{O}(d^{3/2}H^2\\sqrt{K})$ regret, which is a factor of $\\sqrt{dH}$ larger than the ",
+  "date": "2026-12-28T18:27:41+00:00"
+ },
+ {
+  "source": "arXiv agents",
+  "family": "Open source et recherche",
+  "title": "Don't Let the Agent Choose the Evidence: AgentBounds for Preventing Out-of-Scope Actions",
+  "url": "https://arxiv.org/abs/2612.45306v1",
+  "summary": "LLM agents may execute out-of-scope actions: tool calls permitted at the capability level but violating task-specific authorization constraints, whether induced by adversarial manipulation or spontaneous overreach. Policy guards may rely on evidence selected by the agent itself. When this evidence is incomplete or selectively surfaced, even correctly specified enforcement logic may permit unauthor",
+  "date": "2026-12-28T18:23:32+00:00"
+ },
+ {
+  "source": "arXiv agents",
+  "family": "Open source et recherche",
+  "title": "Q-PAIR: Questions as Predictions for Acquiring and Integrating Relational Evidence in Symbolic World Models",
+  "url": "https://arxiv.org/abs/2612.45303v1",
+  "summary": "In multi-hop question answering, an agent must combine facts from different passages to answer a user's question. As the agent builds a world model from these passages, its predictions can influence which facts it records. Greater agreement between predictions and recorded facts may therefore reflect better anticipation or more selective evidence acquisition. We introduce Q-PAIR, a framework for l",
+  "date": "2026-12-28T18:23:00+00:00"
+ },
+ {
+  "source": "arXiv agents",
+  "family": "Open source et recherche",
+  "title": "OMNIVIA Technical Report",
+  "url": "https://arxiv.org/abs/2612.45296v1",
+  "summary": "We present OMNIVIA, the first open-source Russian omni-modal system for real-time full-duplex dialogue. The system is built on a tandem architecture combining an external language model, Thinker, with a 3B-parameter full-duplex speech model, Talker. While Thinker prepares a response, analyzes a video stream, or invokes external tools, Talker continues interacting with the user. Talker can simultan",
+  "date": "2026-12-28T18:17:57+00:00"
+ },
+ {
+  "source": "OpenAI Codex",
+  "family": "Agents, code et automatisation",
+  "title": "openai/codex 0.181.0-alpha.34",
+  "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.34",
+  "summary": "Release 0.181.0-alpha.34",
+  "date": "2026-12-28T18:03:38+00:00"
+ },
+ {
+  "source": "arXiv vidéo",
+  "family": "Open source et recherche",
+  "title": "Secondtake: 20-fold compression of calcium and voltage imaging, judged against a second recording of the same activity",
+  "url": "https://arxiv.org/abs/2612.45252v1",
+  "summary": "Calcium and voltage imaging recordings are costly to store, and lossy files can be much smaller but may change which cells an analysis finds. Here we present a benchmark of 48 public recordings from 12 labs and a fair rule, which accepts a decoded movie when Suite2p and CaImAn find it no further from the original than a simulated second recording of the same activity. A lossy store that keeps ever",
+  "date": "2026-12-28T17:53:13+00:00"
+ },
+ {
+  "source": "arXiv vidéo",
+  "family": "Open source et recherche",
+  "title": "Benchmarking Zero-Shot RGB-Thermal Visual Grounding with Multimodal Large Language Models",
+  "url": "https://arxiv.org/abs/2612.45206v1",
+  "summary": "Recently, the research community has introduced RGB-Thermal (RGB-T) visual grounding to extend language-based referring expression comprehension across visible and thermal imagery. By combining complementary appearance and thermal cues, this task supports language-guided perception under challenging illumination and environmental conditions. Advances in multimodal large language models (MLLMs) hav",
+  "date": "2026-12-28T17:34:38+00:00"
+ },
+ {
+  "source": "arXiv vidéo",
+  "family": "Open source et recherche",
+  "title": "Pre-training, Learning Rate and Annotation Budget in Amodal Instance Segmentation: A Controlled Study on Apples and Broccoli",
+  "url": "https://arxiv.org/abs/2612.45179v1",
+  "summary": "Amodal instance segmentation predicts the complete outline of an object, including the part hidden behind another, which fruit sizing needs and ordinary segmentation does not give. Obtaining it is usually assumed to require pre-training on an amodal corpus. We earlier reported that pre-training on urban driving scenes (KINS) lets AISFormer match the published ORCNN apple baseline from 43.4% of the",
+  "date": "2026-12-28T17:19:11+00:00"
+ },
+ {
+  "source": "arXiv vidéo",
+  "family": "Open source et recherche",
+  "title": "SuperVISOR: Visibility-Masked Pose-Heatmap Pretraining for Isolated ASL Recognition",
+  "url": "https://arxiv.org/abs/2612.45140v1",
+  "summary": "Isolated sign language recognition (ISLR) maps a single-sign video to a closed-vocabulary gloss. Strong RGB recognisers rely on web corpora of hundreds to thousands of hours, motivating skeleton inputs. We show that far less pretraining suffices for an RGB-only model with a carefully designed loss. Our baseline, VISOR (VIdeo ISOlated-sign Recogniser), is a Hiera-B video transformer fine-tuned from",
+  "date": "2026-12-28T16:54:25+00:00"
+ },
+ {
+  "source": "arXiv vidéo",
+  "family": "Open source et recherche",
+  "title": "Code2Pref: Visual Code as an Interface for Constructing Multimodal Preference",
+  "url": "https://arxiv.org/abs/2612.45136v1",
+  "summary": "Reward models are essential for evaluating and aligning visual generative models, and their reliability is largely determined by the preference data used to train them. Human preference datasets are costly to collect and typically rely on post-hoc comparisons of sampled images, which provide limited supervision on specific failure modes. Meanwhile, recent methods that extract rubrics or synthesize",
+  "date": "2026-12-28T16:49:40+00:00"
+ },
+ {
+  "source": "arXiv vidéo",
+  "family": "Open source et recherche",
+  "title": "S$^2$Ctrl: Speculative Steering for Non-Blocking VLA Control",
+  "url": "https://arxiv.org/abs/2612.45130v1",
+  "summary": "General-purpose vision-language models (VLMs) offer strong semantic understanding and reasoning, yet their high inference latency and potential for harmful interventions limit their deployment in real-time robot control. We introduce S$^2$Ctrl, a speculative steering framework for non-blocking vision-language-action (VLA) control. While the VLA continuously executes actions, S$^2$Ctrl employs an i",
+  "date": "2026-12-28T16:42:32+00:00"
+ },
+ {
+  "source": "arXiv vidéo",
+  "family": "Open source et recherche",
+  "title": "LoL-GPT: A Knowledge-Driven MLLM Framework for Teamfight Detection and Tactical Analysis in League of Legends",
+  "url": "https://arxiv.org/abs/2612.45128v1",
+  "summary": "Teamfights are a central aspect of League of Legends (LoL), governing coordinated engagements between teams and often determining match outcomes. Although Multimodal Large Language Models (MLLMs) have achieved strong performance in general video understanding, they lack the domain-specific knowledge required to model the complex interactions underlying competitive gameplay, limiting their usefulne",
+  "date": "2026-12-28T16:42:19+00:00"
+ },
+ {
+  "source": "Blackmagic (Google News)",
+  "family": "Montage, motion et broadcast",
+  "title": "Blackmagic Camera 10.4 improves IP workflows on three Studio Cameras - PTTL.gr",
+  "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1uaGwyWGh2WXdxXzF6ZEJGNFpvblNyX0piQzdTWndJVHo2ZXZBVTlzWkZwR1dGTWNHTVN0dWV5RVBUQnI1U2hnYUt5eDY4MDRxdmJEQUtSTm9zT3dOS2E4WVVkV0FTZHh0YmZDMg?oc=5",
+  "summary": "Blackmagic Camera 10.4 improves IP workflows on three Studio Cameras PTTL.gr",
+  "date": "2026-12-28T16:17:52+00:00"
+ },
+ {
+  "source": "arXiv vidéo",
+  "family": "Open source et recherche",
+  "title": "ST-JEPA: JEPA-Enhanced Temporal Scene-Trajectory Representation Learning for End-to-End Autonomous Driving",
+  "url": "https://arxiv.org/abs/2612.45081v1",
+  "summary": "End-to-end autonomous driving requires compact representations that preserve planning-relevant spatial and temporal context. Recent ViT-based E2E planners often introduce trajectory queries only after visual feature extraction, which limits the interaction between planning intent and visual representation learning during encoding. In compact-token variants, scene tokens typically receive auxiliary",
+  "date": "2026-12-28T16:08:21+00:00"
+ },
+ {
+  "source": "Google AI blog",
+  "family": "Modèles et labos",
+  "title": "6 ways to stick to your 2027 resolutions with Search",
+  "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+  "summary": "Animation with varying color backgrounds and \"2027\". Instead of the 0 there are different products, one at a time, and a Google search bar over each product",
+  "date": "2026-12-28T16:00:00+00:00"
+ },
+ {
+  "source": "arXiv vidéo",
+  "family": "Open source et recherche",
+  "title": "T3ssera: Generative Low-Poly Semantic Scene Reconstruction from Images",
+  "url": "https://arxiv.org/abs/2612.45052v1",
+  "summary": "We aim to reconstruct scene-scale low-poly meshes with semantics from posed multi-view images. Existing low-poly mesh generators take a point cloud or a single image of an object, and extending them to multi-view scenes requires multi-stage pipelines or slow mesh extraction. Labeling the generated meshes with existing 2D or 3D segmentation methods can accumulate errors, since the labels may not fo",
+  "date": "2026-12-28T15:54:12+00:00"
+ },
+ {
+  "source": "NDI (Google News)",
+  "family": "Montage, motion et broadcast",
+  "title": "“Read to comprehend.” Meanwhile you perfectly comprehended their silly take. - Substack",
+  "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1sQnAzR2NQMDctZllpakZkU2t2QWR0QmJTeHNjVnI1T1FsMVpZckxSdjlKUTYyRURqNkc3RW5KUm80eE5fRTFwcHd0VnhPTDFxNlZDdGlaUnRBZUk?oc=5",
+  "summary": "“Read to comprehend.” Meanwhile you perfectly comprehended their silly take. Substack",
+  "date": "2026-12-28T15:36:46+00:00"
+ },
+ {
+  "source": "arXiv vidéo",
+  "family": "Open source et recherche",
+  "title": "Trainable Symmetric Stochastic Denoisers for Convergent Image Reconstruction",
+  "url": "https://arxiv.org/abs/2612.45010v1",
+  "summary": "Deep denoisers can deliver high-quality reconstructions in iterative imaging methods, but establishing convergence of the resulting iterations remains challenging. Such guarantees typically require global properties such as nonexpansiveness, which are difficult to enforce for nonlinear denoisers. Linear denoisers offer a more tractable alternative, as their spectral properties can be analyzed and ",
+  "date": "2026-12-28T15:29:23+00:00"
+ },
+ {
+  "source": "arXiv vidéo",
+  "family": "Open source et recherche",
+  "title": "Learning to Drive from the Future, Planning Trajectories in One Forward Pass",
+  "url": "https://arxiv.org/abs/2612.45006v1",
+  "summary": "World-action models (WAMs) enrich autonomous-driving policies with future-state supervision, yet it remains unclear which future representations best support action learning and whether their benefits require future rollout or iterative action generation. We introduce JEWAM, a Joint-Embedding World-Action Model for joint future-state and action learning, and use this framework to evaluate differen",
+  "date": "2026-12-28T15:25:48+00:00"
+ },
+ {
+  "source": "The Verge IA",
+  "family": "Business, prix et régulation",
+  "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+  "summary": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes that the new legislation is \"misguided\" and will do \"serious damage to our relationship with China.\" […]",
+  "date": "2026-12-28T15:13:10+00:00"
+ },
+ {
+  "source": "Blackmagic (Google News)",
+  "family": "Montage, motion et broadcast",
+  "title": "Three children die from diarrhea at health facility in Twic - The Radio Community",
+  "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQQVVHWmwyZzlWUlZVOV9fWkMycUhVTnVzZG5zVVg2eVF2UlMtNkVNOEZER3kxVzI2YVUySnpyS21BcWNIVGF5WjZnZk5qaEdOUjJBOElLb2tHLUFWc1VKeEZkX3VRbEZId2x5RWlNaWNiSzFQank3UEFtU1ZPVVpQTDRHLVNqSmhxTDZ2VjZOS01XeFRYbVYzdTdB?oc=5",
+  "summary": "Three children die from diarrhea at health facility in Twic The Radio Community",
+  "date": "2026-12-28T15:07:01+00:00"
+ },
+ {
+  "source": "Latent Space",
+  "family": "Agents, code et automatisation",
+  "title": "AI Media in 2026: The Rise of AI Entertainment and Interactive Worlds",
+  "url": "https://latent.space/p/ai-media-2026/",
+  "summary": "In 2026, AI songs went viral and AI microdramas topped viewing charts, while video models generated worlds you can explore in real time.",
+  "date": "2026-12-28T15:00:00+00:00"
+ },
+ {
+  "source": "Blackmagic (Google News)",
+  "family": "Montage, motion et broadcast",
+  "title": "Multitrack Switcher 1.1.0: Free automatic multicam editing in DaVinci Resolve - PTTL.gr",
+  "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1zZmVORHhXUkJsY3dMS2RaQzVoR3dMRXlsODhEYUNScTZCZGhCUDE4RGg2OTlWMjg0SmhMdUlKUWZQYm9FZ3FRdUp2bXNDZkxpMkp6MkE0SWtlOGNSZEJqY0JUcHdRSVllU1c5ajhDTDI3NVk?oc=5",
+  "summary": "Multitrack Switcher 1.1.0: Free automatic multicam editing in DaVinci Resolve PTTL.gr",
+  "date": "2026-12-28T14:07:53+00:00"
+ },
+ {
+  "source": "Ars Technica IA",
+  "family": "Business, prix et régulation",
+  "title": "2026 was the year that AI changed security forever",
+  "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+  "summary": "The good, the bad, and the hype of AI's role in today's security regimens.",
+  "date": "2026-12-28T13:00:38+00:00"
+ },
+ {
+  "source": "The Verge IA",
+  "family": "Business, prix et régulation",
+  "title": "I’m ready to hand my inbox over to AI",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+  "summary": "I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I unsubscribe from a list, and then somehow I'm signed right back up. Managing an inbox is a chore that's rarely worth the effort. But I think the time is near […]",
+  "date": "2026-12-28T13:00:00+00:00"
+ },
+ {
+  "source": "The Verge IA",
+  "family": "Business, prix et régulation",
+  "title": "The year AI broke our faith in the written world",
+  "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+  "summary": "AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers, in small literary journals you've never heard of, and magazines you have. Publishers are pulling books whose authors have been credibly accused of using AI; literary prizes are being awarded to stories likely generated, or perhaps assisted, by large language models. […]",
+  "date": "2026-12-28T12:30:00+00:00"
+ },
+ {
+  "source": "The Verge IA",
+  "family": "Business, prix et régulation",
+  "title": "The AI race to where?",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
+  "summary": "Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough. We hear so much about the great AI race - the wonderfully versatile excuse for everything from spending extraordinary sums of money on compute and unleashing torrents of slop to relaxing safety standards and accelerating the development […]",
+  "date": "2026-12-28T12:00:00+00:00"
+ }
+]
