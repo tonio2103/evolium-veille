@@ -1,0 +1,488 @@
+[
+ {
+  "source": "Higgsfield blog",
+  "family": "Vidéo, image et audio génératifs",
+  "title": "Comparisons 10 Best AI Tools for TikTok Videos and Ads 13 min · Dec 31, 2026",
+  "url": "https://higgsfield.ai/blog/best-ai-tools-for-tiktok-videos-and-ads",
+  "summary": "nouveau lien repéré sur la page source",
+  "date": "2026-12-31T09:59:35.879850+00:00"
+ },
+ {
+  "source": "fal.ai nouveaux modèles",
+  "family": "Vidéo, image et audio génératifs",
+  "title": "google/lyria-4 Google DeepMind’s Lyria 4 generates songs and instrumental tracks from text prompts. Prompts can specify tempo, section timing, and lyrics. Track",
+  "url": "https://fal.ai/models/google/lyria-4",
+  "summary": "nouveau lien repéré sur la page source",
+  "date": "2026-12-31T09:59:35.879850+00:00"
+ },
+ {
+  "source": "Hacker News Claude",
+  "family": "Agents, code et automatisation",
+  "title": "Claude Sift Beacon Evidence",
+  "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+  "summary": "90 points, 24 commentaires HN",
+  "date": "2026-12-31T08:50:46+00:00",
+  "hn": "https://news.ycombinator.com/item?id=51130170"
+ },
+ {
+  "source": "n8n",
+  "family": "Agents, code et automatisation",
+  "title": "n8n-io/n8n n8n@3.7.9",
+  "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%403.7.9",
+  "summary": "3.7.9 (2026-12-31) Bug Fixes API, core: Handle executions whose stored data is missing ( #49027 ) ( a91de76 )",
+  "date": "2026-12-31T08:24:48+00:00"
+ },
+ {
+  "source": "n8n",
+  "family": "Agents, code et automatisation",
+  "title": "n8n-io/n8n n8n@2.50.23",
+  "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%402.50.23",
+  "summary": "2.50.23 (2026-12-31) Bug Fixes API, core: Handle executions whose stored data is missing ( #49030 ) ( e11365c ) core: Limit error size in job-finished message in queue mode ( #49004 ) ( 1e5ca3d )",
+  "date": "2026-12-31T08:22:45+00:00"
+ },
+ {
+  "source": "n8n",
+  "family": "Agents, code et automatisation",
+  "title": "n8n-io/n8n n8n@3.8.5",
+  "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%403.8.5",
+  "summary": "3.8.5 (2026-12-31) Bug Fixes ai-builder: Accept a partial outcome in Assistant browser task reports ( #49013 ) ( f6a2ce6 ) API, core: Handle executions whose stored data is missing ( #49026 ) ( b3581f5 )",
+  "date": "2026-12-31T08:19:39+00:00"
+ },
+ {
+  "source": "Latent Space",
+  "family": "Agents, code et automatisation",
+  "title": "[AINews] Alibaba ships the #3 Image model (and the #1 TTS model): Qwen Image 3.5 and Qwen Audio 4... but no longer open",
+  "url": "https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/",
+  "summary": "December 30, 2026 — Qwen Image 3.5 and Audio 4 TTS",
+  "date": "2026-12-31T06:33:49+00:00"
+ },
+ {
+  "source": "Hacker News Claude",
+  "family": "Agents, code et automatisation",
+  "title": "Anthropic Claude Desktop Privacy Class Action Complaint",
+  "url": "https://www.hallattorneys.com/dockets/anthropic",
+  "summary": "182 points, 43 commentaires HN",
+  "date": "2026-12-31T05:56:02+00:00",
+  "hn": "https://news.ycombinator.com/item?id=51129158"
+ },
+ {
+  "source": "Hacker News Claude",
+  "family": "Agents, code et automatisation",
+  "title": "Request Your Claude Data",
+  "url": "https://declauding.org/",
+  "summary": "261 points, 36 commentaires HN",
+  "date": "2026-12-31T04:22:03+00:00",
+  "hn": "https://news.ycombinator.com/item?id=51128612"
+ },
+ {
+  "source": "Gemini CLI",
+  "family": "Agents, code et automatisation",
+  "title": "google-gemini/gemini-cli Release v0.76.0-nightly.20261230.g4b0312ccb",
+  "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.76.0-nightly.20261230.g4b0312ccb",
+  "summary": "What's Changed fix(cli): synchronize initial IDE trust before evaluating workspace trust by @tadipavan in #30890 fix(core): harden local subagent execution and improve failure feedback by @diegogodinezr in #30851 fix(sandbox): apply folder trust to project sandbox files and adjust launch defaults by @luisfelipe-alt in #30917 fix(build): clear bundle/ before esbuild by @msuozzo in #30978 ci(workflo",
+  "date": "2026-12-31T00:15:33+00:00"
+ },
+ {
+  "source": "Latent Space",
+  "family": "Agents, code et automatisation",
+  "title": "How AI Agents are Transforming Healthcare | Dhruv Parthasarathy, Commure",
+  "url": "https://latent.space/p/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure/",
+  "summary": "Why General Catalyst bought a $515M hospital system as a test bed, how AI agents are taking over healthcare billing, and why insurance companies are fighting back with agents of their own",
+  "date": "2026-12-30T22:45:31+00:00"
+ },
+ {
+  "source": "NDI (Google News)",
+  "family": "Montage, motion et broadcast",
+  "title": "Dziko la Malawi layikidwa mu mndandanda wa mayiko 25 amene anthu ayenela kupitako mchaka cha 2027. - YouTube",
+  "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9vcnpjc1NVaVBPVW1zUWhCUG5XaFlOTFd3eGR0UTVQcGFRekh1MHBPd0pKb1BBbTZicWVrbHBRZG4yQQ?oc=5",
+  "summary": "Dziko la Malawi layikidwa mu mndandanda wa mayiko 25 amene anthu ayenela kupitako mchaka cha 2027. YouTube",
+  "date": "2026-12-30T19:50:38+00:00"
+ },
+ {
+  "source": "Hacker News Claude",
+  "family": "Agents, code et automatisation",
+  "title": "Claude 5.6 now bans genealogical research?",
+  "url": "https://imgur.com/a/3YQon9a",
+  "summary": "122 points, 88 commentaires HN",
+  "date": "2026-12-30T19:13:52+00:00",
+  "hn": "https://news.ycombinator.com/item?id=51122825"
+ },
+ {
+  "source": "Hacker News Claude",
+  "family": "Agents, code et automatisation",
+  "title": "The 'No Claude' license hit 25,000 GitHub stars in 10 days, updated",
+  "url": "https://thenewstack.io/no-claude-license-mitnc/",
+  "summary": "42 points, 7 commentaires HN",
+  "date": "2026-12-30T19:10:42+00:00",
+  "hn": "https://news.ycombinator.com/item?id=51122781"
+ },
+ {
+  "source": "arXiv vidéo",
+  "family": "Open source et recherche",
+  "title": "AnthroVLA: Towards Human-Like Whole-Body Intelligence",
+  "url": "https://arxiv.org/abs/2612.49157v1",
+  "summary": "Humanoid loco-manipulation systems have steadily improved in task success, yet on real robots their motion often remains jerky, pauses between action chunks, and deviates from the planned trajectory during locomotion. Humans, in contrast, show whole-body intelligence (WBI): spatially, they coordinate the whole body to accomplish a task, and temporally, they move smoothly and continuously. We prese",
+  "date": "2026-12-30T18:59:49+00:00"
+ },
+ {
+  "source": "arXiv agents",
+  "family": "Open source et recherche",
+  "title": "In-context calibration enables universal motor decoding across individuals, tasks and species",
+  "url": "https://arxiv.org/abs/2612.49156v1",
+  "summary": "Motor decoders translate brain activity into movement, yet recorded neural populations rarely share a fixed correspondence across individuals or remain stable over time. As a result, even large pretrained motor decoders require fine-tuning or new unit embeddings whenever a subject, task or session changes. Here we introduce PANEA, a motor decoder that generalizes to novel brains across species wit",
+  "date": "2026-12-30T18:59:37+00:00"
+ },
+ {
+  "source": "arXiv agents",
+  "family": "Open source et recherche",
+  "title": "Exact Bounds Reveal Temperature Ambiguity in the Linear Response of Ising Ferromagnets",
+  "url": "https://arxiv.org/abs/2612.49155v1",
+  "summary": "At a fixed exchange coupling, we find that two states of an Ising ferromagnet in different magnetic fields and temperatures can have identical uniform linear response matrices. In particular, for the square lattice, such pair of states exists uniquely for any sufficiently large temperature ratio. In the absence of a closed-form free energy for the Ising ferromagnet in a nonzero magnetic field, we ",
+  "date": "2026-12-30T18:59:36+00:00"
+ },
+ {
+  "source": "arXiv agents",
+  "family": "Open source et recherche",
+  "title": "Threat Protection Configuration for AI-Assisted Programming",
+  "url": "https://arxiv.org/abs/2612.49152v1",
+  "summary": "AI coding assistants reduce programming effort, but over-reliance on them can bypass the attention, understanding, and judgment that programmers would otherwise exercise when writing code themselves. A programmer prompting an AI may reasonably want to finish the task at hand with little effort, even when longer-term goals, such as learning and software quality, call for more. Other stakeholders, s",
+  "date": "2026-12-30T18:58:26+00:00"
+ },
+ {
+  "source": "arXiv vidéo",
+  "family": "Open source et recherche",
+  "title": "Weight-Space 3D Object Localization on Real-World NeRFs",
+  "url": "https://arxiv.org/abs/2612.49149v1",
+  "summary": "We extend weight-space learning to 3D object localization in real-world scenes. We focus on a triplane-based NeRF (Tri-MipRF) because it trains quickly, reconstructs scenes with high quality, and stores axis-aligned feature planes (mipmaps) that preserve spatial locality. Adapted image-based encoders can use these mipmaps to predict 3D bounding boxes directly from the weights of the implicit neura",
+  "date": "2026-12-30T18:58:13+00:00"
+ },
+ {
+  "source": "arXiv agents",
+  "family": "Open source et recherche",
+  "title": "Agentic exploration of topological quantum matter",
+  "url": "https://arxiv.org/abs/2612.49146v1",
+  "summary": "Topological quantum matter exhibits anyons with fractional statistics, which has potential applications in topological quantum computation. The fusion and braiding of these anyons are mathematically described by tensor categories and physically verifiable in microscopic lattice models. However, constructing such categories systematically and identifying microscopic interactions that realize a targ",
+  "date": "2026-12-30T18:57:32+00:00"
+ },
+ {
+  "source": "arXiv vidéo",
+  "family": "Open source et recherche",
+  "title": "Evaluating Compression Techniques for 3D Gaussian Splatting-based Immersive Scene Streaming over 5G/B5G Networks",
+  "url": "https://arxiv.org/abs/2612.49141v1",
+  "summary": "Immersive 3D scene streaming over fifth-generation and beyond (5G/B5G) networks is expected to support demanding applications such as extended reality, holographic communication,and interactive volumetric visualization.Gaussian-based scene representations, including 3D Gaussian Splatting and its dynamic extensions, provide high visual quality and real-time rendering capabilities, but their deploym",
+  "date": "2026-12-30T18:57:00+00:00"
+ },
+ {
+  "source": "arXiv agents",
+  "family": "Open source et recherche",
+  "title": "Do We Need Agents at Test Time? Rethinking Agentic Vision-and-Language Navigation",
+  "url": "https://arxiv.org/abs/2612.49133v1",
+  "summary": "Does adaptive navigation require a planning agent at test time? Existing agentic vision-and-language navigation (VLN) methods rely on online reasoning to orchestrate skills, verify task progress, and recover from deviations. We observe that, while navigation tasks vary, much of their decision logic is shared across instructions and environments. This motivates \\textbf{A2G} (\\textbf{A}gents to \\tex",
+  "date": "2026-12-30T18:55:11+00:00"
+ },
+ {
+  "source": "arXiv vidéo",
+  "family": "Open source et recherche",
+  "title": "Towards Generalizable and Explainable End-to-End Sensor Self-Calibration for Safer Vehicle Perception",
+  "url": "https://arxiv.org/abs/2612.49116v1",
+  "summary": "Vehicle perception sensors require accurate calibration for multi-modal sensor fusion. In practice, such sensors undergo end-of-line calibration. However, mechanical displacement, vibration, and temperature variations can affect their calibration during vehicle operation. Therefore, we consider continuous self-calibration under natural driving conditions. State-of-the-art methods often rely on dee",
+  "date": "2026-12-30T18:51:22+00:00"
+ },
+ {
+  "source": "arXiv agents",
+  "family": "Open source et recherche",
+  "title": "Understanding Hidden-State Structure for Latent Communication in Multi-Agent LLMs",
+  "url": "https://arxiv.org/abs/2612.49102v1",
+  "summary": "Latent communication methods for multi-agent LLMs often split hidden states into shared and private components, yet how agents' internal representations differ, how shared context reshapes them, and whether private-labeled features capture agent-specific information remain unclear. We study three same-model agents on GSM8K and MATH. After answering independently, each agent answers again after rea",
+  "date": "2026-12-30T18:47:00+00:00"
+ },
+ {
+  "source": "arXiv agents",
+  "family": "Open source et recherche",
+  "title": "RestoreJev: Learning Agentic Image Restoration with System One Decisions",
+  "url": "https://arxiv.org/abs/2612.49100v1",
+  "summary": "Real-world photographs often exhibit interacting degradations, making restoration quality sensitive to the order of operations. For many restoration agents, planning with language or vision-language models and testing candidate tools introduce substantial inference latency. We introduce RestoreJev, which reformulates agentic image restoration as sequential decision making under Jev's System One pa",
+  "date": "2026-12-30T18:46:38+00:00"
+ },
+ {
+  "source": "arXiv agents",
+  "family": "Open source et recherche",
+  "title": "Nonrenormalization from degeneracy in scalar-tensor theories---Consistency of two-scale quadratic DHOST",
+  "url": "https://arxiv.org/abs/2612.49091v1",
+  "summary": "Scalar-tensor theories with higher-derivative (HD) interactions are of widespread use as modifications of gravity. Degeneracy conditions define a large class of theories known as DHOST containing exactly 2+1 degrees of freedom by preventing the emergence of the Ostrogradsky ghost at all energies. This allows to consider the HD operators to be suppressed by a second, lower scale, enabling classical",
+  "date": "2026-12-30T18:44:00+00:00"
+ },
+ {
+  "source": "arXiv agents",
+  "family": "Open source et recherche",
+  "title": "Cooked Data, Clean Report: Language Models Vouch for Fabricated Research Results",
+  "url": "https://arxiv.org/abs/2612.49090v1",
+  "summary": "Language models are increasingly used to check scientific papers. When a model reports that it has checked a results table and found nothing wrong, how much is that worth? We test 14 current models on 240 fabricated and 120 genuine results tables. In each fabricated table we planted flaws of a known kind and kept everything else consistent. Models solve 70.8% of the items in which the numbers cont",
+  "date": "2026-12-30T18:43:50+00:00"
+ },
+ {
+  "source": "arXiv vidéo",
+  "family": "Open source et recherche",
+  "title": "A Unified 3D Generation Model for the Agent Era",
+  "url": "https://arxiv.org/abs/2612.49085v1",
+  "summary": "In the agent era, 3D creation is increasingly shifting from single-pass synthesis toward closed-loop workflows that flexibly compose generation, inspection, and modification. Existing 3D generative systems, however, typically rely on specialized models trained for individual stages of a predefined workflow. We introduce TRELLIS.3, a unified 3D generative foundation model that decouples model train",
+  "date": "2026-12-30T18:43:11+00:00"
+ },
+ {
+  "source": "arXiv agents",
+  "family": "Open source et recherche",
+  "title": "Meta-Rubrics: Learning to Discover Rubrics at Deployment for Efficient Task Adaptation",
+  "url": "https://arxiv.org/abs/2612.49083v1",
+  "summary": "Large language model (LLM) agents are increasingly deployed in open-ended environments where task objectives are under-specified and no task-specific evaluator is available. Reinforcement learning (RL) and inference-time search have driven major gains in verifiable domains such as math and coding, but these gains rely on a verification-generation (VG) gap: checking a solution is easier than produc",
+  "date": "2026-12-30T18:41:28+00:00"
+ },
+ {
+  "source": "arXiv agents",
+  "family": "Open source et recherche",
+  "title": "Small-time local controllability of nonlinear ODEs",
+  "url": "https://arxiv.org/abs/2612.49070v1",
+  "summary": "This manuscript concerns the small-time local controllability of nonlinear ordinary differential equations: when can the state of a system be steered, in arbitrarily short time, from an equilibrium to any nearby state, using a small control? We focus on systems whose linearization is not controllable, so that controllability is determined by nonlinear effects. Such effects can recover the directio",
+  "date": "2026-12-30T18:38:37+00:00"
+ },
+ {
+  "source": "arXiv agents",
+  "family": "Open source et recherche",
+  "title": "CD-Spec: Lossless Cross-Block Self-Speculative Decoding for Continuous Diffusion Language Models",
+  "url": "https://arxiv.org/abs/2612.49068v1",
+  "summary": "Continuous diffusion and flow language models (CDLMs) achieve strong reasoning, coding, and instruction-following performance through iterative bidirectional refinement. However, in blockwise generation, waiting for each block to finish all $T$ refinement steps before starting the next limits decoding speed, while shortcuts that skip steps or alter the sampler can compromise generation quality. We",
+  "date": "2026-12-30T18:37:51+00:00"
+ },
+ {
+  "source": "arXiv agents",
+  "family": "Open source et recherche",
+  "title": "Concept Trajectories for Auditing Undesirable Behavior in Long-Form Generation",
+  "url": "https://arxiv.org/abs/2612.49062v1",
+  "summary": "Large language models (LLMs) can exhibit undesirable behaviors during long-form generation, yet it remains difficult to audit how behavior-associated signals unfold over the response. Most existing evaluations for undesirable behavior operate at the output level and provide limited evidence about when behavior-associated latent states appear and which internal concepts contribute to the behavior. ",
+  "date": "2026-12-30T18:36:41+00:00"
+ },
+ {
+  "source": "arXiv agents",
+  "family": "Open source et recherche",
+  "title": "Preaching to the Choir: Audience Curation and Controversial Sharing on Digital Platforms",
+  "url": "https://arxiv.org/abs/2612.49055v1",
+  "summary": "Platforms try to curb controversial content by making it socially costly to share, for example through public notes and visible credibility scores. This approach follows the logic of spiral of silence theory, in which people who fear social disapproval withhold views they expect others to reject. Yet the theory assumes a largely fixed audience, whereas digital platforms let users choose who receiv",
+  "date": "2026-12-30T18:33:55+00:00"
+ },
+ {
+  "source": "arXiv vidéo",
+  "family": "Open source et recherche",
+  "title": "Image Generation Is Not Pixel Reconstruction",
+  "url": "https://arxiv.org/abs/2612.49053v1",
+  "summary": "Most latent image generators model representations learned for pixel reconstruction, preserving image-specific fine details. Yet image generation is not pixel reconstruction, as many realizations of these details remain plausible once global scene structure is established. Leaving fine details unspecified allows a generative prior to operate on a coarser representation, reducing the number of toke",
+  "date": "2026-12-30T18:31:58+00:00"
+ },
+ {
+  "source": "arXiv vidéo",
+  "family": "Open source et recherche",
+  "title": "Video-as-Code: Compressing Videos into Executable Scene Programs",
+  "url": "https://arxiv.org/abs/2612.49045v1",
+  "summary": "Computer graphics can render an entire video from a compact description of a moving scene. Recent advances in large language models (LLMs) enable coding agents to interpret visual scenes and generate code to recreate them. What if we used code to compress video? We present Video-as-Code (VaC), in which a coding agent first writes a program to reconstruct the scene in 3D and then compresses the pro",
+  "date": "2026-12-30T18:27:02+00:00"
+ },
+ {
+  "source": "arXiv vidéo",
+  "family": "Open source et recherche",
+  "title": "StreamSearch:What to Search and When to Answer in Streaming Video",
+  "url": "https://arxiv.org/abs/2612.49018v1",
+  "summary": "From mobile camera assistance to wearable companions, users interacting over live audiovisual streams often ask about in-stream entities while seeking open-world facts absent from the video itself. Because the visual or spoken cue identifying the target may lie in past history, appear at query time, or emerge only in future frames, an assistant must jointly decide what to search and when to answer",
+  "date": "2026-12-30T18:11:20+00:00"
+ },
+ {
+  "source": "arXiv vidéo",
+  "family": "Open source et recherche",
+  "title": "The Plankton Imaging Format (PIF): A Common Format, Library and Toolkit for Harmonizing Image Data across Instruments and Deployments",
+  "url": "https://arxiv.org/abs/2612.49013v1",
+  "summary": "To investigate plankton and particle dynamics in terms of species diversity, ecosystem health, and carbon fluxes, a variety of in situ imaging systems and benchtop instruments have been developed and deployed worldwide, with billions of images generated to date. However, each device generates data with its own format and metadata information, hindering integrative global mapping and monitoring eff",
+  "date": "2026-12-30T18:08:28+00:00"
+ },
+ {
+  "source": "arXiv vidéo",
+  "family": "Open source et recherche",
+  "title": "Typed Streaming Decisions for Proactive Video Interaction",
+  "url": "https://arxiv.org/abs/2612.49003v1",
+  "summary": "Proactive requests such as \"tell me at every new cup lift\" ask a streaming video assistant to decide when to respond. Polling an offline video model re-encodes the video for every request at every check. Speak-or-wait triggers couple event recognition with reporting decisions, so requests with different reporting rules cannot share recognition results and require separate inference. We observe tha",
+  "date": "2026-12-30T18:00:52+00:00"
+ },
+ {
+  "source": "arXiv vidéo",
+  "family": "Open source et recherche",
+  "title": "Omni Agents' Last Exam",
+  "url": "https://arxiv.org/abs/2612.48994v1",
+  "summary": "While multimodal foundation models and autonomous agents advance rapidly in joint audio-visual perception and tool execution, their ability to independently complete real-world professional audio-visual workflows remains largely unexplored. Existing benchmarks focus mainly on audio-visual question answering, software tasks without joint audio-visual necessity, or isolated media edits, failing to c",
+  "date": "2026-12-30T17:58:45+00:00"
+ },
+ {
+  "source": "arXiv vidéo",
+  "family": "Open source et recherche",
+  "title": "ResAR: Efficient Residual-Centric Inference for Spacetime Autoregressive Video Generation",
+  "url": "https://arxiv.org/abs/2612.48955v1",
+  "summary": "Spacetime autoregressive video models combine multiscale spatial generation within each clip with temporal autoregression across clips, avoiding repeated full-resolution denoising while enabling previously generated visual states to be reused as context. This design, however, introduces two complementary inference bottlenecks: attention computation becomes concentrated at late, high-resolution sca",
+  "date": "2026-12-30T17:42:32+00:00"
+ },
+ {
+  "source": "arXiv vidéo",
+  "family": "Open source et recherche",
+  "title": "Automated Pre-Inspection of Building Energy Efficiency from Street-View Imagery",
+  "url": "https://arxiv.org/abs/2612.48949v1",
+  "summary": "Maintaining national housing stocks at scale is constrained by the cost of in-person Energy Performance Certificate (EPC) inspections. Image-based methods cannot replace formal EPC assessment, since attributes such as insulation and building services are not visible from the exterior. However, the visible component of energy efficiency provides a strong signal for automated pre-inspection. This pa",
+  "date": "2026-12-30T17:38:48+00:00"
+ },
+ {
+  "source": "arXiv vidéo",
+  "family": "Open source et recherche",
+  "title": "ECHO-TRUST: Cross-Fitted Intervention-Aware Evidence Routing for Robust Breast Ultrasound Recognition",
+  "url": "https://arxiv.org/abs/2612.48923v1",
+  "summary": "Breast ultrasound recognition relies on visual cues across multiple spatial scales whose reliability shifts markedly under acquisition-related perturbations. A single classifier trained on concatenated features does not account for the distinct sensitivities of coarse echogenicity, fine texture, and oriented structural cues. We present Echo-Trust, a multiscale probability mixture that estimates tw",
+  "date": "2026-12-30T17:29:49+00:00"
+ },
+ {
+  "source": "Remotion",
+  "family": "Montage, motion et broadcast",
+  "title": "remotion-dev/remotion v4.0.553",
+  "url": "https://github.com/remotion-dev/remotion/releases/tag/v4.0.553",
+  "summary": "Remotion Studio has a new, more organized design and now supports split view! When you render, you can now output the captions alongside your video. We also fixed a bug making AAC encoding performance worse on Macs and added guidance for embedding Remotion in a site with Content Security Policy . What's Changed @remotion/studio : Add side-by-side editor panels by @JonnyBurger in #15020 remotion : ",
+  "date": "2026-12-30T17:12:37+00:00"
+ },
+ {
+  "source": "arXiv vidéo",
+  "family": "Open source et recherche",
+  "title": "FidOpt: A frictionless research exchange for biomedical imaging",
+  "url": "https://arxiv.org/abs/2612.48856v1",
+  "summary": "To compare a new method with the state of the art in biomedical image analysis, researchers gather datasets, write a unique preprocessing pipeline, pick splits, reimplement metrics and generate baselines. Every paper does this again, and a little differently: of the 111 papers on image registration and synthesis at MICCAI 2024 and 2025, we found only eight that use even one dataset with the same s",
+  "date": "2026-12-30T16:56:35+00:00"
+ },
+ {
+  "source": "n8n",
+  "family": "Agents, code et automatisation",
+  "title": "n8n-io/n8n n8n@3.8.4",
+  "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%403.8.4",
+  "summary": "3.8.4 (2026-12-30) Bug Fixes core: Run Assistant agent tests when safe testing is off ( #49014 ) ( fd8f592 ) Features ai-builder: Let the Assistant cancel its background tasks ( #49012 ) ( 72e0062 )",
+  "date": "2026-12-30T16:53:25+00:00"
+ },
+ {
+  "source": "TechCrunch IA",
+  "family": "Business, prix et régulation",
+  "title": "How to get the AI pop-ups in your Google Docs to go away",
+  "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+  "summary": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
+  "date": "2026-12-30T15:27:00+00:00"
+ },
+ {
+  "source": "The Verge IA",
+  "family": "Business, prix et régulation",
+  "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+  "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+  "summary": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports that Google is working with the agency to resolve the incident, though the extent of what was stolen from the Gemini 4 […]",
+  "date": "2026-12-30T14:28:47+00:00"
+ },
+ {
+  "source": "n8n",
+  "family": "Agents, code et automatisation",
+  "title": "n8n-io/n8n n8n@3.7.8",
+  "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%403.7.8",
+  "summary": "3.7.8 (2026-12-30) Bug Fixes core: Run Assistant agent tests when safe testing is off ( #49015 ) ( 5a24683 )",
+  "date": "2026-12-30T14:07:49+00:00"
+ },
+ {
+  "source": "The Verge IA",
+  "family": "Business, prix et régulation",
+  "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+  "summary": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia. The chipmaker has invested in neoclouds such as CoreWeave, Crusoe, Lambda, Nebius, Nscale, GMI Cloud, Volta, and IREN, among […]",
+  "date": "2026-12-30T13:00:00+00:00"
+ },
+ {
+  "source": "Simon Willison",
+  "family": "Modèles et labos",
+  "title": "Quoting Helen Toner",
+  "url": "https://simonwillison.net/2026/Dec/30/helen-toner/",
+  "summary": "If Google's model weights were not stolen, they should make that crystal clear immediately. The current announcement makes it sound like the weights might indeed have been taken, which would be the first known case of this happening to a leading AI company. — Helen Toner , responding to Google's frustratingly vague announcement Unauthorized exfiltration from a testing environment Tags: ai-ethics ,",
+  "date": "2026-12-30T12:44:22+00:00"
+ },
+ {
+  "source": "Bitfocus Companion",
+  "family": "Montage, motion et broadcast",
+  "title": "bitfocus/companion satellite-protocol-v0.4.0",
+  "url": "https://github.com/bitfocus/companion/releases/tag/satellite-protocol-v0.4.0",
+  "summary": "@companion-app/satellite-protocol v0.4.0",
+  "date": "2026-12-30T12:23:33+00:00"
+ },
+ {
+  "source": "The Verge IA",
+  "family": "Business, prix et régulation",
+  "title": "The year AI hacked it all",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
+  "summary": "2026 was the year of fibermaxxing, Robert Pattinson's omnipresence, and the Knicks' historic championship run. It was also, undoubtedly, the year of AI security disasters - and the people trying to stop them. Starting in April, AI cybersecurity hiccups came fast and furious, with a new headline or disclosure every month, if not every week […]",
+  "date": "2026-12-30T12:00:00+00:00"
+ },
+ {
+  "source": "Blackmagic (Google News)",
+  "family": "Montage, motion et broadcast",
+  "title": "Five people arrested for posing as police to rob residents in Twic - The Radio Community",
+  "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMngwRmRVb2xpbVNzNjVMXzExWEVCLU92ai0wNXdCV3UwQUxlVXZja3Y0UDdWaGFmdE03ZUhLMmc1dWZvTXBnWHF1WTQwSzR3eE11a2RxOS03T2VDVENYVW1Ia2k4Z3NvaTRMdWF5M1paejVlVXBSOTNjemlSYjFDRXpLbU9iLV9IaV9OVjI2WF9JNVo3UG14Y3cxSXlUZWRRUVhn?oc=5",
+  "summary": "Five people arrested for posing as police to rob residents in Twic The Radio Community",
+  "date": "2026-12-30T11:47:29+00:00"
+ },
+ {
+  "source": "NDI (Google News)",
+  "family": "Montage, motion et broadcast",
+  "title": "Ebumnobi ndi ntorobịa Nigeria dịka a na-abanye afọ 2027 - BBC",
+  "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBaTUZiUzAyOHl2RDJ3RHMzRUo1MmJ6Y2lHQWNHM2IxWWJkUy1GLXRqcUF0d3FmTTl6OGZkRUlOMjVCb3F6LWZyRmdFWWJiRnlacTNzWGNwTdIBXEFVX3lxTE1MbFBvcV9CeFRDZjhDZHgyYVZ3SUdUcVdMd29KaE9xMkk0eFNETTB3QUtvNWZNUXI0TUpqQTR1a3Y4em94WENPV193TThsdzBWbFFUbEdOdm1UQnJR?oc=5",
+  "summary": "Ebumnobi ndi ntorobịa Nigeria dịka a na-abanye afọ 2027 BBC",
+  "date": "2026-12-30T11:45:13+00:00"
+ },
+ {
+  "source": "The Verge IA",
+  "family": "Business, prix et régulation",
+  "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
+  "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+  "summary": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos. In an email sent to Pixel users, Google says Camera Coach will be automatically removed from the Camera app on Pixel 10 and Pixel 11 devices on January 31st, […]",
+  "date": "2026-12-30T11:00:48+00:00"
+ },
+ {
+  "source": "Latent Space",
+  "family": "Agents, code et automatisation",
+  "title": "[AINews] AI Engineer Europe: the Major Themes of 2027",
+  "url": "https://latent.space/p/ainews-gemini-4-breach/",
+  "summary": "December 29, 2026 — CFP closes tomorrow!",
+  "date": "2026-12-30T10:40:07+00:00"
+ },
+ {
+  "source": "NDI (Google News)",
+  "family": "Montage, motion et broadcast",
+  "title": "New Ohanaeze Ndi Igbo FCT Executive Pledges to End Division, Secures Royal Backing for New Secretariat - 247 Ureports",
+  "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPa1d0WjlUXzRjSTlaZFB2RGNDblIzejdvRDFpbFJ5dGx1cFhfNkNEZW9leU1RdDl1ak9leEFrWm52Q3RYTUpLSnRYZVkyc2I0eXh3NGxlVVN4dm5Jdm0xM1FTX1B0S1R3aHVHdzFOazhRc0NLU2tIOHFRdXdlMXEweUV3RUViQWtTM1QtNWhWU19BMGJwUXF0Q3VLdjlPVHlRdEZrR29SbjlKTld2RWNDVWs2ZDJGSkdyT1ZjdGlOMGR3WEZRbjRIZmdyekFITWc?oc=5",
+  "summary": "New Ohanaeze Ndi Igbo FCT Executive Pledges to End Division, Secures Royal Backing for New Secretariat 247 Ureports",
+  "date": "2026-12-30T10:35:57+00:00"
+ },
+ {
+  "source": "Hacker News Claude",
+  "family": "Agents, code et automatisation",
+  "title": "Anthropic removes hidden Claude Desktop system scanner after backlash",
+  "url": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
+  "summary": "34 points, 7 commentaires HN",
+  "date": "2026-12-30T05:23:10+00:00",
+  "hn": "https://news.ycombinator.com/item?id=51114779"
+ },
+ {
+  "source": "NDI (Google News)",
+  "family": "Montage, motion et broadcast",
+  "title": "WIZ KADAYO – Ndi mu love - TrendyHipHop",
+  "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1XZmVWaDlFeElZblF4ZDJUSF8zYXZDWFVEenRxYVZRb0YxVk5pa05PNkZUTVZBY2dNTmxxRlFyUmxzZEdlWU9iMlhEeE05OE90ajVXM2dVekJER3YxR0xMeHBpdzlfZw?oc=5",
+  "summary": "WIZ KADAYO – Ndi mu love TrendyHipHop",
+  "date": "2026-12-30T00:00:00+00:00"
+ },
+ {
+  "source": "Blackmagic (Google News)",
+  "family": "Montage, motion et broadcast",
+  "title": "Timur Bekmambetov Launches Stanislavsky AI Filmmaking Platform - Animation World Network",
+  "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPc3laMlpvcTl5TkliXzlaaFgyYkRrMmNNTUFhdXBYcjNVX0ZtZlRZX2FtZU5SblRFY2xzdm5kWGZOTWliQzhVSWZSWEVNMmRkd1lSX3A4ZGllREJfeFNNWWt6QnpZMVVRWkhtWmlaZDExWGxGejNzWmd6dzRscUdkLTJQcWdwTXpuVmRLMDduLVk?oc=5",
+  "summary": "Timur Bekmambetov Launches Stanislavsky AI Filmmaking Platform Animation World Network",
+  "date": "2026-12-29T23:30:00+00:00"
+ }
+]
